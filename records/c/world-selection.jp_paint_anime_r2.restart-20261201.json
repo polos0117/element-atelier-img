@@ -1,7 +1,7 @@
 {
   "card": "c",
   "style": "jp_paint_anime_r2",
-  "phase": "awaiting-selection",
+  "phase": "complete",
   "execution": "element-carbon-ec63",
   "restart_date_kst": "2026-12-01",
   "layout": "6 columns by 3 worlds",
@@ -129,5 +129,35 @@
       "filename": "carbon-world-candidates-and-records.zip"
     }
   },
-  "selection": null
+  "selection": {
+    "fantasy": 1,
+    "steampunk": 4,
+    "mecha": 4
+  },
+  "completed_at": "2026-11-30T23:43:30.881057+00:00",
+  "final_count": 30,
+  "final_artifacts": {
+    "sheet": {
+      "library_file_id": "libfile_fd5c01cd077c81919e965440bf637999",
+      "filename": "carbon-complete-30-sheet.jpg"
+    },
+    "sources": {
+      "library_file_id": "libfile_64b9a8384e0c819199daaf64662ee795",
+      "filename": "carbon-complete-30-images-and-records.zip"
+    }
+  },
+  "verification": {
+    "images_commit": "42de8d7ce1fbd31d7772717cab52c6995636061d",
+    "records_commit": "760579fa791a329d07749a1d9e836ce09a27e2e6",
+    "catalog_commit": "9d75d99",
+    "thumb_workflow_run": 46538531684,
+    "registration_workflow_run": 46538592183,
+    "thumbs": 30,
+    "counts": {
+      "fantasy": 10,
+      "steampunk": 10,
+      "mecha": 10
+    },
+    "own90_all_worlds": true
+  }
 }
