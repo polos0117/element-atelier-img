@@ -158,7 +158,7 @@
   {
    "key": "he",
    "execution": "element-he-84f3dd8ae606-20261130",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T11:20:50.434Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
@@ -191,7 +191,7 @@
     "he_mecha_jp_paint_anime_r2_f_casual7.webp",
     "he_mecha_jp_paint_anime_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_registration",
+   "stage": "complete",
    "candidate_count": 18,
    "selection_sheet": {
     "library_file_id": "libfile_beba79a381d88191904bdfabd68b63b6",
@@ -203,7 +203,7 @@
     "layout": "rows: fantasy, steampunk, mecha; columns 1,2 ours1; 3,4 ours2; 5 gpt1; 6 gpt2",
     "embedded_manifest": "PNG iTXt element_atelier_candidate_manifest: exact prompts, record templates, source/pixel hashes and lossless crop boxes"
    },
-   "note": "All 30 images generated and reviewed; 27 casual slots include 1-8 and career90 in each world. No regeneration. Automatic thumbnail and registration verification pending.",
+   "note": "Complete: 30 images and records verified on remote main; automatic catalog registration and thumbnail workflow succeeded. No regeneration.",
    "world_selection": {
     "fantasy": 2,
     "steampunk": 1,
@@ -213,7 +213,29 @@
    "generated_worlds": 3,
    "generated_casual": 27,
    "world_image_commit": "929eae7850434ee8397cfccc8c3beb47d9d76918",
-   "casual_image_commit": "70a61e8f966740989c5ab6d3cf1ed0cb5d3e1afd"
+   "casual_image_commit": "70a61e8f966740989c5ab6d3cf1ed0cb5d3e1afd",
+   "done_at": "2026-11-30T12:46:35.038Z",
+   "done_by": "element-he-84f3dd8ae606-20261130",
+   "registered_images": 30,
+   "thumbnails_verified": 30,
+   "registration_commit": "ffa830991df22a4749a2c7a3d558fff8082ae31e",
+   "record_commit": "c3ff6d7900fb3f583204010aa436e94a4e9c3843",
+   "thumb_workflow_run": 46421151208,
+   "registration_workflow_run": 46421316301,
+   "artifacts": {
+    "sheet_library_file_id": "libfile_45c6728a1d4881919a5572abb49f16e6",
+    "zip_library_file_id": "libfile_bd4ab04c84c48191878fbceb43bb66d6"
+   },
+   "validation": {
+    "images": 30,
+    "records": 30,
+    "plans": 3,
+    "source_hashes_match": true,
+    "remote_webp_hashes_match": true,
+    "casual_plan_checks": "3/3 passed",
+    "career90": "3/3 registered",
+    "regeneration": false
+   }
   }
  ]
 }
