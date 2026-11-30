@@ -1,0 +1,139 @@
+{
+ "atelier": "element",
+ "card": "be",
+ "tier": "root",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "jp_paint_anime_r2",
+ "styleVersion": "v1",
+ "ref": "be_mecha_jp_paint_anime_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "arcade_hall",
+  "ofam": "game_cosplay",
+  "item": "gc_bikini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "eye",
+  "right": "cheek",
+  "left": "hip",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "left",
+  "time": "fluorescent",
+  "light": "top",
+  "cosplay": {
+   "game": "league_of_legends",
+   "character": "Senna",
+   "cut": "bikini",
+   "round": 1
+  },
+  "expr": "focused",
+  "preset": "cheek_hip_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "be_mecha_jp_paint_anime_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Beryllium (Be) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: A Japanese anime key visual with a painterly finish: an anime-style character with an elegant adult anime face whose eyes, nose, mouth and jaw are drawn to her own Face line below, fine coloured linework and soft cel-to-painted shading with painted highlights in the hair and fabric. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: an arcade hall of upright cabinets whose screens show only coloured glow\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Senna from League of Legends — the costume's recognisable colours and parts, cut as a bikini with a sheer sarong in the costume's colours, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right fingertips rest lightly on her cheek — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her hip — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: slightly drawn brow, narrowed steady eyes, mouth firmly closed.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that game character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it; only the costume's own pieces.\n\nFigure: slender — keep this exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-11-30",
+ "record": "records/be/mecha-casual3.jp_paint_anime_r2-ui.json",
+ "storage": {
+  "card": "be",
+  "out": "casual",
+  "world": "mecha",
+  "style": "jp_paint_anime_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "variants": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "be": {
+    "era": "now",
+    "place": "arcade_hall",
+    "ofam": "game_cosplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "cheek_hip_waist",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "eye",
+    "right": "cheek",
+    "left": "hip",
+    "legs": "",
+    "gaze": "screen_left",
+    "item": "gc_bikini",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "game": "league_of_legends",
+     "character": "Senna",
+     "cut": "bikini",
+     "round": 1
+    },
+    "time": "fluorescent",
+    "light": "top",
+    "turn": "left"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "a36d849c9ad71b4b6898c7f340a3554ea2ad108de96d1abc8b59108ee03db38b",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "c6f61b6ca8e92e6a3cb5aae4c21af984315c98a8e39663565b0d5f9debcac545",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": 0,
+  "note": "원본 보존, 같은 비율의 큰 출력만 표준 크기로 축소. 임의 재생성 없음.",
+  "cosplay": {
+   "game": "league_of_legends",
+   "character": "Senna",
+   "cut": "bikini",
+   "round": 1
+  }
+ },
+ "qa": {
+  "reviewer": "Codex visual review",
+  "image_sha256": "c6f61b6ca8e92e6a3cb5aae4c21af984315c98a8e39663565b0d5f9debcac545",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "선택한 해당 세계 그림을 참고로 얼굴·눈색·머리색 유지",
+   "성인 여성 주인공 한 명, 추가 팔·다리 또는 떠 있는 손은 관찰되지 않음",
+   "원본 1024×1536, 저장 1024×1536",
+   "Senna 코스프레 비키니의 어두운 팔레트·스카프 반영, 캐릭터 재단 식별은 약함"
+  ],
+  "cause": "원본 장식의 영향 및 사건 동작이 기본 자세보다 강하게 반영됨"
+ },
+ "execution": "element-be-20261130",
+ "imported": "2026-11-30",
+ "acceptance": "사용자 1,2,1 선택 및 최종 main 일반 반영 사전 승인"
+}

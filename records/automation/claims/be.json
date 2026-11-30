@@ -29,7 +29,7 @@
    "key": "be",
    "execution": "element-be-20261130",
    "status": "working",
-   "phase": "awaiting-world-selection",
+   "phase": "ready-to-register",
    "claimed_at": "2026-11-30T12:17:47.627Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
@@ -38,7 +38,18 @@
    "checkpoint_library_file_id": "libfile_22c243845db88191b0a51fbc807b2105",
    "candidate_count": 18,
    "local_worktree": "/workspace/scratch/ec0ecd82a56a/element-atelier",
-   "note": "판타지·스팀펑크·메카 각 1~6 선택 대기. 생성 원본·실제 프롬프트·QA는 체크포인트에 보존. 대표컷 선택 뒤 일상컷 생성 및 자동 등록."
+   "note": "최종 30장 생성, 기록·화면비·묶음 검사 통과. 자동 썸네일 및 도감 등록 대기.",
+   "selection": {
+    "fantasy": 1,
+    "steampunk": 2,
+    "mecha": 1
+   },
+   "generated": {
+    "worlds": 3,
+    "casual": 24,
+    "own": 3,
+    "total": 30
+   }
   }
  ]
 }
