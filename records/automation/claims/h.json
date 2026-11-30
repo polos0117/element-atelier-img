@@ -1,39 +1,5 @@
 {
  "key": "h",
- "status": "working",
- "commit": "14ac6ceb2d33f15f80f4da242c9f3c02f85212e3",
- "missing": [
-  "h_fantasy_jp_paint_anime_r2_f.webp",
-  "h_fantasy_jp_paint_anime_r2_f_casual1.webp",
-  "h_fantasy_jp_paint_anime_r2_f_casual2.webp",
-  "h_fantasy_jp_paint_anime_r2_f_casual3.webp",
-  "h_fantasy_jp_paint_anime_r2_f_casual4.webp",
-  "h_fantasy_jp_paint_anime_r2_f_casual5.webp",
-  "h_fantasy_jp_paint_anime_r2_f_casual6.webp",
-  "h_fantasy_jp_paint_anime_r2_f_casual7.webp",
-  "h_fantasy_jp_paint_anime_r2_f_casual8.webp",
-  "h_steampunk_jp_paint_anime_r2_f.webp",
-  "h_steampunk_jp_paint_anime_r2_f_casual1.webp",
-  "h_steampunk_jp_paint_anime_r2_f_casual2.webp",
-  "h_steampunk_jp_paint_anime_r2_f_casual3.webp",
-  "h_steampunk_jp_paint_anime_r2_f_casual4.webp",
-  "h_steampunk_jp_paint_anime_r2_f_casual5.webp",
-  "h_steampunk_jp_paint_anime_r2_f_casual6.webp",
-  "h_steampunk_jp_paint_anime_r2_f_casual7.webp",
-  "h_steampunk_jp_paint_anime_r2_f_casual8.webp",
-  "h_mecha_jp_paint_anime_r2_f.webp",
-  "h_mecha_jp_paint_anime_r2_f_casual1.webp",
-  "h_mecha_jp_paint_anime_r2_f_casual2.webp",
-  "h_mecha_jp_paint_anime_r2_f_casual3.webp",
-  "h_mecha_jp_paint_anime_r2_f_casual4.webp",
-  "h_mecha_jp_paint_anime_r2_f_casual5.webp",
-  "h_mecha_jp_paint_anime_r2_f_casual6.webp",
-  "h_mecha_jp_paint_anime_r2_f_casual7.webp",
-  "h_mecha_jp_paint_anime_r2_f_casual8.webp"
- ]
-}
-{
- "key": "h",
  "runs": [
   {
    "key": "h",
@@ -221,7 +187,30 @@
     "h_mecha_jp_paint_anime_r2_f_casual6.webp",
     "h_mecha_jp_paint_anime_r2_f_casual7.webp",
     "h_mecha_jp_paint_anime_r2_f_casual8.webp"
-   ]
+   ],
+   "stage": "awaiting_world_selection",
+   "style": "jp_paint_anime_r2",
+   "candidate_review": {
+    "count": 18,
+    "per_world": 6,
+    "sheet_library_file_id": "libfile_5bd3fad14ea88191a720a0f92400b55b",
+    "archive_library_file_id": "libfile_98137a67a9608191b321decda3bc636b",
+    "sheet_size": [
+     6312,
+     5164
+    ],
+    "pixel_verification": "18/18 identical original RGB pixels at 1024x1536",
+    "order": [
+     "ours1",
+     "ours1",
+     "ours2",
+     "ours2",
+     "gpt1",
+     "gpt2"
+    ],
+    "generation": "built-in image_gen; one call per candidate; no regeneration",
+    "note": "Select one number per world in fantasy, steampunk, mecha order before registration and casual generation. Candidate WebP and records preserved in archive; original pixels preserved in PNG sheet. No data/img.json modifications."
+   }
   }
  ]
 }
