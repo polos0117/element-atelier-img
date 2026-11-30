@@ -1,0 +1,40 @@
+{
+  "selected_worlds": {
+    "fantasy": 1,
+    "steampunk": 2,
+    "mecha": 1
+  },
+  "plan_validation": {
+    "fantasy": {
+      "passed": false,
+      "errors": [
+        "칸 2: 두 손 모으기 · 무릎 꿇기 · 쉿 자세 추천은 한 캐릭터(세 세계 · 묶음 통틀어) 한 장까지 — gyaru_chest",
+        "칸 3: 자세 추천 step_lookback 는 다른 세계 · 다른 묶음이 쓴 구도",
+        "칸 4: 장소 fx_circus 는 다른 세계 · 다른 묶음이 쓴 곳",
+        "칸 5: 자세 추천 edge_both 는 다른 세계 · 다른 묶음이 쓴 구도",
+        "칸 6: 장소 site_darkroom 는 다른 세계 · 다른 묶음이 쓴 곳"
+      ],
+      "command_exit_code": 1
+    },
+    "steampunk": {
+      "passed": false,
+      "errors": [
+        "칸 1: 장소 site_darkroom 는 다른 세계 · 다른 묶음이 쓴 곳",
+        "칸 2: 두 손 모으기 · 무릎 꿇기 · 쉿 자세 추천은 한 캐릭터(세 세계 · 묶음 통틀어) 한 장까지 — shush_close",
+        "칸 3: 자세 추천 step_lookback 는 다른 세계 · 다른 묶음이 쓴 구도"
+      ],
+      "command_exit_code": 1
+    },
+    "mecha": {
+      "passed": false,
+      "errors": [
+        "칸 1: 장소 site_darkroom 는 다른 세계 · 다른 묶음이 쓴 곳",
+        "칸 2: 자세 추천 edge_both 는 다른 세계 · 다른 묶음이 쓴 구도",
+        "칸 6: 장소 fx_circus 는 다른 세계 · 다른 묶음이 쓴 곳"
+      ],
+      "command_exit_code": 1
+    }
+  },
+  "cause": "Cross-world combined validation was run only after generation requests were launched.",
+  "handling": "Generated images and original plans preserved without regeneration; validation findings remain failed."
+}
