@@ -155,7 +155,7 @@
   {
    "key": "h",
    "execution": "hydrogen-20261130-2ff5d9c0ce7f",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T07:56:09.841Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
@@ -188,7 +188,7 @@
     "h_mecha_jp_paint_anime_r2_f_casual7.webp",
     "h_mecha_jp_paint_anime_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_registration",
+   "stage": "registered",
    "style": "jp_paint_anime_r2",
    "candidate_review": {
     "count": 18,
@@ -223,6 +223,35 @@
     "dimension_checks": "30/30",
     "plan_checks": "3/3 passed",
     "generated_casual": 27,
+    "regeneration": false
+   },
+   "done_at": "2026-11-30T11:54:10.631665+00:00",
+   "done_by": "hydrogen-20261130-2ff5d9c0ce7f",
+   "result_sheet_library_file_id": "libfile_7d693a25ee04819199127e76d192ef74",
+   "result_archive_library_file_id": "libfile_326e1ee37bfc8191ae3c2b693c348702",
+   "validation": {
+    "images": 30,
+    "registered_worlds": 3,
+    "registered_casual_per_world": {
+     "fantasy": 9,
+     "steampunk": 9,
+     "mecha": 9
+    },
+    "remote_blob_hashes": "30/30 matched",
+    "thumbnail_count": 30,
+    "thumbnail_workflow": {
+     "id": 46412807862,
+     "conclusion": "success"
+    },
+    "registration_workflow": {
+     "id": 46412980605,
+     "conclusion": "success"
+    },
+    "registration_commit": "735284cd92dffb38df52c7ee2f52f7d453a38965",
+    "image_commit": "48597462d2e21207a751c80a20d7e089a574d982",
+    "records_commit": "6288d237167cd356969d98a3c58ef09eaaf654ec",
+    "casual_index_rows": 27,
+    "previous_entries": "preserved",
     "regeneration": false
    }
   }
