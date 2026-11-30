@@ -191,7 +191,7 @@
     "he_mecha_jp_paint_anime_r2_f_casual7.webp",
     "he_mecha_jp_paint_anime_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "awaiting_registration",
    "candidate_count": 18,
    "selection_sheet": {
     "library_file_id": "libfile_beba79a381d88191904bdfabd68b63b6",
@@ -203,7 +203,17 @@
     "layout": "rows: fantasy, steampunk, mecha; columns 1,2 ours1; 3,4 ours2; 5 gpt1; 6 gpt2",
     "embedded_manifest": "PNG iTXt element_atelier_candidate_manifest: exact prompts, record templates, source/pixel hashes and lossless crop boxes"
    },
-   "note": "All 18 world candidates generated once; no regeneration. Awaiting user selection in fantasy, steampunk, mecha order. Final world/casual upload and automatic registration follow selection."
+   "note": "All 30 images generated and reviewed; 27 casual slots include 1-8 and career90 in each world. No regeneration. Automatic thumbnail and registration verification pending.",
+   "world_selection": {
+    "fantasy": 2,
+    "steampunk": 1,
+    "mecha": 1
+   },
+   "selection_reply": "2,1,1",
+   "generated_worlds": 3,
+   "generated_casual": 27,
+   "world_image_commit": "929eae7850434ee8397cfccc8c3beb47d9d76918",
+   "casual_image_commit": "70a61e8f966740989c5ab6d3cf1ed0cb5d3e1afd"
   }
  ]
 }
