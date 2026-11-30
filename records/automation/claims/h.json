@@ -188,7 +188,7 @@
     "h_mecha_jp_paint_anime_r2_f_casual7.webp",
     "h_mecha_jp_paint_anime_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "awaiting_registration",
    "style": "jp_paint_anime_r2",
    "candidate_review": {
     "count": 18,
@@ -210,6 +210,20 @@
     ],
     "generation": "built-in image_gen; one call per candidate; no regeneration",
     "note": "Select one number per world in fantasy, steampunk, mecha order before registration and casual generation. Candidate WebP and records preserved in archive; original pixels preserved in PNG sheet. No data/img.json modifications."
+   },
+   "selected_candidates": {
+    "fantasy": 1,
+    "steampunk": 2,
+    "mecha": 1
+   },
+   "selection_message": "1,2,1",
+   "new_images": 30,
+   "casual_per_world": 9,
+   "qa": {
+    "dimension_checks": "30/30",
+    "plan_checks": "3/3 passed",
+    "generated_casual": 27,
+    "regeneration": false
    }
   }
  ]
