@@ -28,8 +28,8 @@
   {
    "key": "be",
    "execution": "element-be-20261130",
-   "status": "working",
-   "phase": "ready-to-register",
+   "status": "complete",
+   "phase": "complete",
    "claimed_at": "2026-11-30T12:17:47.627Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
@@ -38,7 +38,7 @@
    "checkpoint_library_file_id": "libfile_22c243845db88191b0a51fbc807b2105",
    "candidate_count": 18,
    "local_worktree": "/workspace/scratch/ec0ecd82a56a/element-atelier",
-   "note": "최종 30장 생성, 기록·화면비·묶음 검사 통과. 자동 썸네일 및 도감 등록 대기.",
+   "note": "세계별 세계컷1 + 일상1~8 + 직업90 = 10장, 총30장 자동 등록 및 썸네일30장 확인. 원본 재생성 없음.",
    "selection": {
     "fantasy": 1,
     "steampunk": 2,
@@ -49,7 +49,22 @@
     "casual": 24,
     "own": 3,
     "total": 30
-   }
+   },
+   "done_by": "element-be-20261130",
+   "done_at": "2026-11-30T13:42:56.986Z",
+   "registered": {
+    "worlds": 3,
+    "casual": 24,
+    "own": 3,
+    "total": 30
+   },
+   "image_commit": "af27235fee40becee6a9bc7e7d46e1f038962467",
+   "records_commit": "e82376e331d3dd4d21b778f0f9ff0fc1b753d7eb",
+   "registration_commit": "1c85bf0592f2e8175bd76e41588c90697a943c26",
+   "thumbnail_run": 46430277591,
+   "registration_run": 46430486802,
+   "result_sheet_library_file_id": "libfile_ea7efdd3c41c8191829378c61da43bfe",
+   "final_archive_library_file_id": "libfile_1b15ff32e9288191a2f0d4270ba113b5"
   }
  ]
 }
