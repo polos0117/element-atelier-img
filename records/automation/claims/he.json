@@ -240,10 +240,10 @@
   {
    "key": "he",
    "execution": "element-he-d3b4-20261201",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T11:55:52.899280+00:00",
    "style": "anime_25d_paint",
-   "stage": "casual",
+   "stage": "complete",
    "world_selection": {
     "fantasy": 1,
     "steampunk": 1,
@@ -253,7 +253,37 @@
    "selection_sheet": {
     "library_file_id": "libfile_b90d37a13710819197dc9a9ee6f18f33"
    },
-   "candidate_count": 18
+   "candidate_count": 18,
+   "done_at": "2026-12-01T12:16:23.015Z",
+   "done_by": "element-he-d3b4-20261201",
+   "generated_worlds": 3,
+   "generated_casual": 27,
+   "registered_images": 30,
+   "record_files": 33,
+   "world_image_commit": "45c90146e807c9ec08e1f962c38bb54ee3038f31",
+   "record_commit": "f6dd9582a90ab385fc655282d98b62ac71e7fbc9",
+   "registration_commit": "c74fd84210286e25739916a8fd46b0404b7b9cab",
+   "thumb_commit": "1ce8562b2019b8d5f5d13af9bd5cfd6a7425e0e3",
+   "thumb_workflow_run": 46643721239,
+   "registration_workflow_run": 46643798514,
+   "artifacts": {
+    "sheet_library_file_id": "libfile_a39d8c2a4a688191824804b35b89443e",
+    "sheet_filename": "helium-complete-30-sheet.jpg"
+   },
+   "validation": {
+    "images": 30,
+    "records": 30,
+    "plans": 3,
+    "remote_image_hashes_match": true,
+    "remote_record_hashes_match": true,
+    "thumbnails": 30,
+    "casual_plan_checks": "3/3 passed",
+    "career90": "3/3 registered",
+    "qa_deviations_recorded": 18,
+    "anatomy_issues_observed": 0,
+    "regeneration": false
+   },
+   "note": "Completed selected worlds 1,1,2 and 27 daily scenes. All original results preserved; pose/prop/framing deviations are recorded honestly in qa. Non-force main updates; no manual catalog or thumbnail edits."
   }
  ]
 }
