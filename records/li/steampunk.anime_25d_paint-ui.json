@@ -86,7 +86,14 @@
    1536
   ],
   "png_sha256": "2c611307c8d6e1dbf410c7aba189efe9574e7fabde302d199faeb1890163933d",
-  "selected_number": 1
+  "selected_number": 1,
+  "endpoint": "images/generations",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original PNG preserved; only WebP is stored in the image repository.",
+  "prompt_sha256": "8d1e604c76d1ac3039d788ca5b60e75aae3423f2d1113ef1036326a486dfd05e"
  },
  "qa": {
   "passed": false,
@@ -100,5 +107,6 @@
   "note": "Preserved original; no regeneration. Fine facial and costume traits are approximate."
  },
  "execution": "lithium-62751",
- "acceptance": "user selection 5,1,6; main commit authorized"
+ "acceptance": "user selection 5,1,6; main commit authorized",
+ "imported": "2026-12-01"
 }

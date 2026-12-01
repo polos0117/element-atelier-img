@@ -125,11 +125,11 @@
   {
    "key": "li",
    "execution": "lithium-62751",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T11:56:26.232Z",
    "style": "anime_25d_paint",
-   "phase": "awaiting_registration",
-   "note": "3 selected world images and 27 casual images prepared; original outputs preserved without regeneration; automatic registration and thumbnails pending.",
+   "phase": "complete",
+   "note": "Complete; visual differences remain honestly recorded in QA.",
    "candidate_count": 18,
    "selection_record": "records/li/world-selection.anime_25d_paint.20261201-62751.json",
    "library_files": {
@@ -141,7 +141,54 @@
     "steampunk": 1,
     "mecha": 6
    },
-   "generated_images": 30
+   "generated_images": 30,
+   "done_at": "2026-12-01T12:31:04.928Z",
+   "done_by": "lithium-62751",
+   "validation": {
+    "image_hashes_matched": 30,
+    "thumbnails": 30,
+    "registered": {
+     "fantasy": {
+      "world": true,
+      "casual": 9
+     },
+     "steampunk": {
+      "world": true,
+      "casual": 9
+     },
+     "mecha": {
+      "world": true,
+      "casual": 9
+     }
+    },
+    "casual_index_rows": 27,
+    "images_commit": "33dcbae95e00bf4b8fa7123f03fe3db94f99fdf9",
+    "code_commit": "56fe532780d6aa257b96b053262d5a6d0c974920",
+    "shard_index": 2,
+    "shard_files_verified": 30,
+    "thumbnail_workflow": {
+     "id": 46646132855,
+     "conclusion": "success"
+    },
+    "registration_workflow": {
+     "id": 46646245658,
+     "conclusion": "success"
+    },
+    "selected_worlds": {
+     "fantasy": 5,
+     "steampunk": 1,
+     "mecha": 6
+    },
+    "plan_validation": "all three worlds passed",
+    "arbitrary_regenerations": 0,
+    "qa_findings": 14,
+    "anatomy_issues": 0
+   },
+   "result_library_files": {
+    "sheet": "libfile_ea56976239948191943232e1b90c9ce0",
+    "archive": "libfile_ac92422dcecc8191aede2fcb57405710"
+   },
+   "done_note": "30 images, 30 automatic thumbnails, and 27 casual-index rows verified. Selected worlds 5,1,6; all originals preserved without regeneration."
   }
  ]
 }
