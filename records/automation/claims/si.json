@@ -63,7 +63,7 @@
   {
    "key": "si",
    "execution": "silicon-b632",
-   "status": "working",
+   "status": "done",
    "claimed_at": "2026-12-01T20:42:22.093Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
@@ -96,12 +96,12 @@
     "si_mecha_anime_25d_paint_f_casual7.webp",
     "si_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "phase": "awaiting-automatic-registration",
+   "phase": "registered-and-verified",
    "style": "anime_25d_paint",
    "world_candidates": 18,
    "selection_sheet_library_file_id": "libfile_8a01921ea6f081918fac777a7e49b707",
    "resume_bundle_library_file_id": "libfile_78dc5ec2635c81919a186b257cd334cd",
-   "note": "Selected originals and all 27 casual/own90 images retained without regeneration; QA deviations recorded. Images and records published by non-force fast-forward main updates. Automatic thumbnails/registration pending.",
+   "note": "Complete: chosen worlds 5/6/5 + 24 casual + 3 own90 = 30 registered images. Thumbnail workflow and registration workflow succeeded. Registry checked per world: world + casual1..8 and casual90. QA deviations retained, no regeneration; prior edition plans and all pre-existing files preserved; main updated fast-forward only.",
    "selected": {
     "fantasy": 5,
     "steampunk": 6,
@@ -111,7 +111,16 @@
    "images_commit": "b6b4927e66b2134102dc62dadd0d41c718fe14a9",
    "records_commit": "bb4e342cae9f96264e926ce0a2405e3883a7d56a",
    "thumbnail_run_id": 46747651619,
-   "local_record_branch": "task/silicon-finalrecords-b632"
+   "local_record_branch": "task/silicon-finalrecords-b632",
+   "done_at": "2026-12-01T21:24:10.700Z",
+   "completed_by": "silicon-b632",
+   "verified_added_images": 30,
+   "verified_thumbnails": 30,
+   "registration_run_id": 46747871211,
+   "registration_conclusion": "success",
+   "thumbnail_conclusion": "success",
+   "code_commit": "bd6d705d8a03d4db76fb68578d7b6aaa238c8d5f",
+   "complete_sheet_library_file_id": "libfile_17ea9e331df4819191ac397259007dc7"
   }
  ]
 }
