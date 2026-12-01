@@ -258,12 +258,12 @@
   {
    "key": "h",
    "execution": "element-h-20261201",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T10:32:27.149Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
    "style": "anime_25d_paint",
-   "stage": "awaiting_world_selection",
+   "stage": "registered",
    "missing": [
     "h_fantasy_anime_25d_paint_f.webp",
     "h_fantasy_anime_25d_paint_f_casual1.webp",
@@ -323,6 +323,52 @@
      "mecha4: weak canopy silhouette"
     ],
     "note": "All 18 PNGs, WebPs, prompts, UI records and QA preserved in archive. Await one selection per fantasy, steampunk, mecha before uploading world and generating casuals. Existing images preserved. No data/img.json edits."
+   },
+   "selected_candidates": {
+    "fantasy": 5,
+    "steampunk": 2,
+    "mecha": 4
+   },
+   "selection_message": "5,2,4",
+   "new_images": 30,
+   "casual_per_world": 9,
+   "done_at": "2026-12-01T11:09:21.166Z",
+   "done_by": "element-h-20261201",
+   "result_sheet_library_file_id": "libfile_7a4cfc4c3e0481918ab0c38ad754a6a4",
+   "result_archive_library_file_id": "libfile_37674596d5f081918935a42af2273a60",
+   "qa": {
+    "records": 30,
+    "anatomy": "30/30 ok",
+    "passed": 14,
+    "prompt_deviations_preserved": 16,
+    "regeneration": false
+   },
+   "validation": {
+    "images": 30,
+    "registered_worlds": 3,
+    "registered_casual_per_world": {
+     "fantasy": 9,
+     "steampunk": 9,
+     "mecha": 9
+    },
+    "remote_image_hashes": "30/30 matched",
+    "remote_record_hashes": "33/33 matched",
+    "thumbnail_count": 30,
+    "thumbnail_workflow": {
+     "id": 46632804086,
+     "conclusion": "success"
+    },
+    "registration_workflow": {
+     "id": 46633049236,
+     "conclusion": "success"
+    },
+    "registration_commit": "dcbcc57a7cb4693479807190b20da88d0a9c6922",
+    "image_commit": "a4b405653d79d36b4c1741a564d3b7fbaeb66fdc",
+    "records_commit": "620364f848514728c1a46db134f648883608cbe1",
+    "prompt_pack_fix_commit": "37cdf68dd0b08d118c53086ce6d7252248358be5",
+    "previous_entries": "all three existing styles preserved unchanged",
+    "plan_checks": "3/3 passed",
+    "reference_checks": "27/27 matched"
    }
   }
  ]
