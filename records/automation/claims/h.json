@@ -260,10 +260,10 @@
    "execution": "element-h-20261201",
    "status": "working",
    "claimed_at": "2026-12-01T10:32:27.149Z",
-   "date_kst": "2026-12-02",
+   "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
    "style": "anime_25d_paint",
-   "stage": "world_candidates",
+   "stage": "awaiting_world_selection",
    "missing": [
     "h_fantasy_anime_25d_paint_f.webp",
     "h_fantasy_anime_25d_paint_f_casual1.webp",
@@ -293,7 +293,37 @@
     "h_mecha_anime_25d_paint_f_casual7.webp",
     "h_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "note": "Git HTTPS push authentication unavailable; claim committed through connected GitHub API preserving previous runs."
+   "note": "Git HTTPS push authentication unavailable; claim committed through connected GitHub API preserving previous runs.",
+   "candidate_review": {
+    "count": 18,
+    "per_world": 6,
+    "style": "anime_25d_paint",
+    "sheet_library_file_id": "libfile_6775e1e70e0c8191803ce6d4b98dd2c2",
+    "archive_library_file_id": "libfile_84322d6cdda88191a3b32b02c410f446",
+    "sheet_size": [
+     6312,
+     5164
+    ],
+    "pixel_verification": "18/18 original 1024x1536 RGB pixel-identical",
+    "order": [
+     "ours1",
+     "ours1",
+     "ours2",
+     "ours2",
+     "gpt1",
+     "gpt2"
+    ],
+    "generation": "Built-in image_gen, one call per candidate, no regeneration",
+    "gpt_fill_checks": "6/6 passed",
+    "qa_deviations": [
+     "fantasy1: robe/sleeve silhouette",
+     "fantasy2: robe/sleeve silhouette",
+     "fantasy6: long panels instead of short battle skirt",
+     "mecha3: weak canopy silhouette, thigh opening",
+     "mecha4: weak canopy silhouette"
+    ],
+    "note": "All 18 PNGs, WebPs, prompts, UI records and QA preserved in archive. Await one selection per fantasy, steampunk, mecha before uploading world and generating casuals. Existing images preserved. No data/img.json edits."
+   }
   }
  ]
 }
