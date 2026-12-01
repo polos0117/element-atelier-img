@@ -91,7 +91,7 @@
     "n_mecha_anime_25d_paint_f_casual7.webp",
     "n_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "phase": "world-selection-awaiting-user",
+   "phase": "generated-awaiting-registration",
    "selection": {
     "style": "anime_25d_paint",
     "worlds": [
@@ -108,7 +108,19 @@
     ],
     "candidate_count": 18
    },
-   "note": "18 world candidates generated without regeneration; awaiting one number per world. Git CLI push authentication failed; lock and selection checkpoint saved through connected GitHub."
+   "note": "18 world candidates generated without regeneration; awaiting one number per world. Git CLI push authentication failed; lock and selection checkpoint saved through connected GitHub.",
+   "user_selection": "3,1,3",
+   "selected": {
+    "fantasy": 3,
+    "steampunk": 1,
+    "mecha": 3
+   },
+   "generated": {
+    "world": 3,
+    "casual": 24,
+    "own90": 3,
+    "total": 30
+   }
   }
  ]
 }
