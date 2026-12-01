@@ -58,7 +58,7 @@
   {
    "key": "n",
    "execution": "nitrogen-995865",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T13:10:18.295Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -91,7 +91,7 @@
     "n_mecha_anime_25d_paint_f_casual7.webp",
     "n_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "phase": "generated-awaiting-registration",
+   "phase": "complete",
    "selection": {
     "style": "anime_25d_paint",
     "worlds": [
@@ -108,7 +108,7 @@
     ],
     "candidate_count": 18
    },
-   "note": "18 world candidates generated without regeneration; awaiting one number per world. Git CLI push authentication failed; lock and selection checkpoint saved through connected GitHub.",
+   "note": "Selected 3,1,3. Final 30 images and generation records committed. Non-forced fast-forward main updates completed through connected GitHub after Git CLI authentication failed. Automatic thumbnail and registration workflows succeeded; all 30 files verified in data/img.json. No images regenerated.",
    "user_selection": "3,1,3",
    "selected": {
     "fantasy": 3,
@@ -120,6 +120,26 @@
     "casual": 24,
     "own90": 3,
     "total": 30
+   },
+   "done_at": "2026-12-01T13:54:26.882Z",
+   "done_by": "nitrogen-995865",
+   "verified": {
+    "worlds": 3,
+    "casual": 24,
+    "own90": 3,
+    "total": 30,
+    "thumbnails": 30,
+    "registration_commit": "b540b75",
+    "thumbnail_run": 46660654665,
+    "registration_run": 46660794366
+   },
+   "delivery": {
+    "sheet_library_file_id": "libfile_d2bac460ee9c8191a8adcfecad5fbf75",
+    "archive_library_file_id": "libfile_35fe4ec302b08191aeaa55ed4924e5a9"
+   },
+   "commits": {
+    "records": "e9ff7d2e0512b3dc8c6ac71b45466d6ad2e6e292",
+    "images": "4fd775c82afc55a76e461b6248018cee6a544fbd"
    }
   }
  ]
