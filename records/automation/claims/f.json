@@ -58,12 +58,12 @@
   {
    "key": "f",
    "execution": "element-fluorine-20261201",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T13:44:02.140Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
    "style": "anime_25d_paint",
-   "phase": "publishing_final_30",
+   "phase": "final_30_registered",
    "missing": [
     "f_fantasy_anime_25d_paint_f.webp",
     "f_fantasy_anime_25d_paint_f_casual1.webp",
@@ -115,7 +115,48 @@
      "mecha": 4
     }
    },
-   "final_images": 30
+   "final_images": 30,
+   "done_at": "2026-12-01T14:34:33.916Z",
+   "done_by": "element-fluorine-20261201",
+   "verified_added_images": 30,
+   "completion": {
+    "registered_images": 30,
+    "worlds": {
+     "fantasy": {
+      "world": true,
+      "casual": 9,
+      "own90": true
+     },
+     "steampunk": {
+      "world": true,
+      "casual": 9,
+      "own90": true
+     },
+     "mecha": {
+      "world": true,
+      "casual": 9,
+      "own90": true
+     }
+    },
+    "picks": {
+     "fantasy": 2,
+     "steampunk": 2,
+     "mecha": 2
+    },
+    "registration_commit": "cc9d2e7e9eca91f10efa40d7a97d8fbcaa1d8238",
+    "thumbnail_count": 30,
+    "thumbnail_workflow": {
+     "id": 46667944087,
+     "conclusion": "success"
+    },
+    "registration_workflow": {
+     "id": 46668133397,
+     "conclusion": "success"
+    },
+    "records_commit": "a61e3adb7e88439f0b9608d7d4ec1bbec29caef8",
+    "images_commit": "196dfba17df171d003d75b33e7d01cd20b099e74",
+    "regenerated_returned_images": false
+   }
   }
  ]
 }
