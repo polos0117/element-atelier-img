@@ -122,20 +122,33 @@
   {
    "key": "b",
    "execution": "element-boron-b10f",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T12:28:54.698Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
    "style": "anime_25d_paint",
    "scope": "18 world candidates; awaiting selection",
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "selection": {
     "fantasy": 6,
     "steampunk": 6,
     "mecha": 4
    },
    "generated_casual_images": 27,
-   "final_images": 30
+   "final_images": 30,
+   "done_at": "2026-12-01T13:39:31.359Z",
+   "done_by": "element-boron-b10f",
+   "result_sheet_library_id": "libfile_12ba1b6fd5c08191acbca9996719405b",
+   "result_archive_library_id": "libfile_dd93dff0fb648191b7872335d0e40735",
+   "validation": {
+    "image_hashes": "30/30 matched",
+    "thumbnails": "30/30 present",
+    "registration_workflow": "success",
+    "thumbnail_workflow": "success",
+    "registered_images": 30,
+    "registration_commit": "e57fcc8ff977bcd1e606eb8f1101fc83ce834e0c",
+    "missing": []
+   }
   }
  ]
 }
