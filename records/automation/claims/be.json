@@ -69,7 +69,7 @@
   {
    "key": "be",
    "execution": "element-be-79500",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T12:09:45.025Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -102,7 +102,7 @@
     "be_mecha_anime_25d_paint_f_casual7.webp",
     "be_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "style": "anime_25d_paint",
    "candidate_count": 18,
    "selection_sheet_library_file_id": "libfile_9e077171ce608191946a72552613c411",
@@ -258,7 +258,7 @@
     "passed": false,
     "anatomy": "No obvious extra limbs in sheet review; detailed chosen-image review remains before registration."
    },
-   "note": "세계별 1·2 우리1안 / 3·4 우리2안 / 5 GPT1 / 6 GPT2. 판타지,스팀펑크,메카 번호 선택 대기. 생성 원본 재생성 없음. 대표 선택 후 일상8+직업90 각세계 진행 및 자동등록 확인.",
+   "note": "선택 1,1,1. 새 화풍 세계3 + 일상24 + 직업3 총30장 main 반영. 자동 썸네일30·도감30 확인. 생성 성공 이미지 임의 재생성 없음. 메카 코스프레3 머리 길이 차이 등 QA 기록 유지.",
    "selection": {
     "fantasy": 1,
     "steampunk": 1,
@@ -287,6 +287,31 @@
     "attempts": 28,
     "blocked_without_image": 1,
     "completed_images_regenerated": 0
+   },
+   "image_commit": "c091fbe7f0b222b236eb0283af252699b094d8a2",
+   "records_commit": "cbdd4461b975d1647f8891f341d50821a71695d9",
+   "thumbnail_commit": "17b86d0",
+   "thumbnail_run": 46651664203,
+   "registration_run": 46651784965,
+   "result_sheet_library_file_id": "libfile_9a9eeb54e0908191b48ceae8e9bf52de",
+   "final_archive_library_file_id": "libfile_2ae7f94f45248191abc0d3e55d521e40",
+   "done_at": "2026-12-01T13:03:45.833246+00:00",
+   "done_by": "element-be-79500",
+   "registration_commit": "803c00f32693cdcd9226ffdd96f958e0c4717351",
+   "registered": {
+    "worlds": 3,
+    "casual": 24,
+    "own": 3,
+    "total": 30,
+    "thumbnails": 30
+   },
+   "verification": {
+    "expected": 30,
+    "registered": 30,
+    "missing_registration": [],
+    "thumbnails": 30,
+    "missing_thumbnails": [],
+    "wrong_shard": []
    }
   }
  ]
