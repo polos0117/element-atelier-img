@@ -63,13 +63,23 @@
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-02",
    "scope": "anime_25d_paint world selection: six candidates per world; await user selection",
-   "stage": "awaiting_world_selection",
+   "stage": "casual_production",
    "candidates": 18,
    "style": "anime_25d_paint",
    "checkpoint_library_file_id": "libfile_9b085711b8a48191b9d87cc6f5c598b9",
    "sheet_library_file_id": "libfile_6ca777fff68481919f3fcb10af595df8",
-   "worktree": "/workspace/worktrees/zinc-662d",
-   "manifest": "/workspace/scratch/662de05650bc/zinc-manifest.json"
+   "worktree": "/workspace/worktrees/zinc-job-662d/element-atelier",
+   "manifest": "/workspace/scratch/662de05650bc/zinc-manifest.json",
+   "selection": {
+    "fantasy": 6,
+    "steampunk": 4,
+    "mecha": 6
+   },
+   "plan": {
+    "normal_per_world": 8,
+    "own_per_world": 1,
+    "total_casual": 27
+   }
   }
  ]
 }
