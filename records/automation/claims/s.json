@@ -70,19 +70,39 @@
   {
    "key": "s",
    "execution": "sulfur-17dd",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T23:13:24.535Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
-   "phase": "awaiting-world-selection",
+   "phase": "registered",
    "selection": {
     "style": "anime_25d_paint",
     "count": 18,
     "sheet_library_file_id": "libfile_b89b42c240c48191bcd4727277ca9244",
     "sources_library_file_id": "libfile_00384c6f0fd08191be8a868d93802e48",
     "worktree": "/workspace/worktrees/sulfur-17dd",
-    "pack": "/workspace/scratch/17ddf775160a/pack"
-   }
+    "pack": "/workspace/scratch/17ddf775160a/pack",
+    "picks": {
+     "fantasy": 4,
+     "steampunk": 3,
+     "mecha": 3
+    }
+   },
+   "final": {
+    "worlds": 3,
+    "casual": 24,
+    "own": 3,
+    "total": 30,
+    "images_commit": "b9b04c4fbb6d8f2a2c9f43dc7c4ed41a7e3886b5",
+    "records_commit": "87de813c445811c833c36d5f64eec8f438c8c5e0",
+    "registration_commit": "4cbf0e369d332e5ef517081fc96ed7de258d1834",
+    "thumbnail_run": 46778466191,
+    "registration_run": 46778607917,
+    "sheet_library_file_id": "libfile_a9cf9193b9f48191b6c1995ba1ade01d",
+    "verified": "30 exact images and records; 30 remote thumbnails; nine casual slots per world including 90; automatic workflows succeeded"
+   },
+   "done_at": "2026-12-02T00:28:09.235Z",
+   "done_by": "sulfur-17dd"
   }
  ]
 }
