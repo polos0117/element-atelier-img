@@ -40,7 +40,7 @@
   {
    "key": "ga",
    "execution": "element-ga-e420",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T23:01:44.575Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-02",
@@ -74,7 +74,7 @@
     "ga_mecha_anime_25d_paint_f_casual8.webp"
    ],
    "checkpoint": {
-    "stage": "publishing",
+    "stage": "complete",
     "candidate_count": 18,
     "world_order": [
      "fantasy",
@@ -94,7 +94,7 @@
     "worktree": "/workspace/worktrees/gallium-job-e420/element-atelier",
     "pack": "/workspace/scratch/e4206fb5d334/pack",
     "manifest": "/workspace/scratch/e4206fb5d334/gallium-selection/manifest.json",
-    "note": "18 separate built-in image_gen generations. Await one selection per world. No selected images registered yet. Original PNG pixels preserved in sheet; quality-90 WebP candidates and exact prompts preserved in bundle.",
+    "note": "Selected 1,6,6. Published 3 world + 27 casual images and generation/QA records. No regeneration. Thumbnail and registration workflows successful; all 30 images and 27 casual index rows verified.",
     "selected": {
      "fantasy": 1,
      "steampunk": 6,
@@ -103,6 +103,18 @@
     "image_count": 30,
     "final_sheet_library_file_id": "libfile_7ad58bad63b08191bd750af66ce2d2c1",
     "final_bundle_library_file_id": "libfile_8717acd1f92481918bc556fe7754537e"
+   },
+   "done_at": "2026-12-02T23:38:54.505Z",
+   "done_by": "element-ga-e420",
+   "verification": {
+    "registered_images": 30,
+    "indexed_casuals": 27,
+    "registration_commit": "72eb58c123d09bc79fa5936b4ea38507e4e2ff40",
+    "thumbnail_count": 30,
+    "thumbnails_workflow": "https://github.com/polos0117/element-atelier-img-3/actions/runs/46995624697",
+    "registration_workflow": "https://github.com/polos0117/element-atelier/actions/runs/46995891200",
+    "images_commit": "d5baf4a090f20ec97275e25db8e36d743ac1addb",
+    "records_commit": "5a98e2046acf84a8d25709642125c248e4439234"
    }
   }
  ]
