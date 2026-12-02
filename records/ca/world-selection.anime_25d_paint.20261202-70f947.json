@@ -2,7 +2,7 @@
   "card": "ca",
   "style": "anime_25d_paint",
   "execution": "calcium-70f947",
-  "status": "awaiting_world_selection",
+  "status": "complete",
   "sheet": {
     "library_file_id": "libfile_33693c8150748191911f91c39d61e786",
     "filename": "calcium-world-selection.png",
@@ -48,11 +48,30 @@
     ]
   },
   "git": {
-    "worktree": "/workspace/worktrees/calcium-70f947",
+    "worktree": "/workspace/worktrees/calcium-run-70f947/element-atelier",
     "branch": "calcium-70f947",
-    "records_worktree": "/workspace/worktrees/calcium-records-70f947",
+    "records_worktree": "/workspace/worktrees/calcium-run-70f947/element-atelier-img",
     "normal_push": "CLI push unavailable: could not read Username for https://github.com; claim and this checkpoint committed via GitHub connector.",
-    "final_images_registered": false
+    "final_images_registered": true,
+    "main_update": "GitHub connector fast-forward, force=false; original history preserved."
   },
-  "selected": null
+  "selected": {
+    "fantasy": 3,
+    "steampunk": 2,
+    "mecha": 4
+  },
+  "completed": "2026-12-02",
+  "final": {
+    "worlds": 3,
+    "casual": 27,
+    "total": 30,
+    "images_commit": "b8a9e25e06e33440e98f0c4d6a13c07d8aa08cd9",
+    "records_commit": "a4342d78968a43a034654bbeb58ca1b320abed48",
+    "registration_commit": "3a56e9a25f729529b86189c22ee4d70084866feb",
+    "thumbnail_run": 46792801612,
+    "registration_run": 46792944687,
+    "code_pages_run": 46793286574,
+    "image_pages_run": 46793099809,
+    "qa_deviation_count": 13
+  }
 }
