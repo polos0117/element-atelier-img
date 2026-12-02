@@ -70,7 +70,7 @@
   {
    "key": "cl",
    "execution": "chlorine-9238",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T23:53:41.645Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
@@ -103,7 +103,7 @@
     "cl_mecha_anime_25d_paint_f_casual7.webp",
     "cl_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "phase": "images_and_records_ready",
+   "phase": "registered_and_verified",
    "candidate_count": 18,
    "selection_manifest": "records/cl/world-selection.anime_25d_paint-chlorine-9238.json",
    "source_library_file_id": "libfile_152d6fb30f8c81918968feafef8767db",
@@ -115,7 +115,16 @@
    },
    "image_count": 30,
    "generated_casual_count": 27,
-   "overview_library_file_id": "libfile_4d39c7b88f348191ba0107d1f32d2dae"
+   "overview_library_file_id": "libfile_4d39c7b88f348191ba0107d1f32d2dae",
+   "done_at": "2026-12-02T00:55:15.098Z",
+   "done_by": "chlorine-9238",
+   "verified_added_images": 30,
+   "verified_thumbnails": 30,
+   "registration_commit": "43e09fb50091fac2511f872cefb9fc48a46c9acb",
+   "images_commit": "d2e6ea8987add889baa477541e85b07170fd8d13",
+   "records_commit": "4c48e0578a26ca754ca94c2fd80569b530b28188",
+   "thumbnail_workflow_run": 46782314503,
+   "registration_workflow_run": 46782469534
   }
  ]
 }
