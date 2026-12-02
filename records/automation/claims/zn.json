@@ -58,12 +58,12 @@
   {
    "key": "zn",
    "execution": "zinc-662d",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T22:31:33.670Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-02",
    "scope": "anime_25d_paint world selection: six candidates per world; await user selection",
-   "stage": "casual_production",
+   "stage": "registered_verified",
    "candidates": 18,
    "style": "anime_25d_paint",
    "checkpoint_library_file_id": "libfile_9b085711b8a48191b9d87cc6f5c598b9",
@@ -79,6 +79,26 @@
     "normal_per_world": 8,
     "own_per_world": 1,
     "total_casual": 27
+   },
+   "done_at": "2026-12-02T23:28:29.708Z",
+   "done_by": "zinc-662d",
+   "registered": 30,
+   "verification": {
+    "worlds": 3,
+    "casual": 27,
+    "thumbnails": 30,
+    "images_commit": "a3b0030d54bebf5567feb93e9b849036396017c4",
+    "records_commit": "6799a8ebd5b799341512f4d0233eb5375bf9194c",
+    "registration_commit": "823b411bbdf6a9cc9d9e9fa338d21826e5e06ef4",
+    "thumbnail_workflow": {
+     "id": 46994030484,
+     "conclusion": "success"
+    },
+    "registration_workflow": {
+     "id": 46994271688,
+     "conclusion": "success"
+    },
+    "note": "All 30 new-style files registered on shard 2, matching 30 automatic thumbnails. Originals retained without regeneration; historical files unchanged."
    }
   }
  ]
