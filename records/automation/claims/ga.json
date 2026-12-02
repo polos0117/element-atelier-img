@@ -72,7 +72,30 @@
     "ga_mecha_anime_25d_paint_f_casual6.webp",
     "ga_mecha_anime_25d_paint_f_casual7.webp",
     "ga_mecha_anime_25d_paint_f_casual8.webp"
-   ]
+   ],
+   "checkpoint": {
+    "stage": "world_selection",
+    "candidate_count": 18,
+    "world_order": [
+     "fantasy",
+     "steampunk",
+     "mecha"
+    ],
+    "number_designs": {
+     "1": "ours1",
+     "2": "ours1",
+     "3": "ours2",
+     "4": "ours2",
+     "5": "gpt1",
+     "6": "gpt2"
+    },
+    "sheet_library_file_id": "libfile_54aef0460de48191a8a04bce8c003f9f",
+    "bundle_library_file_id": "libfile_10a5cdf3a9808191a44a4118f8862f34",
+    "worktree": "/workspace/worktrees/gallium-e420",
+    "pack": "/workspace/scratch/e4206fb5d334/pack",
+    "manifest": "/workspace/scratch/e4206fb5d334/gallium-selection/manifest.json",
+    "note": "18 separate built-in image_gen generations. Await one selection per world. No selected images registered yet. Original PNG pixels preserved in sheet; quality-90 WebP candidates and exact prompts preserved in bundle."
+   }
   }
  ]
 }
