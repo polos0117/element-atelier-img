@@ -1,0 +1,82 @@
+{
+ "atelier": "element",
+ "card": "sc",
+ "tier": "root",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "sc_steampunk_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_study",
+  "ofam": "everyday",
+  "posture": "sit_lean",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "knees_together",
+  "gaze": "",
+  "time": "overcast",
+  "own": "steampunk",
+  "placeText": "a weather office of her element's kingdom — a wall barometer, hand-drawn weather maps and a tall window on the sky",
+  "ownProp": "a pencil and a rolled weather chart",
+  "light": "low_warm",
+  "expr": "serious",
+  "preset": "table_lean_use",
+  "prop": "0",
+  "outfit": "a weather forecaster look fitted to her body — a short fitted waistcoat over a cropped blouse, a short skirt, sleeve garters and ankle boots",
+  "scene": "she is the forecaster drawing tomorrow's pressure lines on the weather map",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": []
+ },
+ "file": "sc_steampunk_anime_25d_paint_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Scandium (Sc) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a weather office of her element's kingdom — a wall barometer, hand-drawn weather maps and a tall window on the sky\nTime of day: an overcast day — soft, shadowless grey-white light; soft even light, colours calm, no hard shadows.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nOutfit: a weather forecaster look fitted to her body — a short fitted waistcoat over a cropped blouse, a short skirt, sleeve garters and ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated, leaning slightly forward toward the table.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a pencil and a rolled weather chart in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: knees together, feet slightly apart.\nEXPRESSION: level lowered brow, steady unblinking eyes, mouth closed in a straight line, jaw set.\nScene note: she is the forecaster drawing tomorrow's pressure lines on the weather map\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — scandium: a light, soft silvery-white metal with a faint yellowish tarnish, predicted in 1871 as eka-boron in an empty space below boron and found in 1879 in Uppsala in Scandinavian euxenite and gadolinite ore, then quietly shown to fit the prediction exactly, and named for Scandinavia; a pinch of it alloyed into aluminium makes racing-bicycle frames and fighter-jet parts far stronger without adding weight; scandium iodide in metal-halide lamps gives the crisp, sun-like white light of night stadiums and film sets; it is scattered thinly through the earth and rarely gathered in one ore — may show in the outfit's details, motifs or small accessories.\n\nFigure: willowy and long-limbed with soft curves — a full bust, rounded hips and a slender waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-02",
+ "record": "records/sc/steampunk-casual90.anime_25d_paint-ui.json",
+ "own": {
+  "job_ko": "기상 관측소 예보관",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "d55f221ec37df6b729d4b82096c2f0e43ebe829627131d3a3f00819dd62d0c50",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_sha256": "97e1ad0c6b86e9c22416b2d22abe297776eaeda1b1ae47d186b67f88fa478e92",
+  "ref_sha256": "5b0be3b21848eb8ebec4ca2853dd6b35d56c8675ed6133c975a2693a534f57ea"
+ },
+ "execution": "sc-20261202-424",
+ "imported": "2026-12-02",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "d55f221ec37df6b729d4b82096c2f0e43ebe829627131d3a3f00819dd62d0c50",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "One adult woman; original image preserved without regeneration.",
+   "Reference identity and scene reviewed from generated output.",
+   "Output aspect ratio checked against planned slot."
+  ]
+ },
+ "acceptance": "user_approval_2026-12-02 — selection 4,2,4; commit and ordinary main update authorized"
+}
