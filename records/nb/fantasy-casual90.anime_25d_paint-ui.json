@@ -1,0 +1,100 @@
+{
+ "atelier": "element",
+ "card": "nb",
+ "tier": "root",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "nb_fantasy_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_temple",
+  "ofam": "everyday",
+  "posture": "kneel",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "knees_together",
+  "gaze": "camera",
+  "time": "dawn",
+  "own": "fantasy",
+  "placeText": "a funeral road of her element's kingdom — white banners, scattered petals and a stone gate",
+  "light": "back",
+  "spot": "left_third",
+  "depth": "flat",
+  "expr": "serious",
+  "preset": "kneel_clasp",
+  "prop": "",
+  "outfit": "a mourner look fitted to her body — a draped grey veil-wrap off both shoulders over a chest wrap, slit high on the thigh, and bare feet",
+  "scene": "she is a hired mourner who weeps for those who cannot",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "calm.any.1",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": false,
+   "ko": "등 곧게 · 어깨 수평",
+   "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+   "expr": "serious"
+  }
+ },
+ "file": "nb_fantasy_anime_25d_paint_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Niobium (Nb) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a funeral road of her element's kingdom — white banners, scattered petals and a stone gate\nTime of day: dawn — the first pale light, cool and quiet, the sky just turning; a pale lilac sky, mist low on the ground.\nLight direction: backlit — the main light comes from behind her, a bright rim along her hair and shoulders.\nOutfit: a mourner look fitted to her body — a draped grey veil-wrap off both shoulders over a chest wrap, slit high on the thigh, and bare feet, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: kneeling on the ground.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body facing the camera; camera slightly above, looking down at her; she is placed in the left third of the frame, open space of the place to her right; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: knees together, feet slightly apart.\nREACTION: she keeps her back straight and her shoulders loose and level, her head held level and unhurried. Her face shape and features stay exactly as in the attached image.\nScene note: she is a hired mourner who weeps for those who cannot\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — niobium: a soft, grey, ductile metal first found in 1801 in a heavy black stone from New England kept in a London museum and called columbium; long thought the same as tantalum, it was split from it in 1844 and named for Niobe, daughter of Tantalus, who wept for her fourteen lost children until she turned to a stone that still weeps on a mountainside; an electric current grows a thin oxide on it that shines blue, violet, gold or green by its thickness, used for body jewellery; cooled near absolute zero it carries current without resistance in the great superconducting magnets of scanners and particle accelerators — may show in the outfit's details, motifs or small accessories.\n\nFigure: petite, small-framed — keep this exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-03",
+ "record": "records/nb/fantasy-casual90.anime_25d_paint-ui.json",
+ "own": {
+  "job_ko": "장례 곡비",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "8d30e3d59b18ea3fbe8e7b1aa5606182f404b2bbface4bdad1f84bf740527f13",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "faf50aa96bc965891327a2356893b6fc1d180586c6be4cf4723f6ad2d2d03aa5",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "Generated once; preserved without regeneration."
+ },
+ "execution": "niobium-2efa",
+ "imported": "2026-12-03",
+ "acceptance": "사용자 사전 승인 및 세계컷 선택 1 5 1",
+ "qa": {
+  "reviewer": "GPT",
+  "image_sha256": "faf50aa96bc965891327a2356893b6fc1d180586c6be4cf4723f6ad2d2d03aa5",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "One adult main woman with the chosen reference face, eye colour and hairstyle family. No gross extra or detached main-character limb observed in the rendered image.",
+   "Kneeling figure in a mourning-stone setting; hands are placed on knees rather than clasped and the professional mourning action is weak."
+  ],
+  "cause": "Where deviation is described, the model prioritised reference ornament or event action over wardrobe and pose instructions. No regeneration performed."
+ }
+}

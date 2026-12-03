@@ -1,0 +1,22 @@
+{
+  "status": "generated_preserved_with_deviations",
+  "selection": {
+    "fantasy": 1,
+    "steampunk": 5,
+    "mecha": 1
+  },
+  "images": 30,
+  "cross_world_plan_check": {
+    "passed": false,
+    "cause": "World plans were generated individually before the other worlds actual scene records existed. Planning used previous usage and reservation plans, but the cross-world check detects these repetitions after all actual records exist. Generated results are preserved as requested.",
+    "repeated": [
+      "nation_camp in fantasy2 and steampunk2",
+      "homewear/oversized_tee in fantasy2 and mecha2",
+      "drape/sea_nymph in fantasy4 and steampunk6",
+      "lean_in_close in fantasy5 and steampunk2",
+      "chin_close in steampunk1 and mecha5"
+    ]
+  },
+  "world_text_guard": "passed — no protected source fields changed",
+  "note": "Per-image qa records include wardrobe, prop and pose differences; no regeneration was performed."
+}
