@@ -40,11 +40,11 @@
   {
    "key": "ge",
    "execution": "element-ge-0b7e",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T23:18:35.413Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-02",
-   "stage": "awaiting_world_selection",
+   "stage": "complete",
    "style": "anime_25d_paint",
    "candidates": 18,
    "world_order": [
@@ -65,7 +65,27 @@
    "workspace": "/workspace/scratch/0b7e0e7685b5",
    "code_worktree": "/workspace/worktrees/germanium-0b7e",
    "record_worktree": "/workspace/worktrees/germanium-records-0b7e",
-   "qa_notes": "Steam clock/gauge numerals retained; no regeneration. All 18 originals 1024x1536, unique hashes recorded in bundle."
+   "qa_notes": "Steam clock/gauge numerals retained; no regeneration. All 18 originals 1024x1536, unique hashes recorded in bundle.",
+   "done_at": "2026-12-03T11:07:00.558Z",
+   "done_by": "element-ge-0b7e",
+   "selection": {
+    "fantasy": 4,
+    "steampunk": 3,
+    "mecha": 3
+   },
+   "completed_images": 30,
+   "casual_index_rows": 27,
+   "images_commit": "4193e8be532c611385101342bde2ced27ad659b5",
+   "records_commit": "c7e20baae8c131c973f9d75920e8c472baa4c728",
+   "registration_commit": "4d1d457dd26ca8fcc0779ce6d565064916026487",
+   "thumbnail_workflow": 47091934645,
+   "registration_workflow": 47091996175,
+   "final_sheet": {
+    "library_file_id": "libfile_f97dd70e6d9c8191a9c59c394c89febd"
+   },
+   "final_bundle": {
+    "library_file_id": "libfile_827d70bf43088191980ed911640af021"
+   }
   }
  ]
 }
