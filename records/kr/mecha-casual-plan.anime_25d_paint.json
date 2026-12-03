@@ -1,0 +1,388 @@
+{
+ "card": "kr",
+ "world": "mecha",
+ "seed": 361617,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:jojo/bunny · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/0b7e0e7685b5/usage",
+ "shadeRead": "/workspace/scratch/0b7e0e7685b5/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_sculpt_shell",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "sand",
+   "event": "float_pop",
+   "time": "day_indoor",
+   "turn": "front",
+   "ostyle": {
+    "material": "glossy_swim",
+    "pattern": "dot"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "aloof.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "안 움직임 · 고개만 돌림",
+    "en": "she has not moved at all except to turn her head away, her body still angled aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lounger_drink",
+   "use": "compass_hold",
+   "kind": "hold",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "legs_extended",
+   "gaze": "camera",
+   "item": "hw_waffle_set",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "sapphire",
+   "denier": "d40",
+   "event": "el_kr_egg",
+   "time": "night",
+   "hair": "side_tail",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "raise_chest",
+   "use": "phone_selfie",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bunny",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "jojo",
+    "character": "Jolyne Cujoh",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime"
+   },
+   "situ": "wet",
+   "time": "dawn",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_observatory",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "book_hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "wk_knit_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "kelly",
+   "denier": "d60",
+   "time": "lamplight",
+   "light": "top",
+   "spot": "right_third",
+   "turn": "left",
+   "ostyle": {
+    "layer": "cardigan",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "aloof",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "spa_hammam",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "edge_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_fringe_dress",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "powder_pink",
+   "time": "fluorescent",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "material": "vinyl",
+    "acc": "hair_ribbon"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "움츠려 몸 반쯤 돌림",
+    "en": "she has shrunk back from the people around her, shoulders drawn up, her chin tucked low and her body turned half away",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_lookback",
+   "use": "lantern_low",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "gt_batwing",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "acid_yellow",
+   "event": "laundry_rush",
+   "time": "golden",
+   "spot": "right_third",
+   "ostyle": {
+    "material": "lace_trim",
+    "fit": "tailored",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a jeweller's bench with a loupe lamp",
+    "a ryokan guest room",
+    "a fashion runway under white spotlights",
+    "an amusement-park carousel at rest",
+    "a kitchen or galley in her element's kingdom",
+    "the grand staircase of an old castle",
+    "the helm of a white sailing yacht heeling gently on a blue sea",
+    "a desert oasis at golden hour",
+    "a retro-futurist home of rounded chrome appliances and soft panels — standing",
+    "a garden with a pond in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "a board-game café — holds a smartphone up at arm's length to take a selfie",
+    "a hilltop observatory with its dome open to a clear night sky — holds a book closed against her chest",
+    "a domed marble hammam with warm stone slabs and brass bowls — holds a slim sealed glass tube glowing a faint smoky white-violet in both hands in front of her",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "temper": {
+    "base": "aloof",
+    "second": "shy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a jeweller's bench with a loupe lamp",
+    "a ryokan guest room",
+    "a fashion runway under white spotlights",
+    "an amusement-park carousel at rest",
+    "a kitchen or galley in her element's kingdom",
+    "the grand staircase of an old castle",
+    "the helm of a white sailing yacht heeling gently on a blue sea",
+    "a desert oasis at golden hour",
+    "a retro-futurist home of rounded chrome appliances and soft panels — standing",
+    "a garden with a pond in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "a board-game café — holds a smartphone up at arm's length to take a selfie",
+    "a hilltop observatory with its dome open to a clear night sky — holds a book closed against her chest",
+    "a domed marble hammam with warm stone slabs and brass bowls — holds a slim sealed glass tube glowing a faint smoky white-violet in both hands in front of her",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "aloof",
+    "second": "shy"
+   }
+  }
+ ]
+}
