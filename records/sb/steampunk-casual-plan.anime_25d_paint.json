@@ -1,0 +1,390 @@
+{
+ "card": "sb",
+ "world": "steampunk",
+ "seed": 5144,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:marvel_endgame/bikini · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/f3507ed75735/usage",
+ "shadeRead": "/workspace/scratch/f3507ed75735/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "home_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_sideribbon_cutout",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "ultraviolet",
+   "time": "day_indoor",
+   "hair": "one_side",
+   "light": "top",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "pattern": "stripe"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "compass_hold",
+   "kind": "hold",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "glamping_knit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "fuchsia",
+   "event": "blossom_branch",
+   "time": "night",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "earrings",
+    "pattern": "dot"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 들킨 얼굴",
+    "en": "for once she is the one caught out: her shoulders hunched, her eyes wide and guilty",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "gc_bikini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Loki",
+    "cut": "bikini",
+    "round": 1,
+    "source": "anime"
+   },
+   "event": "el_sb_company",
+   "time": "night",
+   "depth": "deep",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_kiln",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "pocket_look",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "pocket",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "of_blazer_dress",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "mid_wash",
+   "denier": "d80",
+   "time": "fluorescent",
+   "light": "low_warm",
+   "spot": "left_third",
+   "turn": "left",
+   "ostyle": {
+    "wear": "collar_open"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.stranger.1+glutton.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 반쯤 돌려 어깨로 숨김 · 먹다 만 빵을 입가에",
+    "en": "she has turned half away from the people around her, one shoulder hunched up as if hiding a secret, her head cocked; her left hand holds a half-eaten pastry right by her mouth, a crumb on her lower lip",
+    "expr": "mischievous"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "car_seat",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "sundress_backless",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "peach",
+   "event": "stopped_working.camera",
+   "time": "forenoon",
+   "weather": "summer",
+   "turn": "right",
+   "ostyle": {
+    "pattern": "floral"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_cloudpavilion",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_low",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "hip",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "heritage_couture",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "charcoal",
+   "situ": "wind",
+   "light": "dappled",
+   "spot": "right_third",
+   "turn": "left",
+   "ostyle": {
+    "material": "sequin",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — standing",
+    "an amusement-park carousel at rest — standing",
+    "a chandelier ballroom at a masquerade — ties the ribbons of a masquerade mask on a stick behind her head",
+    "inside a vintage tram rolling through the city — standing and leaning her upper body forward toward the camera from the hips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — perched on a ledge or edge",
+    "a study or library in her element's kingdom — kneeling on the ground",
+    "the wicker basket of a hot-air balloon drifting at sunrise — standing",
+    "a bright bathroom with a mirror — standing",
+    "a forest path in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "a glass and pottery workshop with a glowing kiln — holds a small white alabaster kohl jar at chest height",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "an open pavilion floating above a sea of clouds at sunrise — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — standing",
+    "an amusement-park carousel at rest — standing",
+    "a chandelier ballroom at a masquerade — ties the ribbons of a masquerade mask on a stick behind her head",
+    "inside a vintage tram rolling through the city — standing and leaning her upper body forward toward the camera from the hips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — perched on a ledge or edge",
+    "a study or library in her element's kingdom — kneeling on the ground",
+    "the wicker basket of a hot-air balloon drifting at sunrise — standing",
+    "a bright bathroom with a mirror — standing",
+    "a forest path in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "a glass and pottery workshop with a glowing kiln — holds a small white alabaster kohl jar at chest height",
+    "the driver's seat of a small car parked on a quiet street — seated on a chair",
+    "an open pavilion floating above a sea of clouds at sunrise — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "work_moment",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   }
+  }
+ ]
+}
