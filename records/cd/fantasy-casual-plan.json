@@ -1,10 +1,10 @@
 {
  "card": "cd",
  "world": "fantasy",
- "seed": 870972466,
+ "seed": 386822188,
  "tree": 2,
- "style": "jp_paint_anime",
- "required": "swimwear · nation · cosplay:street_fighter_2/leotard · situ:slit · ofree · gfree:lingerie+free",
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:dc_justice_league/backless · situ:strap · ofree · gfree:lingerie+free",
  "slots": [
   1,
   2,
@@ -12,98 +12,136 @@
   4,
   5,
   6,
-  7
+  7,
+  8
  ],
  "fresh": false,
- "cosplayRead": "/workspace/scratch/3a193b98d9dc/element-atelier-img,/workspace/scratch/cb10edef41d6/sam-atelier-img,/workspace/scratch/4fe4ea8593fd/pkm-atelier-img-4",
- "shadeRead": "/workspace/scratch/3a193b98d9dc/element-atelier-img",
+ "cosplayRead": "/workspace/worktrees/cadmium-finish-records-a455",
+ "shadeRead": "/workspace/worktrees/cadmium-finish-records-a455",
  "cuts": [
   {
    "n": 1,
    "era": "fantasy",
-   "place": "fx_mirror",
+   "place": "fx_circus",
    "ofam": "swimwear",
    "treeV": 2,
    "prop": "",
-   "preset": "side_chair_cross",
-   "use": "fan_hold",
-   "posture": "sit_chair",
-   "support": "back_seat",
+   "preset": "lace_stool",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
    "frame": "full_body",
    "body": "side",
    "head": "with_body",
    "camera": "eye",
-   "right": "prop",
-   "left": "lap",
-   "legs": "cross_legs",
-   "gaze": "camera",
-   "item": "halter_bikini",
-   "expr": "nostalgic",
+   "right": "lace_tie",
+   "left": "lace_tie",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_couture_crystal",
+   "expr": "focused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "color": "mono",
-   "shade": "graphite",
-   "hair": "down"
+   "color": "neon",
+   "shade": "electric_blue",
+   "event": "first_try.violin",
+   "time": "day_indoor",
+   "hair": "side_tail",
+   "light": "low_warm",
+   "turn": "right",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "anklet"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
   },
   {
    "n": 2,
    "era": "nation",
-   "place": "nation_room",
+   "place": "nation_forest",
    "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "chin_close",
+   "preset": "floor_rear_3q",
    "use": "",
-   "posture": "sit_chair",
+   "posture": "sit_floor",
    "support": "none",
-   "frame": "face_close",
-   "body": "front_3q",
+   "frame": "environmental",
+   "body": "rear_3q",
    "head": "with_body",
    "camera": "eye",
-   "right": "chin_table",
-   "left": "out",
+   "right": "natural",
+   "left": "natural",
    "legs": "",
-   "gaze": "window",
-   "item": "light_slip",
-   "expr": "serious",
+   "gaze": "horizon",
+   "item": "hw_hoodie_dress",
+   "expr": "calm",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
+   "aspect": "3:2",
    "unlocked": [],
-   "color": "pattern",
-   "shade": "plaid",
-   "time": "night",
-   "weather": "rain",
-   "light": "low_warm",
-   "depth": "flat"
+   "color": "metallic",
+   "shade": "rose_gold",
+   "event": "el_cd_easel",
+   "hair": "pinned_up",
+   "spot": "right_third",
+   "ostyle": {
+    "acc": "anklet",
+    "pattern": "lace"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
   },
   {
    "n": 3,
    "era": "now",
-   "place": "stage_convention",
+   "place": "stage_event",
    "ofam": "game_cosplay",
    "treeV": 2,
    "prop": "",
-   "preset": "crossed_wall",
-   "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
+   "preset": "lookback_raise",
+   "use": "phone_selfie",
+   "posture": "stand",
+   "support": "none",
    "frame": "chest_up",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "arms_crossed",
-   "left": "arms_crossed",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
    "legs": "",
    "gaze": "camera",
-   "item": "gc_leotard",
-   "expr": "gentle",
+   "item": "gc_backless",
+   "expr": "wink",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
@@ -111,120 +149,243 @@
    "aspect": "2:3",
    "unlocked": [],
    "cosplay": {
-    "game": "street_fighter_2",
-    "character": "M. Bison",
-    "cut": "leotard",
-    "round": 1
+    "game": "dc_justice_league",
+    "character": "Superman",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime"
    },
-   "light": "side"
+   "situ": "strap",
+   "kind": "raise",
+   "time": "fluorescent",
+   "light": "top",
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
   },
   {
    "n": 4,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "dangle_far",
+   "gaze": "horizon",
+   "item": "luminous_circuit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "light_wash",
+   "time": "lamplight",
+   "light": "side",
+   "depth": "deep",
+   "ostyle": {
+    "material": "sheer_layer",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "spa_lounge",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sea_nymph",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "oatmeal",
+   "time": "lamplight",
+   "hair": "braid",
+   "light": "side",
+   "turn": "left",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   },
+   "reaction": {
+    "id": "mischievous.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "비밀 나누듯 비뚜름한 웃음",
+    "en": "she flashes the lens a sly sideways smirk with one eyebrow cocked, as if sharing a secret",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 6,
    "era": "site",
    "place": "site_mint",
    "ofam": "workwear",
    "treeV": 2,
-   "prop": "0",
-   "preset": "counter_cup",
-   "use": "sig_hold",
-   "kind": "hold",
-   "posture": "lean_rail",
+   "prop": "",
+   "preset": "desk_work",
+   "use": "glass_table",
+   "posture": "sit_lean",
    "support": "none",
    "frame": "waist_up",
-   "body": "side",
+   "body": "front_3q",
    "head": "with_body",
    "camera": "eye",
    "right": "prop",
-   "left": "rail",
+   "left": "prop",
    "legs": "",
-   "gaze": "at_prop",
-   "item": "utility_vest_shorts",
-   "expr": "nostalgic",
+   "gaze": "",
+   "item": "coverall_tied",
+   "expr": "determined",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
+   "aspect": "1:1",
    "unlocked": [],
-   "color": "vivid",
-   "shade": "fuchsia",
-   "time": "lamplight",
-   "light": "top"
-  },
-  {
-   "n": 5,
-   "era": "fantasy",
-   "place": "fx_pirate_ship",
-   "ofam": "bridal",
-   "treeV": 2,
-   "prop": "",
-   "preset": "walk_away",
-   "use": "lantern_low",
-   "kind": "hold",
-   "posture": "walk",
-   "support": "none",
-   "frame": "environmental",
-   "body": "back",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "down",
-   "legs": "walk_stride",
-   "gaze": "horizon",
-   "item": "open_back_gown",
-   "expr": "",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
+   "color": "pattern",
+   "shade": "polka",
+   "denier": "d80",
+   "event": "wear_mech_smudge",
+   "time": "fluorescent",
+   "light": "low_warm",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "material": "tweed",
+    "acc": "round_glasses",
+    "pattern": "plain"
    },
-   "aspect": "2:3",
-   "unlocked": [],
-   "color": "denim",
-   "shade": "chambray",
-   "situ": "slit",
-   "time": "morning",
-   "hair": "hat",
-   "light": "back",
-   "view": "foreground"
-  },
-  {
-   "n": 6,
-   "treeV": 2,
-   "sfree": true,
-   "ofree": true,
-   "recent": [
-    "a mirrored labyrinth of endless reflections and soft coloured light — holds a folding fan open near her chest",
-    "her own room in a house of her element's kingdom — seated on a chair",
-    "a convention photo zone under ring lights — standing",
-    "a mint vault of stacked gold bars — holds a small sealed glass jar of blazing cadmium-yellow pigment powder at chest height",
-    "the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side"
-   ],
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 7,
    "treeV": 2,
    "sfree": true,
-   "gfree": "lingerie",
-   "gsitu": "free",
+   "ofree": true,
    "recent": [
-    "a mirrored labyrinth of endless reflections and soft coloured light — holds a folding fan open near her chest",
-    "her own room in a house of her element's kingdom — seated on a chair",
-    "a convention photo zone under ring lights — standing",
-    "a mint vault of stacked gold bars — holds a small sealed glass jar of blazing cadmium-yellow pigment powder at chest height",
-    "the deck of a tall wooden sailing ship at sea — holds a small hand lantern low at her side"
+    "an inn or tavern of her element's kingdom at night — holds a small painted tinplate toy soldier standing at attention at chest height",
+    "a preserved railway dining car during a costume evening, a polished pewter lunch box open on the dining table in the foreground — dressed as an adult vintage dining-car stewardess, she lifts the lid of an inherited tin lunch box and",
+    "an old seaside roller-skating pavilion with a broad wooden rail, sunlit checkerboard floor and sea visible through open windows — she is taking a slow first lap on rented skates, keeping one hand on the rail and the other hand open ahead",
+    "a chandelier ballroom at a masquerade — standing at a work surface",
+    "an airport lounge — standing at a waist-high railing or sill",
+    "a mint vault of stacked gold bars — holds a small painted tinplate toy soldier standing at attention up beside her face",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "a circus tent ring under a striped canopy — seated sideways on a stool or bench",
+    "a forest path in her element's kingdom — sitting on the ground",
+    "a themed costume event venue with props and a photo wall — holds a smartphone up at arm's length to take a selfie",
+    "a vast fantasy library of towering shelves — perched on a ledge or edge",
+    "a quiet spa lounge of robes — holds a small sealed glass jar of blazing cadmium-yellow pigment powder up beside her face",
+    "a mint vault of stacked gold bars — examines a small object on the table through a magnifying glass"
    ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small painted tinplate toy soldier standing at attention at chest height",
+    "a preserved railway dining car during a costume evening, a polished pewter lunch box open on the dining table in the foreground — dressed as an adult vintage dining-car stewardess, she lifts the lid of an inherited tin lunch box and",
+    "an old seaside roller-skating pavilion with a broad wooden rail, sunlit checkerboard floor and sea visible through open windows — she is taking a slow first lap on rented skates, keeping one hand on the rail and the other hand open ahead",
+    "a chandelier ballroom at a masquerade — standing at a work surface",
+    "an airport lounge — standing at a waist-high railing or sill",
+    "a mint vault of stacked gold bars — holds a small painted tinplate toy soldier standing at attention up beside her face",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "a circus tent ring under a striped canopy — seated sideways on a stool or bench",
+    "a forest path in her element's kingdom — sitting on the ground",
+    "a themed costume event venue with props and a photo wall — holds a smartphone up at arm's length to take a selfie",
+    "a vast fantasy library of towering shelves — perched on a ledge or edge",
+    "a quiet spa lounge of robes — holds a small sealed glass jar of blazing cadmium-yellow pigment powder up beside her face",
+    "a mint vault of stacked gold bars — examines a small object on the table through a magnifying glass"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "mischievous"
+   }
   }
  ]
 }
