@@ -1,0 +1,384 @@
+{
+ "card": "hf",
+ "world": "steampunk",
+ "seed": 720123,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · roleplay · cosplay:my_hero_academia/sheer_robe · situ:sweat · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "evening_hotel",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "glass_sip",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_couture_fringe",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "aubergine",
+   "event": "float_pop",
+   "time": "golden",
+   "turn": "right",
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "hair_ribbon"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "clasp_low",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "clasp_both",
+   "left": "clasp_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "satin_pyjamas",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "butter",
+   "time": "dusk",
+   "hair": "hairband",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "oversized",
+    "pattern": "stripe"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "shy.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨로 얼굴 반 가리고 눈만",
+    "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_sheer_robe",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "my_hero_academia",
+    "character": "Mt. Lady",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime"
+   },
+   "event": "qt_cold_cup_cheek",
+   "light": "top",
+   "turn": "front",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "lookback_raise",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_event_staff_gown",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "kelly",
+   "time": "dawn",
+   "weather": "spring",
+   "light": "back",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "baseball_diamond",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "gun_aim",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "running_set",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "ivory",
+   "situ": "sweat",
+   "time": "morning",
+   "turn": "left",
+   "ostyle": {
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_shipyard",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_low",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "edge_brace",
+   "left": "natural",
+   "legs": "dangle",
+   "gaze": "camera",
+   "item": "club_cutout",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "mid_wash",
+   "event": "el_hf_shadow",
+   "time": "overcast",
+   "hair": "down",
+   "light": "dappled",
+   "turn": "right",
+   "ostyle": {
+    "material": "vinyl",
+    "fit": "tailored",
+    "acc": "clear_glasses",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "멈춰서 고개만 살짝",
+    "en": "she has gone completely still with her head tilted a little toward it, her shoulders relaxed and her back straight",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a short up beside her face",
+    "a warm hotel sunroom with breakfast tables and leafy plants — standing from a low chair to greet the morning, her decorative detachable skirt panel remains on the chair and reveals the matching opaque tap shorts beneath",
+    "a small vintage record-listening booth overlooking a rainy Copenhagen street — listening to a favourite waltz while watching raindrops race down the window",
+    "a desert oasis at golden hour — standing",
+    "a photographic darkroom under red safelight — holds a short up beside her face",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing with one foot up on a step",
+    "a forest path in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "an open-air hot spring among steaming rocks — standing",
+    "a hotel suite with a city view and an open suitcase — brings a cocktail glass to her lips",
+    "a forest path in her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "the deck of a tall wooden sailing ship at sea — holds a short up beside her face",
+    "a sunny baseball diamond — aims a bright plastic water gun playfully toward the camera",
+    "a shipyard slipway beside a half-built steel hull — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a short up beside her face",
+    "a warm hotel sunroom with breakfast tables and leafy plants — standing from a low chair to greet the morning, her decorative detachable skirt panel remains on the chair and reveals the matching opaque tap shorts beneath",
+    "a small vintage record-listening booth overlooking a rainy Copenhagen street — listening to a favourite waltz while watching raindrops race down the window",
+    "a desert oasis at golden hour — standing",
+    "a photographic darkroom under red safelight — holds a short up beside her face",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing with one foot up on a step",
+    "a forest path in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "an open-air hot spring among steaming rocks — standing",
+    "a hotel suite with a city view and an open suitcase — brings a cocktail glass to her lips",
+    "a forest path in her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "the deck of a tall wooden sailing ship at sea — holds a short up beside her face",
+    "a sunny baseball diamond — aims a bright plastic water gun playfully toward the camera",
+    "a shipyard slipway beside a half-built steel hull — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   }
+  }
+ ]
+}

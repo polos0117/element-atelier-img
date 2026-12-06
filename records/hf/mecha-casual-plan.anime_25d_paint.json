@@ -1,0 +1,384 @@
+{
+ "card": "hf",
+ "world": "mecha",
+ "seed": 720124,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · lingerie · cosplay:bleach/mini_dress · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_hw_buckle",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "liquid_silver",
+   "event": "qt_raindrop_nose",
+   "time": "dawn",
+   "light": "back",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "textured_swim",
+    "pattern": "floral"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "compass_read",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "oversized_tee",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "lilac_stripe",
+   "event": "el_hf_calm",
+   "time": "noon",
+   "light": "side",
+   "spot": "left_third",
+   "turn": "right",
+   "ostyle": {
+    "material": "knit",
+    "wear": "off_shoulder",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "작게 끄덕 · 어깨 수평",
+    "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "home_bedroom",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_mini_dress",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "bleach",
+    "character": "Retsu Unohana",
+    "cut": "mini_dress",
+    "round": 1,
+    "source": "anime"
+   },
+   "time": "night",
+   "weather": "night_snow",
+   "light": "top",
+   "turn": "front",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "qipao_silk_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "mint",
+   "time": "lamplight",
+   "light": "low_warm",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "pattern": "plain"
+   },
+   "moment": "confetti",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "spa_sauna",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_lookback",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "legs_bent_side",
+   "gaze": "camera",
+   "item": "moon_priestess",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "fluorescent",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "shy.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨로 얼굴 반 가리고 눈만",
+    "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_furnace",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "dongtan_knit_mini",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "oxblood",
+   "event": "paint_smear",
+   "time": "day_indoor",
+   "hair": "braid",
+   "spot": "right_third",
+   "turn": "right",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "tailored",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a short up beside her face",
+    "a warm hotel sunroom with breakfast tables and leafy plants — standing from a low chair to greet the morning, her decorative detachable skirt panel remains on the chair and reveals the matching opaque tap shorts beneath",
+    "a small vintage record-listening booth overlooking a rainy Copenhagen street — listening to a favourite waltz while watching raindrops race down the window",
+    "a desert oasis at golden hour — standing",
+    "a photographic darkroom under red safelight — holds a short up beside her face",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing with one foot up on a step",
+    "a forest path in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "an open-air hot spring among steaming rocks — standing",
+    "a floating sky garden of hanging vines and flowering terraces above the clouds — standing",
+    "a military camp tent or ready room in her element's kingdom — reads a brass compass held level in both hands",
+    "her bedroom — standing and leaning her upper body forward toward the camera from the hips",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a short in both hands in front of her",
+    "a wooden sauna and cold plunge with a cooling lounge — sitting on the ground",
+    "a steelworks floor beside a glowing blast furnace — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a short up beside her face",
+    "a warm hotel sunroom with breakfast tables and leafy plants — standing from a low chair to greet the morning, her decorative detachable skirt panel remains on the chair and reveals the matching opaque tap shorts beneath",
+    "a small vintage record-listening booth overlooking a rainy Copenhagen street — listening to a favourite waltz while watching raindrops race down the window",
+    "a desert oasis at golden hour — standing",
+    "a photographic darkroom under red safelight — holds a short up beside her face",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing with one foot up on a step",
+    "a forest path in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "an open-air hot spring among steaming rocks — standing",
+    "a floating sky garden of hanging vines and flowering terraces above the clouds — standing",
+    "a military camp tent or ready room in her element's kingdom — reads a brass compass held level in both hands",
+    "her bedroom — standing and leaning her upper body forward toward the camera from the hips",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a short in both hands in front of her",
+    "a wooden sauna and cold plunge with a cooling lounge — sitting on the ground",
+    "a steelworks floor beside a glowing blast furnace — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   }
+  }
+ ]
+}
