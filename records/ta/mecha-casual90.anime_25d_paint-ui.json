@@ -1,0 +1,99 @@
+{
+ "atelier": "element",
+ "card": "ta",
+ "tier": "root",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "ta_mecha_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_study",
+  "ofam": "everyday",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "face_close",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "chin_table",
+  "left": "out",
+  "use": "",
+  "legs": "",
+  "gaze": "window",
+  "time": "day_indoor",
+  "own": "mecha",
+  "placeText": "an edit suite of her element's kingdom — wide monitors of frozen frames, a glowing timeline and a dark room",
+  "depth": "flat",
+  "expr": "soft_smile",
+  "preset": "chin_close",
+  "prop": "",
+  "outfit": "an editor look fitted to her body — an oversized shirt slipping off one shoulder over a bandeau, bike shorts and socks",
+  "scene": "she is the trailer editor cutting a teaser that shows everything but the ending",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "aloof",
+   "second": "charming"
+  },
+  "reaction": {
+   "id": "charming.familiar.2",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "고개 갸웃 · 어깨 으쓱",
+   "en": "her head is tilted far to one side and her shoulders scrunched up cutely as she admires her own things",
+   "expr": "soft_smile"
+  }
+ },
+ "file": "ta_mecha_anime_25d_paint_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Tantalum (Ta) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: an edit suite of her element's kingdom — wide monitors of frozen frames, a glowing timeline and a dark room\nTime of day: daytime indoors — bright, even light filling the room; daylight bouncing softly off pale walls.\nOutfit: an editor look fitted to her body — an oversized shirt slipping off one shoulder over a bandeau, bike shorts and socks, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated on a chair.\nCOMPOSITION: a close-up of her face and hair; body turned three-quarters toward the camera; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand cups her chin, that elbow resting on the table, her elbow on the table — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nREACTION: her head is tilted far to one side and her shoulders scrunched up cutely as she admires her own things. Her face shape and features stay exactly as in the attached image.\nScene note: she is the trailer editor cutting a teaser that shows everything but the ending\n\nFraming: a close-up — her face and hair fill most of the frame and the bottom edge crosses at her collarbones; nothing below the shoulders shows, and her hands and anything she holds stay below the frame unless raised to her face.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — tantalum: a dense, hard blue-grey metal named in 1802 for Tantalus, the king of myth punished to stand in water that drew away whenever he bent to drink, beneath fruit that lifted out of reach, because its oxide sat in strong acid without taking up any of it; nearly untouched even by aqua regia, it gave the word tantalize; for decades it was confused with its twin metal, which in 1844 was split from it and named for his daughter Niobe; the body accepts it without harm, so it makes bone implants and surgical clips; tiny tantalum capacitors hide inside phones — may show in the outfit's details, motifs or small accessories.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-06",
+ "refDesign": "gpt_free",
+ "record": "records/ta/mecha-casual90.anime_25d_paint-ui.json",
+ "own": {
+  "job_ko": "영화 예고편 편집자",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "7a8c99b8ce9ca89e501069b6e082cfad49b04b6d78d9d7dddbc9e4d82b806a3e",
+  "ref_sha256": "0e60ec16078c85e2a84c398a128c41082b9d58a616384503b04b7a6184a3bb86",
+  "refDesign": "gpt2",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_sha256": "a446f56be6e61a0d30566199747173d1f9eb80c673be5ad5b1db0d271f5b4a93",
+  "own": {
+   "level": "bold",
+   "tries": 1,
+   "blocked": []
+  }
+ },
+ "execution": "element-ta-007b90",
+ "imported": "2026-12-06",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "7a8c99b8ce9ca89e501069b6e082cfad49b04b6d78d9d7dddbc9e4d82b806a3e",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Editor role and reference identity visible; monitor UI includes a question-mark glyph and small interface writing beyond allowed Ta/73."
+  ]
+ },
+ "acceptance": "User authorized normal main updates; no regeneration for exposure review"
+}
