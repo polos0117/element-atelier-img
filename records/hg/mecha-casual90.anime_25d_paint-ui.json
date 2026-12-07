@@ -1,0 +1,97 @@
+{
+ "atelier": "element",
+ "card": "hg",
+ "tier": "root",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "hg_mecha_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_cockpit",
+  "ofam": "everyday",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "wheel_both",
+  "left": "wheel_both",
+  "use": "",
+  "legs": "",
+  "gaze": "horizon",
+  "weather": "snow",
+  "time": "dusk",
+  "own": "mecha",
+  "placeText": "a parcel-drone control station of her element's kingdom — a pilot seat, a control yoke in front of her and a wide canopy over a city of landing pads",
+  "light": "two_tone",
+  "expr": "focused",
+  "preset": "drive_seat",
+  "prop": "",
+  "outfit": "a flight controller suit fitted to her body — a cropped zip jacket open over a sports-bra top, high-waisted flight shorts and a slim headset",
+  "scene": "she is a delivery-drone controller guiding a flight in",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "mischievous",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "nimble.familiar.2",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "벌써 다음으로 고개",
+   "en": "her shoulders are light and her head quick, already turning to the next thing before the last is done",
+   "expr": "focused"
+  }
+ },
+ "file": "hg_mecha_anime_25d_paint_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Mercury (Hg) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a parcel-drone control station of her element's kingdom — a pilot seat, a control yoke in front of her and a wide canopy over a city of landing pads\nWeather / season: a snowy day — snow falls or lies outside, with frost on any window.\nTime of day: dusk — blue hour, lights coming on; the first lamps lit inside, blue dusk in the window.\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a flight controller suit fitted to her body — a cropped zip jacket open over a sports-bra top, high-waisted flight shorts and a slim headset, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: both hands rest on the wheel in front of her.\nREACTION: her shoulders are light and her head quick, already turning to the next thing before the last is done. Her face shape and features stay exactly as in the attached image.\nScene note: she is a delivery-drone controller guiding a flight in\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — mercury: the only metal that is liquid at room temperature — quicksilver that pools, beads into round mirror droplets and rolls away from any touch; born from blood-red cinnabar ore, the vermilion of lacquer and seal paste; the living metal of the alchemists, named for Mercury the winged messenger god; the silver column rising in thermometers and barometers, the tin amalgam behind old mirrors; beautiful but poisonous, quick and capricious — may show in the outfit's details, motifs or small accessories.\n\nFigure: slender-limbed yet full-busted with rounded hips and a narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-07",
+ "record": "records/hg/mecha-casual90.anime_25d_paint-ui.json",
+ "own": {
+  "job_ko": "드론 택배 관제사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (built-in)",
+  "endpoint": "images/edits",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "a33203214362c79f81d36866baed38e2612240c813d5df1f9c219e7b545a0b10",
+  "ref_sha256": "ed3ace85f5097b0eadc434ef84fe5ea1d6c230f2e894c65c9f1092abe51188b6",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "prompt_sha256": "9da94778856ead739b2774c30bb96ab348cd225b8b76b4bf8fb8aa23d3abe0ac",
+  "note": "Generated original preserved; no post-generation regeneration."
+ },
+ "qa": {
+  "reviewer": "element-mercury-182ebe",
+  "image_sha256": "a33203214362c79f81d36866baed38e2612240c813d5df1f9c219e7b545a0b10",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "One principal adult woman; reference hair and eye colours and face retained.",
+   "No obvious additional or disconnected limb in visual review.",
+   "Aspect ratio matches plan; registration WebP uses planned dimensions."
+  ],
+  "cause": ""
+ },
+ "execution": "element-mercury-182ebe",
+ "imported": "2026-12-08",
+ "acceptance": "User selected fantasy 3 / steampunk 2 / mecha 2 and authorized records, images and normal main updates."
+}

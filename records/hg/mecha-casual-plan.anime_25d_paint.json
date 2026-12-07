@@ -1,0 +1,410 @@
+{
+ "card": "hg",
+ "world": "mecha",
+ "seed": 655606037,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:castlevania_sotn/swim · situ:sleeves_up · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../mercury/usage",
+ "shadeRead": "../mercury/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vside_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "back_strap",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "event": "hide_behind.sun_hat",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "knit_dress_home",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "ink_teal",
+   "time": "dusk",
+   "light": "dappled",
+   "turn": "left",
+   "ostyle": {
+    "fit": "oversized",
+    "layer": "sheer_shirt",
+    "acc": "hair_ribbon",
+    "pattern": "stripe"
+   },
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "pool_party",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_swim__highleg_onepiece",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "castlevania_sotn",
+    "character": "Alucard",
+    "cut": "swim",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_swim__highleg_onepiece",
+     "design": "swimwear.highleg_onepiece",
+     "ko": "하이레그 원피스",
+     "en": "a high-leg one-piece swimsuit with a high neckline",
+     "features": [
+      "allure",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "highleg_onepiece"
+     },
+     "group": "onepiece"
+    }
+   },
+   "event": "el_hg_planet",
+   "weather": "fog",
+   "light": "back",
+   "spot": "left_third",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "drying_terrace",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_lookback",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_fisherman_knit",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "hot_pink",
+   "denier": "d80",
+   "event": "wear_camp_summit",
+   "time": "forenoon",
+   "light": "side",
+   "depth": "flat",
+   "ostyle": {
+    "acc": "baseball_cap",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "aviatrix",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "polka",
+   "denier": "d60",
+   "time": "noon",
+   "light": "two_tone",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_mine",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_low_kneel",
+   "use": "",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "low_shelf",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "coverall_tied",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "rust",
+   "situ": "sleeves_up",
+   "time": "fluorescent",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "material": "matte_tech",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small single-crystal turbine blade tinted blue and straw-gold by heat in both hands in front of her",
+    "a photographic darkroom under red safelight — standing",
+    "the deck of a tall wooden sailing ship at sea — holds a small single-crystal turbine blade tinted blue and straw-gold by heat in both hands in front of her",
+    "a city rooftop with a water tank — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated sideways on a stool or bench",
+    "an outdoor bath — standing",
+    "a quiet spa lounge of robes — lying on her front",
+    "a military camp tent or ready room in her element's kingdom — holds a small single-crystal turbine blade tinted blue and straw-gold by heat up beside her face",
+    "a Roman marble bath hall — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a rooftop pool party at golden hour — lying on her front",
+    "a rooftop drying terrace with laundry lines overhead — lying on her left side",
+    "an underwater palace hall behind great glass arches — holds a small sealed glass vial at chest height",
+    "a mine gallery of rough rock walls — kneeling on one knee"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small single-crystal turbine blade tinted blue and straw-gold by heat in both hands in front of her",
+    "a photographic darkroom under red safelight — standing",
+    "the deck of a tall wooden sailing ship at sea — holds a small single-crystal turbine blade tinted blue and straw-gold by heat in both hands in front of her",
+    "a city rooftop with a water tank — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated sideways on a stool or bench",
+    "an outdoor bath — standing",
+    "a quiet spa lounge of robes — lying on her front",
+    "a military camp tent or ready room in her element's kingdom — holds a small single-crystal turbine blade tinted blue and straw-gold by heat up beside her face",
+    "a Roman marble bath hall — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a rooftop pool party at golden hour — lying on her front",
+    "a rooftop drying terrace with laundry lines overhead — lying on her left side",
+    "an underwater palace hall behind great glass arches — holds a small sealed glass vial at chest height",
+    "a mine gallery of rough rock walls — kneeling on one knee"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "temper": {
+    "base": "mischievous",
+    "second": "nimble"
+   }
+  }
+ ]
+}

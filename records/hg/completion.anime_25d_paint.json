@@ -1,0 +1,56 @@
+{
+ "originals_preserved": true,
+ "cross_world_planner": {
+  "fantasy": {
+   "passed": false,
+   "cross_world_plan_errors": [
+    "X 칸 2: 장소 nation_study 는 다른 세계 · 다른 묶음이 쓴 곳",
+    "X 칸 2: 자세 추천 lie_front_side 는 다른 세계 · 다른 묶음이 쓴 구도",
+    "X 칸 4: 장소 fx_marble_bath 는 다른 세계 · 다른 묶음이 쓴 곳",
+    "X 칸 4: 자세 추천 step_lookback 는 다른 세계 · 다른 묶음이 쓴 구도",
+    "X 칸 6: 두 손 모으기 · 무릎 꿇기 · 쉿 자세 추천은 한 캐릭터(세 세계 · 묶음 통틀어) 한 장까지 — veye_close"
+   ]
+  },
+  "steampunk": {
+   "passed": false,
+   "cross_world_plan_errors": [
+    "X 칸 1: 자세 추천 lean_in_close 는 다른 세계 · 다른 묶음이 쓴 구도",
+    "X 칸 2: 장소 nation_study 는 다른 세계 · 다른 묶음이 쓴 곳",
+    "X 칸 2: 자세 추천 lie_front_side 는 다른 세계 · 다른 묶음이 쓴 구도",
+    "X 칸 4: 장소 site_mine 는 다른 세계 · 다른 묶음이 쓴 곳",
+    "X 칸 5: 자세 추천 step_lookback 는 다른 세계 · 다른 묶음이 쓴 구도",
+    "X 칸 6: 장소 fx_marble_bath 는 다른 세계 · 다른 묶음이 쓴 곳"
+   ]
+  },
+  "mecha": {
+   "passed": false,
+   "cross_world_plan_errors": [
+    "X 칸 1: 장소 fx_marble_bath 는 다른 세계 · 다른 묶음이 쓴 곳",
+    "X 칸 1: 두 손 모으기 · 무릎 꿇기 · 쉿 자세 추천은 한 캐릭터(세 세계 · 묶음 통틀어) 한 장까지 — vside_close",
+    "X 칸 2: 자세 추천 lean_in_close 는 다른 세계 · 다른 묶음이 쓴 구도",
+    "X 칸 3: 자세 추천 lie_front_side 는 다른 세계 · 다른 묶음이 쓴 구도",
+    "X 칸 6: 장소 site_mine 는 다른 세계 · 다른 묶음이 쓴 곳"
+   ]
+  }
+ },
+ "disposition": "Preserve generated originals; record QA failure and register under IMAGE_AUTOMATION section 0 and 4.",
+ "selection": {
+  "fantasy": 3,
+  "steampunk": 2,
+  "mecha": 2
+ },
+ "images": {
+  "world": 3,
+  "casual": 27
+ },
+ "artifacts": [
+  {
+   "file_name": "mercury-complete-sheet.jpg",
+   "library_file_id": "libfile_40557290aea88191a16b2d5584ef4ee6"
+  },
+  {
+   "file_name": "mercury-complete-originals.zip",
+   "library_file_id": "libfile_e757e9e06f4c8191b0f8b8f79b551691"
+  }
+ ]
+}
