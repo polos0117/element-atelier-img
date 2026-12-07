@@ -1,0 +1,417 @@
+{
+ "card": "tl",
+ "world": "steampunk",
+ "seed": 8100112,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:black_lagoon/crop_set · situ:wind · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../thallium/usage",
+ "shadeRead": "../thallium/usage",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sports_studio",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "rp_flight_attendant_sculpt",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "acid_yellow",
+   "time": "fluorescent",
+   "hair": "half_up",
+   "light": "top",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "mischievous.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "비밀 나누듯 비뚜름한 웃음",
+    "en": "she flashes the lens a sly sideways smirk with one eyebrow cocked, as if sharing a secret",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "camisole_wrap",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "lilac_stripe",
+   "denier": "d40",
+   "event": "el_tl_costume",
+   "time": "noon",
+   "weather": "autumn",
+   "spot": "left_third",
+   "depth": "deep",
+   "ostyle": {
+    "material": "satin",
+    "fit": "oversized",
+    "layer": "sheer_shirt",
+    "acc": "anklet",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "close_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_crop_set__pt_sparkle_two",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "black_lagoon",
+    "character": "Roberta",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_crop_set__pt_sparkle_two",
+     "design": "party.pt_sparkle_two",
+     "ko": "반짝이 크롭 투피스",
+     "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+     "features": [
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_sparkle_two"
+     }
+    }
+   },
+   "event": "broke_apart.violin",
+   "time": "night",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_laundromat",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stride_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "cycling_kit",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "denier": "d80",
+   "time": "lamplight",
+   "light": "low_warm",
+   "turn": "right",
+   "ostyle": {
+    "fit": "cropped",
+    "layer": "waist_tied",
+    "acc": "baseball_cap",
+    "pattern": "gradient"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "mischievous.face.2+charming.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 · 장난 웃음 · 손끝으로 볼 콕",
+    "en": "she shoots a sidelong glance with a wicked little grin, her shoulders hitched up gleefully; her left hand pokes one fingertip into her own cheek like a dimple",
+    "expr": "mischievous"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_slip_fur",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "midnight_navy",
+   "situ": "wind",
+   "time": "night",
+   "light": "side",
+   "turn": "front",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "moment": "lashes_drops",
+   "temper": {
+    "base": "mischievous",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_shipyard",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "od_fleece_shorts",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "ivory_teal",
+   "time": "dusk",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "check"
+   },
+   "moment": "pencil_ear",
+   "temper": {
+    "base": "mischievous",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "mischievous.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 들킨 얼굴",
+    "en": "for once she is the one caught out: her shoulders hunched, her eyes wide and guilty",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a compartment of a steam train in her element's kingdom — holds a small sealed glass vial up beside her face",
+    "A small community planetarium before opening, with an empty curved bench and a round projector globe beside her — Practising her adult planetarium-presenter costume routine, she bends sideways to dodge the projector globe as it rolls along",
+    "An early-spring blossom fair along a canal promenade, with paper lanterns and one stall of glossy silver-paper pinwheels — A spinning pinwheel has caught the end of her loose paper festival streamer and is winding it into a bright spiral.",
+    "a Roman marble bath hall — holds a small sealed glass vial in both hands in front of her",
+    "a narrow city alley with hanging signboards and wet pavement — standing with one foot up on a step",
+    "a mine gallery of rough rock walls — standing",
+    "a stage under a painted night sky of crystal stars — standing and leaning her upper body forward toward the camera from the hips",
+    "a study or library in her element's kingdom — lying on her front",
+    "a mirrored dance — kneeling upright on a soft surface",
+    "a rooftop or terrace above the town of her element's kingdom — sitting on the ground",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a coin laundromat late at night — holds a small stoppered glass vial at chest height",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — lying on her front",
+    "a shipyard slipway beside a half-built steel hull — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "a compartment of a steam train in her element's kingdom — holds a small sealed glass vial up beside her face",
+    "A small community planetarium before opening, with an empty curved bench and a round projector globe beside her — Practising her adult planetarium-presenter costume routine, she bends sideways to dodge the projector globe as it rolls along",
+    "An early-spring blossom fair along a canal promenade, with paper lanterns and one stall of glossy silver-paper pinwheels — A spinning pinwheel has caught the end of her loose paper festival streamer and is winding it into a bright spiral.",
+    "a Roman marble bath hall — holds a small sealed glass vial in both hands in front of her",
+    "a narrow city alley with hanging signboards and wet pavement — standing with one foot up on a step",
+    "a mine gallery of rough rock walls — standing",
+    "a stage under a painted night sky of crystal stars — standing and leaning her upper body forward toward the camera from the hips",
+    "a study or library in her element's kingdom — lying on her front",
+    "a mirrored dance — kneeling upright on a soft surface",
+    "a rooftop or terrace above the town of her element's kingdom — sitting on the ground",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a coin laundromat late at night — holds a small stoppered glass vial at chest height",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — lying on her front",
+    "a shipyard slipway beside a half-built steel hull — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "charming"
+   }
+  }
+ ]
+}
