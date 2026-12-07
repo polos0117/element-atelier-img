@@ -1,0 +1,412 @@
+{
+ "card": "ir",
+ "world": "mecha",
+ "seed": 317716,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:dragon_ball/street · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/cfe9bc0db48b/element-atelier-img",
+ "shadeRead": "/workspace/scratch/cfe9bc0db48b/element-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "classic_bikini",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "dusty_sage",
+   "event": "hide_behind.sun_hat",
+   "time": "night",
+   "light": "side",
+   "spot": "right_third",
+   "ostyle": {
+    "acc": "wide_hat",
+    "pattern": "floral"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sleep_shirt",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "time": "forenoon",
+   "weather": "snow",
+   "light": "back",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "knit",
+    "fit": "oversized",
+    "acc": "earrings",
+    "pattern": "check"
+   },
+   "moment": "snow_lashes",
+   "temper": {
+    "base": "haughty",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧게 앉아 살핌",
+    "en": "she pauses with her back straight and her head bent a little over her own things, simply taking stock of them",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "stage_dance",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "salute_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "salute",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_street__crop_wrap_skirt",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "dragon_ball",
+    "character": "Android 18",
+    "cut": "street",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_street__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "fluorescent",
+   "depth": "flat",
+   "turn": "front",
+   "temper": {
+    "base": "haughty",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "haughty.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 렌즈를 내려다봄",
+    "en": "she lifts her chin and regards the lens down her nose, her face turned a little aside",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_shipyard",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stride_prop",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "boubou_flow",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "indigo",
+   "time": "golden",
+   "hair": "twin_tails",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈를 반듯이 · 고요",
+    "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "one_shoulder_satin",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "event": "yarn_tangle",
+   "time": "dawn",
+   "weather": "snow",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "deep",
+   "ostyle": {
+    "fit": "midi",
+    "layer": "long_coat",
+    "acc": "silk_scarf",
+    "pattern": "gradient"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "desert_nomad",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "floral",
+   "event": "el_ir_irises",
+   "time": "day_indoor",
+   "hair": "hairband",
+   "light": "top",
+   "spot": "right_third",
+   "turn": "",
+   "ostyle": {
+    "layer": "waist_tied",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "작게 끄덕 · 어깨 수평",
+    "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small single-crystal turbine blade tinted blue and straw-gold by heat in both hands in front of her",
+    "the heated glass-roof terrace of a riverside hotel during a first-snow evening celebration, lanterns and snowflakes visible beyond the open door — the first snowflakes strike the warm silver bowl she has brought to the terrace and melt",
+    "a park beside a paddle-steamer landing, with brass band music in the distance and late afternoon copper light — during a picnic she flips a small pancake from a shallow camping pan, determined to catch it after tossing it surprisingly",
+    "a photographic darkroom under red safelight — standing",
+    "the deck of a tall wooden sailing ship at sea — holds a small single-crystal turbine blade tinted blue and straw-gold by heat in both hands in front of her",
+    "a city rooftop with a water tank — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated sideways on a stool or bench",
+    "an outdoor bath — standing",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — sitting on the ground",
+    "a forest path in her element's kingdom — standing",
+    "a lit dance stage or milonga floor — standing",
+    "a shipyard slipway beside a half-built steel hull — carries a slim fountain pen low at her side",
+    "a misty enchanted garden of moss — perched on a ledge or edge",
+    "a training gym with a heavy bag — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "haughty",
+    "second": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small single-crystal turbine blade tinted blue and straw-gold by heat in both hands in front of her",
+    "the heated glass-roof terrace of a riverside hotel during a first-snow evening celebration, lanterns and snowflakes visible beyond the open door — the first snowflakes strike the warm silver bowl she has brought to the terrace and melt",
+    "a park beside a paddle-steamer landing, with brass band music in the distance and late afternoon copper light — during a picnic she flips a small pancake from a shallow camping pan, determined to catch it after tossing it surprisingly",
+    "a photographic darkroom under red safelight — standing",
+    "the deck of a tall wooden sailing ship at sea — holds a small single-crystal turbine blade tinted blue and straw-gold by heat in both hands in front of her",
+    "a city rooftop with a water tank — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated sideways on a stool or bench",
+    "an outdoor bath — standing",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — sitting on the ground",
+    "a forest path in her element's kingdom — standing",
+    "a lit dance stage or milonga floor — standing",
+    "a shipyard slipway beside a half-built steel hull — carries a slim fountain pen low at her side",
+    "a misty enchanted garden of moss — perched on a ledge or edge",
+    "a training gym with a heavy bag — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "work_moment",
+   "temper": {
+    "base": "haughty",
+    "second": "calm"
+   }
+  }
+ ]
+}
