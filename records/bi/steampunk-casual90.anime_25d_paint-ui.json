@@ -1,0 +1,105 @@
+{
+ "atelier": "element",
+ "card": "bi",
+ "tier": "root",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "bi_steampunk_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_square",
+  "ofam": "everyday",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "clasp_both",
+  "left": "clasp_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "weather": "autumn",
+  "time": "morning",
+  "own": "steampunk",
+  "placeText": "the lift lobby of a grand department store of her element's kingdom — a brass cage elevator, a floor dial above the door and marble stairs",
+  "expr": "confident",
+  "preset": "clasp_low",
+  "prop": "",
+  "outfit": "an elevator attendant look fitted to her body — a short double-breasted uniform dress with a keyhole neckline, bare legs in heels, white gloves and a small tilted hat",
+  "scene": "she is an elevator attendant welcoming the next ride",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "gentle"
+  },
+  "reaction": {
+   "id": "drowsy.any.2",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": false,
+   "ko": "고개 어깨로 툭 · 축",
+   "en": "her head has drooped onto her own shoulder, her whole body sagging and her eyelids half closed",
+   "expr": "sleepy"
+  }
+ },
+ "file": "bi_steampunk_anime_25d_paint_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Bismuth (Bi) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: the lift lobby of a grand department store of her element's kingdom — a brass cage elevator, a floor dial above the door and marble stairs\nWeather / season: autumn — falling leaves and warm low light outside.\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nOutfit: an elevator attendant look fitted to her body — a short double-breasted uniform dress with a keyhole neckline, bare legs in heels, white gloves and a small tilted hat, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly; camera slightly below, looking up at her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: her fingers loosely interlaced low in front of her waist, elbows relaxed.\nREACTION: her head has drooped onto her own shoulder, her whole body sagging and her eyelids half closed. Her face shape and features stay exactly as in the attached image.\nScene note: she is an elevator attendant welcoming the next ride\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — bismuth: a heavy pinkish-silver metal that, melted and cooled, grows stepped square hopper crystals spiralling inward like staircases, its thin oxide skin splitting light into gold, rose, blue and green; gentle for a heavy metal, it soothes upset stomachs and gives makeup its pearly shimmer; it expands as it freezes and is pushed away by magnets; its low-melting alloys seal fire sprinklers; in 2003 it was found to decay, with a half-life over a billion times the age of the universe — may show in the outfit's details, motifs or small accessories.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-07",
+ "refDesign": "gpt_free",
+ "record": "records/bi/steampunk-casual90.anime_25d_paint-ui.json",
+ "own": {
+  "job_ko": "백화점 승강기 안내원",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (built-in)",
+  "endpoint": "images/edits",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "ec20921c33496bb19e74789a92a0ca03f5258df7a1517f087d99b76becd4e54c",
+  "ref_sha256": "9a589a99d905ba1d0ea984eaf38b26416e8904d15e72f0ccd0daa3817888f739",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "note": "Generated result preserved; no exposure-based regeneration.",
+  "own": {
+   "level": "bold",
+   "tries": 1,
+   "blocked": []
+  }
+ },
+ "execution": "element-bi-f6be7299",
+ "imported": "2026-12-08",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "ec20921c33496bb19e74789a92a0ca03f5258df7a1517f087d99b76becd4e54c",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "Main subject matches the selected world reference in face and main hair colour.",
+   "No obvious extra or detached arms or legs; visible hands connect to natural arms.",
+   "Hands clasped in gloves, elevator and department-store setting visible; added small cap echoes the reference hat."
+  ],
+  "cause": ""
+ },
+ "acceptance": "User authorized creation and normal main publication; original results retained for visual review."
+}
