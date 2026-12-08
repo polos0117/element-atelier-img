@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "gd",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "gd_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Gadolinium Nation — the land of the element Gadolinium (Gd) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, a desert city cooled by magnets: great halls of silver gadolinium wheels turning in and out of magnetic fields, warming and chilling with each turn, cool air flowing through white-domed streets, walls of neutron-catching shield panels around the power core.\n\nPlaces to fold into the view: in a hall of silver wheels turning through magnets; on a cool white-domed street in the desert; beside walls of neutron-catching shield panels.\n\nThe element's character, as light hints in the land's materials, light and air: a silvery-white rare-earth metal named through the black mineral gadolinite for a Finnish chemist, first seen in 1880 and named in 1886.\n\nColour key: cool silver-white, frost blue, faint warm rose, scan black and bright white.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 397,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 397
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1529
+  },
+  "seconds": 21.276,
+  "png_sha256": "aa7f08acb244b8bf87cc587da22f0a40a316ed6261ecb223041765074ba34f73",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "0bdcf23bd8ca63a266f2ba7ce5fefb8a9db78f8e68fd3e8a376c57e676f5dd1e"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/gd/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

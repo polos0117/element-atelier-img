@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "se",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "se_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Selenium Nation — the land of the element Selenium (Se) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, a city that rides the Moon's terminator, the line between lunar night and day: fields of grey photocells that wake and hum as the sunlight sweeps across them, ruby-red signal beacons, silver regolith, and the blue Earth hanging in the black sky.\n\nPlaces to fold into the view: on the line where lunar sunrise sweeps across the plain; among fields of grey photocells waking in sunlight; beneath a ruby-red signal beacon with Earth overhead.\n\nThe element's character, as light hints in the land's materials, light and air: named for the Moon, Selene, by Jöns Jacob Berzelius in 1817 because its sibling tellurium had been named for the Earth.\n\nColour key: metallic selenium grey, clear ruby-red glass, pale moonlight silver-blue, warm sunbeam gold.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 402,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 402
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1534
+  },
+  "seconds": 24.3,
+  "png_sha256": "1e32bfdbb67f14f6444c7e25f91f8ba2eb823e1362f29d165497f0f4aeeeb7f2",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "31b9340215a42d58eadf45148cc2e348ef2c643bbf7518dd77f426d8fa69f582"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/se/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

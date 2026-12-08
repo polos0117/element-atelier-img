@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "al",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "al_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Aluminium Nation — the land of the element Aluminium (Al) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, an orbital shipyard of featherweight flyers: honeycomb aluminium airframes riveted together in open bays, hull plates anodized in soft pastel blues and roses, vast mirror-thin aluminized solar sails unfurling against a bright blue planet.\n\nPlaces to fold into the view: in an open shipyard bay of honeycomb airframes; before a vast mirror-thin solar sail unfurling; beside anodizing tanks dyeing hull plates pastel colours.\n\nThe element's character, as light hints in the land's materials, light and air: a bright satin-silver metal so light it almost floats.\n\nColour key: bright satin aluminium silver, soft anodized pastel blue and rose, bauxite clay red, a clear sapphire-blue accent.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 382,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 382
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1514
+  },
+  "seconds": 25.177,
+  "png_sha256": "9c50ebe6db5b8c779221db0d9cdac6f060c376a37464142779dc3a96d7a577e1",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "9a51e92550374e28069f90385f37f0ed83bff4c9834e75352d927a5bf49ca672"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/al/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

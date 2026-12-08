@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "ba",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "ba_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Barium Nation — the land of the element Barium (Ba) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, a deep-sea drilling citadel: towers driving their bores miles under the sea floor, held steady by pouring heavy white barite mud that presses back the deep pressure by sheer weight, breakwaters built of great tabular white barite crystals, apple-green signal lights along the decks.\n\nPlaces to fold into the view: on the deck of a deep-sea drilling tower; beside vats of heavy white barite mud; on a breakwater of great white tabular crystals.\n\nThe element's character, as light hints in the land's materials, light and air: a soft silvery alkaline-earth metal named from Greek barys, heavy, after barite, the startlingly heavy white spar of barium sulfate.\n\nColour key: heavy ivory white, apple green flame, warm terracotta brick, soft ember glow.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 400,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 400
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1532
+  },
+  "seconds": 21.305,
+  "png_sha256": "b4bb5a70de8b940ab38227d9e373b045f90ff9ed201b6d47933cc15282fe55b7",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "1802c7f8de9b0392f4f4c350cc03000c2e5bae6128dd2af59ba825c162ae3c21"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/ba/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

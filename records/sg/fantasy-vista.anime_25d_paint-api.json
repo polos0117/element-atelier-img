@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "sg",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "sg_fantasy_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Seaborgium Nation — the land of the element Seaborgium (Sg) — in a high-fantasy world: environment key art for a game world map, with no people.\n\nThe place: a prophesied kingdom that does not yet exist: a whole new strip of land added beneath the bottom edge of an oracle's star-chart, a horizon where fourteen new fields open one after another in a row, a stone explorer's tower that keeps pushing out the edge of the map, and a long pilgrim's trail walked into being step by step.\n\nPlaces to fold into the view: at an explorer's stone tower at the edge of the map; above a row of fourteen new fields opening on the horizon; on a long pilgrim's trail walked into being.\n\nThe element's character, as light hints in the land's materials, light and air: a heavy synthetic metal below chromium, molybdenum and tungsten, first made in 1974 at a hillside laboratory by striking californium with oxygen ions.\n\nColour key: explorer's map-parchment cream, new-row green, compass brass, deep fjord blue.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern material, machinery.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 432,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 432
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1564
+  },
+  "seconds": 28.045,
+  "png_sha256": "a42a573f6cf329d55d726c506a9287e31ca83f749557ed5748ebeff064046b33",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "964df37912705256e45959b20e505a37b6353d9e1256a174070b1b690147cd2f"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/sg/fantasy-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

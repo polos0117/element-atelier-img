@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "fl",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "fl_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Flerovium Nation — the land of the element Flerovium (Fl) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, a calm atoll city at last reached: white research habitats strung around a round coral reef, a clear ring of wave-breakers taming the great ocean swells outside, and in the middle of a mirror-still lagoon a round observation tower waiting for long-lived heavy atoms.\n\nPlaces to fold into the view: along white habitats on a round coral reef; beside a clear ring of wave-breakers taming the swell; on a round observation tower in a mirror-still lagoon.\n\nThe element's character, as light hints in the land's materials, light and air: a synthetic superheavy element sitting at the edge of the island of stability.\n\nColour key: deep ocean blue, shallow lagoon turquoise, sea-foam white, volatile silver sheen.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 391,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 391
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1523
+  },
+  "seconds": 23.574,
+  "png_sha256": "92466be04dfc58068c773db655e2885f7883231b67af492a77d6ca8d2d62c7ca",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "7d8ba4a3a464580bdeeef22d43b24990ac83dd0e3991c6edf4fe00599521598a"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/fl/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

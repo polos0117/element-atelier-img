@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "fr",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "fr_fantasy_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Francium Nation — the land of the element Francium (Fr) — in a high-fantasy world: environment key art for a game world map, with no people.\n\nThe place: a tidal island fortress reached only when the sea draws back: a causeway of wet sand that lies open for a few short minutes, leading to a golden-spired island of steep stairways, and a vast bright mud flat where the racing tide bursts into golden and violet sparks as it rushes back in.\n\nPlaces to fold into the view: on a wet-sand causeway open only while the tide is out; on the steep stairways of the golden-spired island; at the edge of a racing tide that bursts into sparks.\n\nThe element's character, as light hints in the land's materials, light and air: the last element ever discovered in nature, found in 1939 in Paris by a former laboratory assistant who traced a rare branch in the decay of actinium.\n\nColour key: bright molten alkali gold, short-fuse red-orange, flash white, tidal sea blue.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern material, machinery.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 417,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 417
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1549
+  },
+  "seconds": 23.689,
+  "png_sha256": "829e2347afd45789f7956564fed17a55dce524c102b28ca6ab71752082368808",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "e4851b600cc29aa3246179dd46eb8df2b6912093b3c58d9eed27af55a6a7ff70"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/fr/fantasy-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

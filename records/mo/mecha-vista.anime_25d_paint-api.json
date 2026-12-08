@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "mo",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "mo_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Molybdenum Nation — the land of the element Molybdenum (Mo) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, a walking fortress city: a vast city striding across a desert on legs of bare molybdenum-steel bone, joint bays slick with silvery molybdenite grease where crews tend the giant knees, open decks framed by exposed steel ribs high above the dunes.\n\nPlaces to fold into the view: in a joint bay of a giant walking leg, slick with silver grease; on an open deck framed by exposed steel ribs; at a lookout high above the dunes the city strides across.\n\nThe element's character, as light hints in the land's materials, light and air: a hard silver-grey metal whose name comes from the Greek word for lead, because the soft, greasy black mineral molybdenite, which leaves a silvery streak on paper.\n\nColour key: molybdenite slate grey, greasy silver streak, deep molybdenum blue, fresh pea-shoot green.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 422,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 422
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1554
+  },
+  "seconds": 25.588,
+  "png_sha256": "6c7642eb781a4e889a0c2b5fe1b3f9bd18d844c6ba85f4e3898dfacd6a8b1a5e",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "152b28affd5d9e28e6413406112f109213ef663d3c9a503481264e50425266cd"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/mo/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "ds",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "ds_fantasy_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Darmstadtium Nation — the land of the element Darmstadtium (Ds) — in a high-fantasy world: environment key art for a game world map, with no people.\n\nThe place: a prophesied kingdom that does not yet exist: an artists' city on a hill, still a blank square below platinum on an oracle's star-chart, a tall brick tower crowned with five rounded fingers, a chapel of golden mosaic, and a long straight colonnade of light running down the hill where turquoise sparks race to the far end.\n\nPlaces to fold into the view: below a tall brick tower crowned with five rounded fingers; inside a chapel of golden mosaic; in a long straight colonnade where turquoise sparks race.\n\nThe element's character, as light hints in the land's materials, light and air: a heavy synthetic metal below platinum.\n\nColour key: art-nouveau gold mosaic, deep plum, ion-beam turquoise, warm brick red.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern material, machinery.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 392,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 392
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1524
+  },
+  "seconds": 26.315,
+  "png_sha256": "c5b41f55ca413430d178b9f36a84bd5ea25ca5f9dcb1e727584c16db4c8870da",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "08491a5a38758b7291a1a35c7f404eb3f2619b471ade70b5143342768dfac8ea"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/ds/fantasy-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

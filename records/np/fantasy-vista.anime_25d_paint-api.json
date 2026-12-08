@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "np",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "np_fantasy_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Neptunium Nation — the land of the element Neptunium (Np) — in a high-fantasy world: environment key art for a game world map, with no people.\n\nThe place: a prophesied kingdom that does not yet exist: the blank beyond the sky-god's realm on an ancient star-chart where the sea-god's realm should be, a gate of blue stone shaped like a trident rising from deep dark water, storm-washed basalt islands of a sea-warrior clan, and an open ocean that glows faint green where the charts run out.\n\nPlaces to fold into the view: before a trident-shaped gate of blue stone rising from the deep; on the storm-washed basalt islands of a sea-warrior clan; at the edge of the charts where the open ocean glows faint green.\n\nThe element's character, as light hints in the land's materials, light and air: the first element beyond uranium, a silvery metal caught in 1940 by firing neutrons into uranium, and named for the next planet out, the planet of the sea god.\n\nColour key: deep ocean blue, abyssal teal, sea-green glint, cold silvery foam white.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern material, machinery.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 446,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 446
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1578
+  },
+  "seconds": 21.608,
+  "png_sha256": "32aa59a523fa456bbdd45822e662063c5d4c82bd38e694e0cfcce22d5eee5744",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "0c33f50b6f38f56f9e934422919359d85c8c44687275dab688ef715cc5378a5e"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/np/fantasy-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

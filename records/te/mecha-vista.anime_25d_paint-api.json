@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "te",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "te_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Tellurium Nation — the land of the element Tellurium (Te) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, a city powered by the warmth of the Earth itself: vast geothermal wells whose walls of silver-white tellurium thermoelectric tiles turn deep heat straight into electricity, towers sheathed in those tiles shimmering in the warm rising air, an observation deck with a pale silver moon hanging in the daytime sky.\n\nPlaces to fold into the view: on a deck above a vast geothermal well; beside towers sheathed in silver-white thermoelectric tiles; on an observation deck with a pale moon in the day sky.\n\nThe element's character, as light hints in the land's materials, light and air: a brittle, lustrous silver-white metalloid found in 1782 in gold ore from the mountains of Transylvania, so puzzling it was called paradoxical gold, and named in 1798 from Latin tellus.\n\nColour key: rich earth brown, silver-white metallic lustre, telluride gold, pale moon silver.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 423,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 423
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1555
+  },
+  "seconds": 22.596,
+  "png_sha256": "5d9e974ba80e0db2df85e716567442b2cd1f72fbfa2cb2cbc821543c2b6f44c5",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "519f201f404aa455f275d42ea659c68e0dc67c856ac9b6c65f4347a874e5417a"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/te/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

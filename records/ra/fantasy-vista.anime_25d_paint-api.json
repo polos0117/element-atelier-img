@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "ra",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "ra_fantasy_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Radium Nation — the land of the element Radium (Ra) — in a high-fantasy world: environment key art for a game world map, with no people.\n\nThe place: a temple city of self-made light: a white sanctuary that glows faint blue through the night with no fire lit, a healing spring that pilgrims once crossed the world to drink from, bone-white colonnades, a crypt where the stones themselves shimmer softly, the whole shrine both blessed and quietly forbidden.\n\nPlaces to fold into the view: before a white sanctuary glowing faint blue with no fire lit; beside a round healing spring under bone-white colonnades; at the top of crypt stairs whose stones shimmer softly.\n\nThe element's character, as light hints in the land's materials, light and air: a brilliant white alkaline-earth metal that blackens in air, so radioactive that its salts glow a faint ghostly blue in the dark and stay warm.\n\nColour key: ghostly pale blue glow, bone ivory, jet black, warm antique gold, luminous dial green-white.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern material, machinery.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 412,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 412
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1544
+  },
+  "seconds": 23.173,
+  "png_sha256": "c9979ef17210b9a5a7f6fe0d6936e7b44784b5406510738bc0ce28184ca9e4d7",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "d53c9d9ead5a80dd18bc70f04f5605f9a76c9eae9906ac5c77e62347c07dd686"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/ra/fantasy-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

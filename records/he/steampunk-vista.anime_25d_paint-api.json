@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "he",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "he_steampunk_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Helium Nation — the land of the element Helium (He) — in a Victorian industrial steampunk world: environment key art for a game world map, with no people.\n\nThe place: around 1868, an eclipse expedition camp on a high plateau: canvas observing tents, a brass telescope and spectroscope aimed at the darkened sun, glass gas-discharge tubes glowing peach-pink on a field bench, tethered observation balloons.\n\nPlaces to fold into the view: at the eclipse expedition's canvas observing tents; beside a brass telescope and spectroscope aimed at the sun; at a field bench of glowing peach-pink gas-discharge tubes.\n\nThe element's character, as light hints in the land's materials, light and air: the lightest noble gas: aloof and never reacting with anything, yet always lifting — balloons, airships, feet hovering just above the ground.\n\nColour key: pale peach-pink discharge glow, cloud white, high-altitude sky blue, a thin golden spectral line.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern plastic, sci-fi.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 403,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 403
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1535
+  },
+  "seconds": 25.897,
+  "png_sha256": "082244419d26dab5231f58c38625b3706d82338f3b083c8337a26fafcf833829",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "657ddbd7002c9a858f41914e362f57d72b6073f3197963741762d684eb527167"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/he/steampunk-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

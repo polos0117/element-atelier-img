@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "i",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "i_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Iodine Nation — the land of the element Iodine (I) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, a floating hospital city above a vast kelp forest: white healing domes riding the swell, harvesting platforms drawing iodine from the swaying kelp below, bright imaging halls where violet-lit scanners see through the body, sea-foam spray in the sunlight.\n\nPlaces to fold into the view: atop a white healing dome riding the ocean swell; on a platform above swaying kelp forests; in a bright imaging hall of violet-lit scanners.\n\nThe element's character, as light hints in the land's materials, light and air: born in 1811 when Bernard Courtois, a Paris saltpetre maker, saw a violet vapor rise from seaweed ash, and named for the Greek word for violet.\n\nColour key: lustrous blue-black crystal, violet vapor, amber-brown tincture, kelp green, sea-foam white.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 408,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 408
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1540
+  },
+  "seconds": 27.718,
+  "png_sha256": "e1d9ff6fa538c7ddb9345e58c81125d5dbfcef26466ac886435306797e7d1aed",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "cfe7252c2c281bbb31717a252f47d746ee7088f6b5f91b293d02a68b8d3c6a43"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/i/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

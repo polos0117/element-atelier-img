@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "la",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "la_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Lanthanum Nation — the land of the element Lanthanum (La) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, a city hidden in plain sight: towers clad in high-index glass that bends light so their outlines waver and fade into the sky, vaults of nickel-alloy metal sponge breathing hydrogen in and out, small lens-eyed drones drifting overhead in quiet formations.\n\nPlaces to fold into the view: among towers of high-index glass whose outlines waver; in a vault where metal sponges breathe hydrogen in and out; under a sky of small lens-eyed drones.\n\nThe element's character, as light hints in the land's materials, light and air: a soft silvery-white metal that dulls in air, found in 1839 hiding inside cerium oxide and named from the Greek for 'to lie hidden'.\n\nColour key: soft silvery white, clear lens-glass grey, faint violet-green lens-coating glint, pale nickel gold.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 407,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 407
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1539
+  },
+  "seconds": 23.375,
+  "png_sha256": "e9a668de855a61747c371aa3fdf8d876643eef160966efeb41aed05c7a6afc1b",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "1c6dc288fe86488f7d7f37a9d9484ab621d29d81fb1c305b180a6e005f1d2c64"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/la/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

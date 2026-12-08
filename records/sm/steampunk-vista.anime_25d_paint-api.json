@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "sm",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "sm_steampunk_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Samarium Nation — the land of the element Samarium (Sm) — in a Victorian industrial steampunk world: environment key art for a game world map, with no people.\n\nThe place: around 1847, a Ural office of the imperial Corps of Mining Engineers at the foot of the Ilmen hills: an officer's desk of permits and red wax seals, straw-packed crates of velvety black ore bound for a scholar in Berlin, a glass-fronted mineral cabinet and maps of the mines.\n\nPlaces to fold into the view: at an officer's desk of permits and red wax seals; among crates of velvety black ore bound for Berlin; beside a glass-fronted mineral cabinet.\n\nThe element's character, as light hints in the land's materials, light and air: a hard silvery metal that slowly yellows in air, found in 1879 in samarskite.\n\nColour key: velvet samarskite black, deep cobalt blue, pale topaz yellow, steady heat-glow orange.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern plastic, sci-fi.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 405,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 405
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1537
+  },
+  "seconds": 27.6,
+  "png_sha256": "a1894d89627860b0252d7f78651e4aeba7026b09ca6caa94a0411dcad4a802bf",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "f0c9a9ae9ba5ea61b9c16dad4191d8526f86b3e3c678e1de02fbdeb0e0b0d955"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/sm/steampunk-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

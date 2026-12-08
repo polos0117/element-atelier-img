@@ -1,0 +1,70 @@
+{
+ "atelier": "element",
+ "card": "pd",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "pd_steampunk_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Palladium Nation — the land of the element Palladium (Pd) — in a Victorian industrial steampunk world: environment key art for a game world map, with no people.\n\nThe place: around 1803, a small mineral dealer's shop in Soho, London, where a mysterious new silver is sold with no maker's name: a bow window of glass domes over small bright metal samples, polished wooden counters with velvet trays, a fashionable evening crowd on the lamplit street outside come to see the metal no one else can make.\n\nPlaces to fold into the view: at a bow window of glass domes over bright metal samples; by a polished counter of velvet trays; on the lamplit evening street outside the shop.\n\nThe element's character, as light hints in the land's materials, light and air: a soft silver-white metal that never tarnishes, named for the asteroid Pallas, found the year before and itself named for Pallas Athena, goddess of wisdom.\n\nColour key: soft silver-white, owl-feather dove grey, olive green, pale hydrogen blue, storm grey.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern plastic, sci-fi.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 420,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 420
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1552
+  },
+  "seconds": 24.23,
+  "png_sha256": "b8cb904afdb9260d3afcf2a92f4eb684cd185b924155e5b48d67c3f10dbb9810",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "a6cf55fa729c05cc6e007ce2abfb307ebbd6c2871fa36c432ff0fcb295e6f06d"
+  },
+  "note": "기준 그림 없이 한 장. 같은 지시문으로 한 번 다시 그렸다 — 첫 장(png_sha256 2dae847a1552a645b01bc9c7af9f38eacc88dd2abfa9c1462a2ec55a6a8a6a71)에 산 위에 지시문에 없는 거대한 투구 쓴 여인 머리이 들어가서(사람 없음 규칙). 원본 PNG 는 올리지 않는다. 그림은 넷째 그림 저장소 element-atelier-img-4",
+  "redraws": [
+   {
+    "png_sha256": "2dae847a1552a645b01bc9c7af9f38eacc88dd2abfa9c1462a2ec55a6a8a6a71",
+    "usage": {
+     "input_tokens": 420,
+     "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 420
+     },
+     "output_tokens": 1132,
+     "output_tokens_details": {
+      "image_tokens": 1132,
+      "text_tokens": 0
+     },
+     "total_tokens": 1552
+    },
+    "why": "산 위에 지시문에 없는 거대한 투구 쓴 여인 머리"
+   }
+  ]
+ },
+ "record": "records/pd/steampunk-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

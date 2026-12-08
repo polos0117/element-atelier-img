@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "og",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "og_steampunk_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Oganesson Nation — the land of the element Oganesson (Og) — in a Victorian industrial steampunk world: environment key art for a game world map, with no people.\n\nThe place: a chemist's study in 1869 — a giant brass periodic-table cabinet filling the wall, drawers marked only by engraved symbols (no readable letters or numbers), most drawers full of glowing vials, the very last drawer at the far corner open and empty, lit from inside by violet light; gaslight, copper pipes, a spectroscope.\n\nPlaces to fold into the view: before the giant brass periodic-table cabinet, drawers marked only by engraved symbols; at the chemist's desk with a lamp, a blank last drawer open; by the study window at night, gaslight below.\n\nThe element's character, as light hints in the land's materials, light and air: a synthetic superheavy element that exists for less than a millisecond — only a handful of atoms have ever been made.\n\nColour key: void black, deep indigo, pale violet-white decay glow, ghostly translucency, a hint of gold for royalty.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern plastic, sci-fi.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 429,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 429
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1561
+  },
+  "seconds": 31.34,
+  "png_sha256": "6b13846e62847a0feeff2fc6a245633d3310a44de41d361fd3e39b7dbeb57c13",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "6763e55d76af2b203cdd03a55f8d4c6e4b8de27d3a87485302696f9ad4104a16"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/og/steampunk-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

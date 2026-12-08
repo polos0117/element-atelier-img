@@ -1,0 +1,70 @@
+{
+ "atelier": "element",
+ "card": "ce",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "ce_fantasy_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Cerium Nation — the land of the element Cerium (Ce) — in a high-fantasy world: environment key art for a game world map, with no people.\n\nThe place: a granary kingdom of the harvest goddess: a round stone granary temple rising from endless fields of ripening golden barley, stone threshing floors scattered with straw, and an autumn festival where grey flint rods are struck to shower sparks that light the great harvest bonfires.\n\nPlaces to fold into the view: before a round stone granary temple among golden barley; on a round stone threshing floor scattered with straw; beside a harvest bonfire lit by showers of flint sparks.\n\nThe element's character, as light hints in the land's materials, light and air: a soft, silvery-grey rare-earth metal, the most abundant of the rare earths, named in 1803 for the newly found small world Ceres, goddess of grain and harvest.\n\nColour key: ripe wheat gold, flint grey, hot spark yellow-white, pale ceria cream.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern material, machinery.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 412,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 412
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1544
+  },
+  "seconds": 22.302,
+  "png_sha256": "f8e05fe9ccb6f30c66704277b6486adbda093f8d8cc156709e403e4891f4566b",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "c2c588ac919c6819166a57723b2c4bdf512ed5ac05baafe589cabdaa969128b7"
+  },
+  "note": "기준 그림 없이 한 장. 같은 지시문으로 한 번 다시 그렸다 — 첫 장(png_sha256 c2f61f02a87610f87caa69b266e59e393fe788b2ccd8a5b91866094154f54f66)에 하늘에 지시문에 없는 큰 반투명 여신 모습(얼굴)이 들어가서(사람 없음 규칙). 원본 PNG 는 올리지 않는다. 그림은 넷째 그림 저장소 element-atelier-img-4",
+  "redraws": [
+   {
+    "png_sha256": "c2f61f02a87610f87caa69b266e59e393fe788b2ccd8a5b91866094154f54f66",
+    "usage": {
+     "input_tokens": 412,
+     "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 412
+     },
+     "output_tokens": 1132,
+     "output_tokens_details": {
+      "image_tokens": 1132,
+      "text_tokens": 0
+     },
+     "total_tokens": 1544
+    },
+    "why": "하늘에 지시문에 없는 큰 반투명 여신 모습(얼굴)"
+   }
+  ]
+ },
+ "record": "records/ce/fantasy-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

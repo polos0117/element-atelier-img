@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "p",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "p_steampunk_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Phosphorus Nation — the land of the element Phosphorus (P) — in a Victorian industrial steampunk world: environment key art for a game world map, with no people.\n\nThe place: around 1861, the Thames docks of London: a safety-match factory stacking boxes with red-phosphorus striking strips, tall clipper ships unloading phosphate rock and guano for the fields, the chimneys of a superphosphate works grinding bones into fertilizer.\n\nPlaces to fold into the view: in a bright match factory stacked with striped matchboxes; on a quay beside a tall clipper ship unloading phosphate rock; by the bone mills and chimneys of a superphosphate works.\n\nThe element's character, as light hints in the land's materials, light and air: its name means light-bringer — the white form glows a ghostly green in the dark, first boiled down by an alchemist in 1669.\n\nColour key: bone ivory white, pale phosphor-green glow, safety-match red, soft dawn lavender.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern plastic, sci-fi.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 409,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 409
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1541
+  },
+  "seconds": 25.259,
+  "png_sha256": "2aeadc1211f45712cd8a4730f17509c2371fa8037f78a10c321d86105630a52a",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "d3d2c1315c37f678d56bde71834f5086975f7277f2a136c28a9953fea50f876d"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/p/steampunk-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

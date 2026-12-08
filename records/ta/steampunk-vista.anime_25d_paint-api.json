@@ -1,0 +1,70 @@
+{
+ "atelier": "element",
+ "card": "ta",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "ta_steampunk_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Tantalum Nation — the land of the element Tantalum (Ta) — in a Victorian industrial steampunk world: environment key art for a game world map, with no people.\n\nThe place: around 1802, a university chemistry laboratory in a snowy Swedish town: heavy black crystals of ore from a Finnish island quarry and a Swedish feldspar mine, a row of flasks where a white powder lies in strong acid, unchanged and taking up nothing, frosted windows looking out on the twin spires of a cathedral.\n\nPlaces to fold into the view: beside a cabinet of heavy black ore crystals; at a bench of acid flasks where a white powder lies unchanged; at a frosted window facing twin cathedral spires.\n\nThe element's character, as light hints in the land's materials, light and air: a dense, hard blue-grey metal named in 1802 for Tantalus, the king of myth punished to stand in water that drew away whenever he bent to drink.\n\nColour key: dark slate blue-grey, still teal pool water, ripe golden fruit, deep plum shadow.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern plastic, sci-fi.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 421,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 421
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1553
+  },
+  "seconds": 26.958,
+  "png_sha256": "43f11799da8ac8c4201451327e2ad0812a4133c01d4a58df0617ec861ca7b7be",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "24fe8d1080a9ba4d027796707f86e19c1e6937df6b15f61d43a04510a9e0404d"
+  },
+  "note": "기준 그림 없이 한 장. 같은 지시문으로 한 번 다시 그렸다 — 첫 장(png_sha256 bbdd5f548ccf117f5a335f244885610d828bd0bbbd5e9e0f39b54c3f465686d0)에 산에 지시문에 없는 거대한 수염 난 남자 석상이 들어가서(사람 없음 규칙). 원본 PNG 는 올리지 않는다. 그림은 넷째 그림 저장소 element-atelier-img-4",
+  "redraws": [
+   {
+    "png_sha256": "bbdd5f548ccf117f5a335f244885610d828bd0bbbd5e9e0f39b54c3f465686d0",
+    "usage": {
+     "input_tokens": 421,
+     "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 421
+     },
+     "output_tokens": 1132,
+     "output_tokens_details": {
+      "image_tokens": 1132,
+      "text_tokens": 0
+     },
+     "total_tokens": 1553
+    },
+    "why": "산에 지시문에 없는 거대한 수염 난 남자 석상"
+   }
+  ]
+ },
+ "record": "records/ta/steampunk-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

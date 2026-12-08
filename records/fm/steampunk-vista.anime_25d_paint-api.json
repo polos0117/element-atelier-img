@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "fm",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "fm_steampunk_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Fermium Nation — the land of the element Fermium (Fm) — in a Victorian industrial steampunk world: environment key art for a game world map, with no people.\n\nThe place: around 1912, a vast stoking hall beneath the stands of a university sports field in winter: a great round pile built from layer upon layer of black graphite blocks, slanting shadows of wooden bleachers overhead, frosty winter sunlight through high windows and snow drifted against the glass.\n\nPlaces to fold into the view: beside a great round pile of black graphite blocks; among the wooden posts beneath the bleachers; at a door opening onto the snowy sports field.\n\nThe element's character, as light hints in the land's materials, light and air: element 100, the first to reach three digits, and named for the physicist who lit the first nuclear reactor.\n\nColour key: banked-coal graphite black, warm ember red, hearth-glow honey, frost white.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern plastic, sci-fi.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 398,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 398
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1530
+  },
+  "seconds": 21.056,
+  "png_sha256": "c0c7f9d5ac7bc8350b261aacb95978cdb748596ff08e61febd5afd1335e45cad",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "bf0dc9982b0f7b85099f0f3172769803e32450cac2be6d97e8238f5559952fba"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/fm/steampunk-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

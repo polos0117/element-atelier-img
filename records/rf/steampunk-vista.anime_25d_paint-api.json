@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "rf",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "rf_steampunk_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Rutherfordium Nation — the land of the element Rutherfordium (Rf) — in a Victorian industrial steampunk world: environment key art for a game world map, with no people.\n\nThe place: around 1909, the basement laboratory of a university in a smoky industrial city: a curtained room, a single gold foil standing inside a brass vacuum box, a swivelling microscope with a fluorescent screen where tiny green flashes flicker, and a wooden bench stacked with a lead-lined box and notebooks.\n\nPlaces to fold into the view: in a curtained room beside a microscope screen of tiny green flashes; at a bench beside a brass vacuum box holding a gold foil; on the stone stairs down to a university basement laboratory.\n\nThe element's character, as light hints in the land's materials, light and air: the first synthetic element past the actinides, sitting below hafnium, claimed first in 1964 by a riverside research town and again in 1969 by a hillside laboratory.\n\nColour key: beaten gold leaf, smoky walnut brown, scintillation green flicker, alpha-particle white.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern plastic, sci-fi.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 422,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 422
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1554
+  },
+  "seconds": 26.838,
+  "png_sha256": "19f6b4794d4c7bf2ea7b724c5a97d89307182dccff5f0f09ba2e296fc4e0b3d4",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "198fbb4c7d722e9d250978c9d107dd22cd28bf1f310cf673ccc26784446871d2"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/rf/steampunk-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

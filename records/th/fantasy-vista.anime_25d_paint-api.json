@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "th",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "th_fantasy_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Thorium Nation — the land of the element Thorium (Th) — in a high-fantasy world: environment key art for a game world map, with no people.\n\nThe place: a thunder hold on a bare mountain summit above a sea of storm clouds where lightning strikes all night: a vast carved timber longhall with stone hearths dedicated to the thunder god, a ring of tall standing stones scorched black by lightning, thunderheads churning just below the ridge.\n\nPlaces to fold into the view: before a vast carved timber longhall with stone hearths; inside a ring of standing stones scorched by lightning; on a bare summit ridge above a sea of storm clouds.\n\nThe element's character, as light hints in the land's materials, light and air: a heavy silvery metal that tarnishes dark grey, found in a black stone from a Norwegian island and named in 1829 for the Norse thunder god.\n\nColour key: storm-cloud slate grey, brilliant mantle white, lightning blue-white, monazite sand amber.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern material, machinery.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 409,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 409
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1541
+  },
+  "seconds": 23.538,
+  "png_sha256": "a0e3472e3413fe26873479ca70c797db4a2238b6b8754e8e76fb8f48e5aa26f6",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "b65a3df1f029ddcbe19ecfd1f070cd844cc7852281841b51aa48aca523c27c4b"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/th/fantasy-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

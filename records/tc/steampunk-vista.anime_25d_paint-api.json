@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "tc",
+ "kind": "vista",
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "tc_steampunk_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Technetium Nation — the land of the element Technetium (Tc) — in a Victorian industrial steampunk world: environment key art for a game world map, with no people.\n\nThe place: 1937, a university physics laboratory in Palermo overlooking the sea: an opened envelope from across the ocean holding a thin radioactive strip of molybdenum from a distant cyclotron, a ticking counter tube on a brass stand, a chemistry bench of small separation flasks, lemon trees and blue sea beyond the tall windows.\n\nPlaces to fold into the view: by tall laboratory windows over the blue sea; at a desk with an opened envelope and a thin metal strip; beside a ticking counter tube on a brass stand.\n\nThe element's character, as light hints in the land's materials, light and air: a silvery-grey metal and the first element made by human hands.\n\nColour key: tarnished silver grey, cyclotron violet-blue, red-giant ember red, clean workshop cream.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern plastic, sci-fi.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 400,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 400
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1532
+  },
+  "seconds": 23.548,
+  "png_sha256": "1c3156abe8936c1a37ad0b062d8f19235a3e36ebe6b2aef587528eef5029a117",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "3e76ac91c648ec577d08ac7809e5e166374bb2094f60cd3a7a439414970cf1b9"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/tc/steampunk-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

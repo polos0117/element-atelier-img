@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "dy",
+ "kind": "vista",
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "dy_mecha_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Dysprosium Nation — the land of the element Dysprosium (Dy) — in a far-future science-fiction world: environment key art for a game world map, with no people.\n\nThe place: year 2200, a night street-circuit city of electric racing: a long straight where machines whose motors run red-hot still keep their magnetic grip, a brightly lit pit lane, a glowing bridge spanning the finish line, towers wrapped in streaks of light.\n\nPlaces to fold into the view: on the long straight of a night street circuit; in a brightly lit pit lane; beneath a glowing bridge over the finish line.\n\nThe element's character, as light hints in the land's materials, light and air: a bright silvery metal named in 1886 from the Greek for 'hard to get at', after more than thirty patient precipitations were needed to pull it out of holmium oxide.\n\nColour key: bright silver, heat-haze gold, pale lime yellow, motor-heat orange.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 395,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 395
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1527
+  },
+  "seconds": 22.777,
+  "png_sha256": "43dbe9a5b771ee0c3cf138557522b79a18026ee521065645105ef38904fd1a0b",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "c4f8bc0f3fb4032cea4bbfa62c40526463bd0a2bc93a11351a52531964e8dfa8"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/dy/mecha-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

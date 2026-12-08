@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "mt",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "mt_fantasy_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Meitnerium Nation — the land of the element Meitnerium (Mt) — in a high-fantasy world: environment key art for a game world map, with no people.\n\nThe place: a prophesied kingdom that does not yet exist: a blank on an oracle's star-chart crossed by a single line that splits it in two, a snow-covered mountain cleanly cleaved down the middle into twin peaks, and a winter forest where blue-violet light wells up from the fresh crack beside a fallen tree trunk.\n\nPlaces to fold into the view: in the clean cleft between two halves of a split snow mountain; beside a fallen tree trunk in a snowy winter forest; on a narrow stone bridge between twin split peaks.\n\nThe element's character, as light hints in the land's materials, light and air: a heavy synthetic metal below iridium, first made in 1982 in a research city as a single atom.\n\nColour key: winter snow white, iron grey, blue-violet split-light, ember red at the break.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern material, machinery.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 412,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 412
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1544
+  },
+  "seconds": 26.704,
+  "png_sha256": "f1a32db3266fea3aa4058d98388fb572ffd84b040edccc311a6f2497d646655b",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "54e75a0ddf74c68572fb909dd8e4901eebbf1b144ef450d28d94180edcc3fe46"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/mt/fantasy-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}

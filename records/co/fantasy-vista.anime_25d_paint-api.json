@@ -1,0 +1,51 @@
+{
+ "atelier": "element",
+ "card": "co",
+ "kind": "vista",
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "file": "co_fantasy_anime_25d_paint_vista.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "prompt": "A wide establishing vista of the Cobalt Nation — the land of the element Cobalt (Co) — in a high-fantasy world: environment key art for a game world map, with no people.\n\nThe place: the blue underground kingdom of the kobolds: deep silver-mine galleries full of goblin mischief, where rose-pink cobalt-bloom crystals crust the walls and lanterns sputter in poisonous fumes, a glasshouse where the ore melts into glass of the deepest blue, a porcelain palace whose white walls are painted all over in cobalt blue.\n\nPlaces to fold into the view: in goblin mine galleries crusted with rose-pink crystals; in a glasshouse melting ore into deep blue glass; in a palace of white porcelain painted in cobalt blue.\n\nThe element's character, as light hints in the land's materials, light and air: a hard, faintly bluish silver metal named for the kobold.\n\nColour key: deep cobalt blue, porcelain white, cobalt-bloom rose pink, bluish steel silver.\n\nComposition: a sweeping view from a high vantage point at a three-quarter angle, layered depth — framing elements in the near foreground, the land spread across the middle ground, the far distance and sky behind. The whole land reads at a glance as one memorable silhouette. Keep the lower quarter of the picture calm and slightly darker (ground, water or haze without detail clutter) so interface cards can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual — a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth; luminous, rich colours, crisp focal details and softer painted edges toward the distance.\n\nNo people, no characters, no animals in focus; no text, letters, numbers, signs, logos or watermark; no frame or border.\n\nAvoid: modern material, machinery.\n\nOutput: one horizontal 3:2 image, 1536×1024.",
+ "date": "2026-12-08",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 전경 351)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/generations",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "medium",
+  "n": 1,
+  "reference": null,
+  "usage": {
+   "input_tokens": 402,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 402
+   },
+   "output_tokens": 1132,
+   "output_tokens_details": {
+    "image_tokens": 1132,
+    "text_tokens": 0
+   },
+   "total_tokens": 1534
+  },
+  "seconds": 31.41,
+  "png_sha256": "c43d4fed5d383f1e1052f5393ae1b414e2fd76eb9b349fc1e12fe2d48fc9c166",
+  "attempts": 1,
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "e9709b10f740bef24182cd02632b4870d78db08e193556617cb35fdbeb811131"
+  },
+  "note": "기준 그림 없이 한 장, 다시 그리지 않음. 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. 지시문은 tools/vista-prompt.cjs(lib/prompt-element.js buildVista)가 지금 짓는 글과 같다(그릴 때 대조). 그림은 넷째 그림 저장소 element-atelier-img-4"
+ },
+ "record": "records/co/fantasy-vista.anime_25d_paint-api.json",
+ "acceptance": "사용자 2026-12-08 「원소 전경도 순서대로 작업해줘」"
+}
