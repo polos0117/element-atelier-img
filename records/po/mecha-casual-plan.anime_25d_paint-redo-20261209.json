@@ -1,0 +1,407 @@
+{
+ "card": "po",
+ "world": "mecha",
+ "seed": 6120909,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:chainsaw_man/leotard · situ:sleeves_up · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_tilt_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "asymmetric_swim",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "choc_pink",
+   "event": "float_pop",
+   "light": "dappled",
+   "spot": "left_third",
+   "turn": "",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "acc": "straw_hat",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_study",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "side_chair_cross",
+   "use": "tool_hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "camera",
+   "item": "knit_dress_home",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "olive",
+   "denier": "d60",
+   "time": "night",
+   "weather": "rain",
+   "light": "low_warm",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "fiery.camera.3+earnest.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄 · 수첩을 가슴에 반듯이",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it; her left hand holds a small notebook flat against her chest",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_leotard__ballet_practice",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "chainsaw_man",
+    "character": "Quanxi",
+    "cut": "leotard",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_leotard__ballet_practice",
+     "design": "active.ballet_practice",
+     "ko": "발레 연습복 — 레오타드 + 랩스커트",
+     "en": "a ballet leotard with a short wrap skirt, tights and leg warmers",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "legwear",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "ballet_practice"
+     }
+    }
+   },
+   "event": "el_po_papercut",
+   "time": "dusk",
+   "weather": "snow",
+   "spot": "low_small",
+   "depth": "flat",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_lab",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_high_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "club_mesh",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "aubergine",
+   "denier": "d40",
+   "time": "day_indoor",
+   "turn": "left",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_cape_coat",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "denier": "d80",
+   "situ": "sleeves_up",
+   "time": "lamplight",
+   "hair": "one_side",
+   "light": "top",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "roman_stola",
+   "expr": "mildly_annoyed",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "electric_blue",
+   "time": "lamplight",
+   "light": "side",
+   "turn": "front",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "moment": "lashes_drops",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "her own room in a house of her element's kingdom — holds a small sealed capsule glowing faint blue and warm at chest height",
+    "an orchard picnic blanket beside two closed beehives, late summer sunlight and distant fruit trees — resting after a costume garden party, she tastes a little honey on a spoon while sitting cross-legged; folding her legs draws the split",
+    "a bright vintage train dining car crossing a broad meadow, a tiny soup bowl at the window table — she floats a paper napkin boat in an empty shallow saucer while waiting for lunch, amused by its slow turn as the train sways",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a small sealed capsule glowing faint blue and warm in both hands in front of her",
+    "a neighbourhood café with a counter and window seats — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "her own room in a house of her element's kingdom — holds a book closed against her chest",
+    "a rooftop infinity pool with the city skyline behind it — standing",
+    "a desert oasis at golden hour — standing",
+    "a study or library in her element's kingdom — holds a small screwdriver at chest height",
+    "a board-game café — types a message on a smartphone with both thumbs",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a small sealed capsule glowing faint blue and warm at chest height",
+    "an esports arena — standing and leaning her upper body forward toward the camera from the hips",
+    "a futuristic spa of white curves and soft light — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "her own room in a house of her element's kingdom — holds a small sealed capsule glowing faint blue and warm at chest height",
+    "an orchard picnic blanket beside two closed beehives, late summer sunlight and distant fruit trees — resting after a costume garden party, she tastes a little honey on a spoon while sitting cross-legged; folding her legs draws the split",
+    "a bright vintage train dining car crossing a broad meadow, a tiny soup bowl at the window table — she floats a paper napkin boat in an empty shallow saucer while waiting for lunch, amused by its slow turn as the train sways",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a small sealed capsule glowing faint blue and warm in both hands in front of her",
+    "a neighbourhood café with a counter and window seats — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "her own room in a house of her element's kingdom — holds a book closed against her chest",
+    "a rooftop infinity pool with the city skyline behind it — standing",
+    "a desert oasis at golden hour — standing",
+    "a study or library in her element's kingdom — holds a small screwdriver at chest height",
+    "a board-game café — types a message on a smartphone with both thumbs",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a small sealed capsule glowing faint blue and warm at chest height",
+    "an esports arena — standing and leaning her upper body forward toward the camera from the hips",
+    "a futuristic spa of white curves and soft light — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   }
+  }
+ ]
+}

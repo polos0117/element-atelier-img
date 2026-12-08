@@ -1,0 +1,401 @@
+{
+ "card": "po",
+ "world": "steampunk",
+ "seed": 6120908,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:fairy_tail/corset · situ:sheer_light · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "water_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_sculpt_wireframe",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "time": "noon",
+   "light": "dappled",
+   "turn": "left",
+   "ostyle": {
+    "material": "glossy_swim",
+    "layer": "boyfriend_shirt",
+    "pattern": "gradient"
+   },
+   "moment": "lashes_drops",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_waffle_set",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "dusty_lilac",
+   "denier": "d80",
+   "event": "el_po_dumplings",
+   "time": "lamplight",
+   "depth": "flat",
+   "ostyle": {
+    "acc": "anklet",
+    "pattern": "lace"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_hair",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_corset__gt_tulle_corset",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "fairy_tail",
+    "character": "Erza Scarlet",
+    "cut": "corset",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_corset__gt_tulle_corset",
+     "design": "gothic.gt_tulle_corset",
+     "ko": "튤 미니 + 코르셋 톱",
+     "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+     "features": [
+      "allure",
+      "legwear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_tulle_corset"
+     }
+    }
+   },
+   "event": "trophy_lift",
+   "time": "day_indoor",
+   "light": "top",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.ev.festive",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "등 곧게 · 옆 사람 따라 정확히",
+    "en": "she follows the steps exactly with her back straight and her shoulders square, copying the people beside her",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_jeweler",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "raise_chest",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_knit_bodycon",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "bronze_metal",
+   "denier": "d40",
+   "situ": "sheer_light",
+   "hair": "hairband",
+   "light": "back",
+   "turn": "right",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "cropped_jacket",
+    "acc": "bangles",
+    "pattern": "floral"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_prop",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "desert_nomad",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "denier": "d60",
+   "event": "confetti_parade",
+   "time": "dusk",
+   "weather": "rain",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_eye",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "top",
+   "right": "floor_front",
+   "left": "head_rest",
+   "legs": "legs_bent_side",
+   "gaze": "camera",
+   "item": "star_goddess",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "morning",
+   "turn": "front",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈를 바로 · 예의 바른 웃음",
+    "en": "she looks straight into the lens with her chin level and a small polite smile, her shoulders square",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "her own room in a house of her element's kingdom — holds a small sealed capsule glowing faint blue and warm at chest height",
+    "an orchard picnic blanket beside two closed beehives, late summer sunlight and distant fruit trees — resting after a costume garden party, she tastes a little honey on a spoon while sitting cross-legged; folding her legs draws the split",
+    "a bright vintage train dining car crossing a broad meadow, a tiny soup bowl at the window table — she floats a paper napkin boat in an empty shallow saucer while waiting for lunch, amused by its slow turn as the train sways",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a small sealed capsule glowing faint blue and warm in both hands in front of her",
+    "a neighbourhood café with a counter and window seats — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "her own room in a house of her element's kingdom — holds a book closed against her chest",
+    "a rooftop infinity pool with the city skyline behind it — standing",
+    "a sunny beach with wet sand and shallow surf — standing",
+    "a kitchen or galley in her element's kingdom — standing",
+    "a jeweller's bench with a loupe lamp — holds a small sealed capsule glowing faint blue and warm up beside her face",
+    "the plaza at the foot of a roller coaster — holds an ice cream cone at chest height",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "her own room in a house of her element's kingdom — holds a small sealed capsule glowing faint blue and warm at chest height",
+    "an orchard picnic blanket beside two closed beehives, late summer sunlight and distant fruit trees — resting after a costume garden party, she tastes a little honey on a spoon while sitting cross-legged; folding her legs draws the split",
+    "a bright vintage train dining car crossing a broad meadow, a tiny soup bowl at the window table — she floats a paper napkin boat in an empty shallow saucer while waiting for lunch, amused by its slow turn as the train sways",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a small sealed capsule glowing faint blue and warm in both hands in front of her",
+    "a neighbourhood café with a counter and window seats — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "her own room in a house of her element's kingdom — holds a book closed against her chest",
+    "a rooftop infinity pool with the city skyline behind it — standing",
+    "a sunny beach with wet sand and shallow surf — standing",
+    "a kitchen or galley in her element's kingdom — standing",
+    "a jeweller's bench with a loupe lamp — holds a small sealed capsule glowing faint blue and warm up beside her face",
+    "the plaza at the foot of a roller coaster — holds an ice cream cone at chest height",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   }
+  }
+ ]
+}
