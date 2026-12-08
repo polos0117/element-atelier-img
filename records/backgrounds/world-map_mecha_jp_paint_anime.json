@@ -1,0 +1,63 @@
+{
+ "atelier": "element",
+ "kind": "world-map",
+ "world": "mecha",
+ "style": "jp_paint_anime",
+ "styleVersion": "v1",
+ "file": "backgrounds/maps/world-map_mecha_jp_paint_anime.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "source": "사용자 2026-12-08 「원소 월드맵 먼저 작업해줘」 — 원소 공방 지도 보기(index.html?view=map&w=mecha)의 바탕. 세계 셋이 땅 하나를 나눈다 — 판타지 지도(world-map_fantasy_jp_paint_anime.webp)를 참고 그림으로 같은 땅을 그 세계로 다시 칠했다. 자리 map.mecha 는 map.fantasy 와 같다(그림을 보고 맞춤)",
+ "processing": "1536×1024 그대로 WebP 90(method 6) — 확대해 보는 그림이라 전경과 같은 품질. 등록 그림이 아니다(img/ · data/img.json 에 넣지 않는다 — 궤도 그림처럼 배경 자리)",
+ "prompt": "Repaint this exact world map as the same world in the far future, the year 2200 — a high-tech mecha age of megastructures, fusion power, maglev lines and orbital stations. It is the SAME planet: keep every continent, coastline, island, sea, mountain range, river, volcano, crater, chasm mouth, atoll ring and floating island in exactly the same place, size and shape as in the reference picture, seen from the same high, slightly tilted viewpoint. Only the civilisation, colours and atmosphere change. A painted landscape map with real terrain in miniature, not a satellite photo and not a flat diagram. Environment key art, no people.\n\nHow each land is reinterpreted (same positions as the reference):\n- Centre continent: the forest in the west becomes a terraformed green forest threaded with white oxygen-generation towers and graphene-lattice towers down to the western shore; the northern plains become vast fields of agricultural domes and white air-separation towers under a violet aurora; the southern volcano becomes a geothermal plant with glowing yellow vents, crater lakes and red cliffs ringed by heat-shield walls; the eastern iron range becomes a colossal foundry range of armoured mech hangars, gantry cranes, fusion stacks and glowing orange molten-metal channels.\n- The floating sky islands above the centre stay floating in the same spot: now sleek anti-gravity platforms and a fusion harbour with a glowing white-blue ring reactor, a laser lighthouse spire and landing pads, tethered to the land below by thin glowing cables, small aircraft gliding between them.\n- East continent: titanic grey mountain ranges with fortress citadels and long black runways, a white river lined with fuel-cell towers, golden plateaus covered in gold-circuit cities and mirror-dish observatories, bronze plains of power-grid coil towers and transmission lines down to the southern coast.\n- South-west continent: white salt flats covered with cubic crystal cities and endless solar fields, dunes and red rock hills along the desert river with a dark reactor citadel, a white sanitised city on stilts along the pale cliffs, brine-refining terraces glowing red-brown and violet in the harbour lagoons.\n- North continent: mist valleys with maglev lines and offshore wind turbines, lake country with glass vault towers and bridges of light, four tall crystal laser towers on pink cliffs, frozen fjords under a low red sun with battery-cell towers and an atomic-clock city.\n- South-east land: dark mountains and valleys where slender towers pass pale blue power beams to each other, red-brick-coloured terraces of afterglow stone glowing on the hillsides, grey layered shield walls of a storm shelter city, a wide tidal shore with a molten-salt power citadel.\n- Southern sea: the same glowing turquoise ring of atolls around a slow whirlpool, now a bone-white coral-like reef arcology with domes under and above the water.\n- The great chasm mouth at the south-eastern foot of the foundry range: a vast bore shaft entrance with lift rails and docking rings, Cherenkov-blue and green reactor glow deep inside.\n- Outer rim of the map: the edge of the world fades into deep starry space — a ring of half-drawn lands and faint wireframe-like coastlines, orbital rings, distant space stations and ring habitats dissolving into dotted outlines and stars.\n\nSeas: deep blue-green water with lighter shallows and gentle painted waves, faint glowing shipping lanes far away. Sky: clean high air, thin contrails, soft cyan and white light mixed with the warm sun.\n\nComposition: identical framing to the reference — the whole world fits with sea around each continent so every land reads as a separate shape. Keep the top tenth of the picture calm (pale haze and open sky, no detail) so interface buttons can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual, the same painting style as the reference — layered painterly colour, subtle visible brushwork, atmospheric perspective, soft cloud shadows; luminous cyan, white and steel accents with warm sunlight against blue seas.\n\nNo text, no letters, no numbers, no labels, no place names, no holographic writing, no compass rose, no legend, no scale bar, no grid lines, no frame or border, no user-interface overlay. No people, no characters, no giant robots in focus.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n",
+ "date": "2026-12-08",
+ "by": "claude",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 월드맵)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "high",
+  "n": 1,
+  "reference": "backgrounds/maps/world-map_fantasy_jp_paint_anime.webp(1536×1024 PNG 로 풀어 그대로 보냄)",
+  "usage": {
+   "input_tokens": 2466,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 930
+   },
+   "output_tokens": 1372,
+   "output_tokens_details": {
+    "image_tokens": 1372,
+    "text_tokens": 0
+   },
+   "total_tokens": 3838
+  },
+  "seconds": 54.106,
+  "png_sha256": "22016109bab564cc9fda21b45084e1934e854eb3b6007c735ec4865d8228c893",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "5cdd3dd3a142c69da27438fbda2e16266c4bd39d856da8ef3c3afa1f18e2ddb7"
+  },
+  "attempts": 1,
+  "note": "판타지 지도를 기준 그림으로 한 장, 다시 그리지 않음(글자 없음 · 자리 맞음). 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. quality high 는 판타지 지도와 같게"
+ },
+ "qa": {
+  "reviewer": "claude",
+  "image_sha256": "22016109bab564cc9fda21b45084e1934e854eb3b6007c735ec4865d8228c893",
+  "passed": true,
+  "observations": [
+   "판타지 지도를 참고 그림으로 넣어(images/edits) 땅 모양 · 자리를 그대로 — 대륙 · 해안 · 하늘섬 · 갱도 입구 · 환초 소용돌이 · 테두리가 판타지와 같은 자리라 map.fantasy 자리 표를 그대로 쓴다(대륙 상자 · 지역 점 30 을 얹어 봄)",
+   "가운데 대륙(서쪽 숲 산소 탑 · 북쪽 농업 돔 · 남쪽 지열 화산 방열벽 · 동쪽 메카 격납고 주조 산맥) · 하늘섬은 고리 핵융합로를 얹은 반중력 판 · 동쪽 대륙 활주로 · 접시 관측소 · 송전탑 · 남서 수정 도시 · 태양광 밭 · 어두운 원자로 성채 · 기둥 위 흰 도시 · 북녘 레이저 탑 넷 · 풍력 발전기 · 빛의 다리 · 남동 빛줄기 탑 · 잔광 계단 · 방벽 도시 · 용융염 성채 · 남쪽 바다 돔 산호 도시 · 갱도 입구에 승강 레일 · 체렌코프 빛",
+   "테두리는 별빛 우주로 사라지고 궤도 고리 · 우주 정거장이 떠 있다",
+   "읽히는 글자 · 숫자 · 나침반 · 범례 · 틀 · 화면 장식 없음(네 조각 확대로 봄). 사람 · 거대 로봇 없음. 위 1/10 은 옅은 하늘빛으로 잔잔하다"
+  ]
+ },
+ "acceptance": "사용자 2026-12-08 「원소 월드맵 먼저 작업해줘」"
+}

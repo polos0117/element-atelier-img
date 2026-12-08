@@ -1,0 +1,63 @@
+{
+ "atelier": "element",
+ "kind": "world-map",
+ "world": "steampunk",
+ "style": "jp_paint_anime",
+ "styleVersion": "v1",
+ "file": "backgrounds/maps/world-map_steampunk_jp_paint_anime.webp",
+ "size": [
+  1536,
+  1024
+ ],
+ "source": "사용자 2026-12-08 「원소 월드맵 먼저 작업해줘」 — 원소 공방 지도 보기(index.html?view=map&w=steampunk)의 바탕. 세계 셋이 땅 하나를 나눈다 — 판타지 지도(world-map_fantasy_jp_paint_anime.webp)를 참고 그림으로 같은 땅을 그 세계로 다시 칠했다. 자리 map.steampunk 는 map.fantasy 와 같다(그림을 보고 맞춤)",
+ "processing": "1536×1024 그대로 WebP 90(method 6) — 확대해 보는 그림이라 전경과 같은 품질. 등록 그림이 아니다(img/ · data/img.json 에 넣지 않는다 — 궤도 그림처럼 배경 자리)",
+ "prompt": "Repaint this exact world map as the same world in a Victorian steampunk age (about 1850 to 1910, the era of steam, brass, gaslight, railways and airships). It is the SAME planet: keep every continent, coastline, island, sea, mountain range, river, volcano, crater, chasm mouth, atoll ring and floating island in exactly the same place, size and shape as in the reference picture, seen from the same high, slightly tilted viewpoint. Only the civilisation, colours and atmosphere change. A painted landscape map with real terrain in miniature, not a satellite photo and not a flat diagram. Environment key art, no people.\n\nHow each land is reinterpreted (same positions as the reference):\n- Centre continent: the giant-leaf forest in the west becomes dark coal-forest and glass-roofed botanical greenhouses down to the white western shore; the northern plains become wheat and saltpetre fields crossed by railway lines and windmills under a faint violet aurora; the southern volcano becomes a sulphur mine with smoking kilns, yellow crater ponds and red cliffs; the eastern iron range becomes a great smoky industrial range of blast furnaces, chimney stacks, cast-iron railway bridges and glowing orange slag rivers.\n- The floating sky islands above the centre stay floating in the same spot: now an airship harbour of brass-and-iron platforms held up by great gas envelopes and propellers, mooring masts, a lighthouse platform, tethered to the forest below by long cables, small dirigibles between them.\n- East continent: grey mountain ranges studded with mine headframes, a white river lined with stone laboratories and observatory domes, golden plateaus with stamp mills, water wheels and silver mirror lakes, bronze plains of copper works, telegraph lines and harbour docks along the southern coast.\n- South-west continent: white salt flats with evaporation pans, soda works and a borax railway, dunes and red rock hills along the desert river, glassworks furnaces, pale cliffs with Victorian bath houses, purple dye-works harbour lagoons with steamships at the quays.\n- North continent: mist valleys with lantern-lit villages and grain fields, lake country with island towns joined by iron bridges and canals, four tall glass-and-iron tower pavilions on pink cliffs, frozen fjords under a low red sun with a spa town and a cable ship.\n- South-east land: dark mountains and valleys where gas-mantle works and laboratories glow faint blue and green, red-brick arcades and clock towers on the hillsides, grey cathedral cloisters with a type foundry, a wide tidal shore with a lifeboat station.\n- Southern sea: the same glowing turquoise ring of atolls around a slow whirlpool, now with a diving-bell harbour, a brass submarine dock and a coral-island airship base; a hint of a sunken marble city under the water.\n- The great chasm mouth at the south-eastern foot of the industrial range: a vast mine entrance with headframes, rail tracks running in, and faint cobalt-blue and green uranium-glass glow deep inside.\n- Outer rim of the map: a ring of misty, half-drawn unknown lands like an unfinished brass orrery chart — faint coasts, research towns, fortresses and dirigibles fading into dotted outlines and starry empty space.\n\nSeas: deep blue-green water with lighter shallows and gentle painted waves; a few small steamships and paddle steamers far away, tiny. Sky: soft drifting coal-smoke and steam plumes, warm amber and sepia light mixed with the sea blues.\n\nComposition: identical framing to the reference — the whole world fits with sea around each continent so every land reads as a separate shape. Keep the top tenth of the picture calm (pale haze and open sky, no detail) so interface buttons can sit over it.\n\nStyle: painterly environment key art matching a Japanese anime key visual, the same painting style as the reference — layered painterly colour, subtle visible brushwork, atmospheric perspective, soft cloud and smoke shadows; rich brass, copper, iron and amber accents against blue seas.\n\nNo text, no letters, no numbers, no labels, no place names, no compass rose, no legend, no scale bar, no grid lines, no frame or border, no parchment edge. No people, no characters, no creatures in focus.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n",
+ "date": "2026-12-08",
+ "by": "claude",
+ "generation": {
+  "tool": "OpenAI 그림 API(claude 세션 — 원소 월드맵)",
+  "model": "gpt-image-2.6-sunburst",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "quality": "high",
+  "n": 1,
+  "reference": "backgrounds/maps/world-map_fantasy_jp_paint_anime.webp(1536×1024 PNG 로 풀어 그대로 보냄)",
+  "usage": {
+   "input_tokens": 2471,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 935
+   },
+   "output_tokens": 1372,
+   "output_tokens_details": {
+    "image_tokens": 1372,
+    "text_tokens": 0
+   },
+   "total_tokens": 3843
+  },
+  "seconds": 61.728,
+  "png_sha256": "90972a3e6f5f6889289ddf2bc1e923d5fa3cac127811ed990981af36006180cd",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "sha256": "9e049967927dc3f03e3f0a3f3a58235df084edbd73f5301e8a7d74075b5b280b"
+  },
+  "attempts": 1,
+  "note": "판타지 지도를 기준 그림으로 한 장, 다시 그리지 않음(글자 없음 · 자리 맞음). 원본 PNG 는 올리지 않는다 — sha256 만 남긴다. quality high 는 판타지 지도와 같게"
+ },
+ "qa": {
+  "reviewer": "claude",
+  "image_sha256": "90972a3e6f5f6889289ddf2bc1e923d5fa3cac127811ed990981af36006180cd",
+  "passed": true,
+  "observations": [
+   "판타지 지도를 참고 그림으로 넣어(images/edits) 땅 모양 · 자리를 그대로 — 대륙 · 해안 · 하늘섬 · 갱도 입구 · 환초 소용돌이 · 테두리가 판타지와 같은 자리라 map.fantasy 자리 표를 그대로 쓴다(대륙 상자 · 지역 점 30 을 얹어 봄)",
+   "가운데 대륙(서쪽 숲 유리 온실 · 북쪽 밀밭 철길 풍차 · 남쪽 유황 광산 가마 · 동쪽 용광로 굴뚝 산맥) · 하늘섬은 기구 주머니 · 프로펠러로 뜬 비행선 항구 · 동쪽 대륙 광산 탑 · 천문대 · 수차 · 구리 공장 · 남서 소금 증발지 · 붕사 철길 · 유리 공장 · 자줏빛 항구 증기선 · 북녘 유리 탑 넷 · 철교 · 케이블선 · 남동 시계탑 · 붉은 벽돌 회랑 · 대성당 · 구명정 기지 · 남쪽 바다 잠수종 항구 · 갱도 입구에 철 탑 · 철길",
+   "테두리는 흐린 땅 · 연구 마을 · 비행선이 점선으로 사라진다",
+   "읽히는 글자 · 숫자 · 나침반 · 범례 · 틀 없음(네 조각 확대로 봄). 사람 없음. 위 1/10 은 옅은 호박빛 안개로 잔잔하다"
+  ]
+ },
+ "acceptance": "사용자 2026-12-08 「원소 월드맵 먼저 작업해줘」"
+}
