@@ -1,0 +1,417 @@
+{
+ "card": "rf",
+ "world": "fantasy",
+ "seed": 1041516,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:violet_evergarden/idol · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../rf-work/usage",
+ "shadeRead": "../rf-work/usage",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "beach_volleyball",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_strappy_criss",
+   "expr": "pout_kiss",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "charcoal",
+   "time": "dawn",
+   "light": "dappled",
+   "turn": "left",
+   "ostyle": {
+    "material": "glossy_swim",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "pose_expr"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "deep_armhole_tank",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "event": "el_rf_parrot",
+   "time": "forenoon",
+   "weather": "summer",
+   "light": "back",
+   "spot": "low_small",
+   "depth": "flat",
+   "view": "foreground",
+   "ostyle": {
+    "material": "crinkle_silk",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.ev",
+    "sit": "ev.prank",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밀어 맞섬",
+    "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_idol__sailor_stage",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "violet_evergarden",
+    "character": "Gilbert Bougainvillea",
+    "cut": "idol",
+    "round": 2,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_idol__sailor_stage",
+     "design": "cosplay.idol.sailor_stage",
+     "ko": "크롭 재킷 + 플리츠 미니",
+     "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "collar",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "sailor_stage"
+     }
+    }
+   },
+   "event": "wear_stage_inear",
+   "time": "day_indoor",
+   "depth": "flat",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_poet_shirt",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "event": "spot_wave",
+   "time": "lamplight",
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "layer": "shawl",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "fitting_room",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "pocket_look",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "pocket",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "of_blazer_dress",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "cobalt",
+   "time": "fluorescent",
+   "turn": "right",
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_shipyard",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "specs_wipe",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "od_camp_set",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "rose_gold",
+   "situ": "wind",
+   "time": "overcast",
+   "hair": "down",
+   "turn": "left",
+   "ostyle": {
+    "material": "linen",
+    "wear": "collar_open",
+    "layer": "vest",
+    "pattern": "paisley"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밂",
+    "en": "she squares her shoulders and juts out her chin, refusing to give the crowd an inch",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a study or library in her element's kingdom — seated on a chair",
+    "an indoor mineral-water flotation pool beneath a high glass roof, a shallow dry step at its edge — She has just stepped out of unusually dense mineral water; a small drift of bubbles stays pooled low in the corner while her heavy cotton",
+    "a riverside gaslit ferry landing at dusk, with a tethered passenger ferry in the background — At the final whistle she has unexpectedly recognised a departing friend, and takes a single large step out from behind a pier post to lift a",
+    "a hydrogen filling station at dusk — carries a small stoppered glass bottle that looks empty but glows faint pale yellow at the bottom low at her side",
+    "a retro American diner — standing at a work surface",
+    "the deck of a tall wooden sailing ship at sea — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a forest path in her element's kingdom — standing",
+    "a beach volleyball court on soft sand — standing",
+    "a garden with a pond in her element's kingdom — sitting on the ground",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a vast fantasy library of towering shelves — standing",
+    "a boutique fitting room — holds a small square of gold foil pressed between two glass plates in a brass frame at chest height",
+    "a shipyard slipway beside a half-built steel hull — polishes the lenses of a pair of thin-framed glasses with a soft cloth"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "bubble",
+    "lantern"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a study or library in her element's kingdom — seated on a chair",
+    "an indoor mineral-water flotation pool beneath a high glass roof, a shallow dry step at its edge — She has just stepped out of unusually dense mineral water; a small drift of bubbles stays pooled low in the corner while her heavy cotton",
+    "a riverside gaslit ferry landing at dusk, with a tethered passenger ferry in the background — At the final whistle she has unexpectedly recognised a departing friend, and takes a single large step out from behind a pier post to lift a",
+    "a hydrogen filling station at dusk — carries a small stoppered glass bottle that looks empty but glows faint pale yellow at the bottom low at her side",
+    "a retro American diner — standing at a work surface",
+    "the deck of a tall wooden sailing ship at sea — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a forest path in her element's kingdom — standing",
+    "a beach volleyball court on soft sand — standing",
+    "a garden with a pond in her element's kingdom — sitting on the ground",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a vast fantasy library of towering shelves — standing",
+    "a boutique fitting room — holds a small square of gold foil pressed between two glass plates in a brass frame at chest height",
+    "a shipyard slipway beside a half-built steel hull — polishes the lenses of a pair of thin-framed glasses with a soft cloth"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "bubble",
+    "lantern"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "defiant"
+   }
+  }
+ ]
+}
