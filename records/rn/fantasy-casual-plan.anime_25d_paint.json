@@ -1,0 +1,400 @@
+{
+ "card": "rn",
+ "world": "fantasy",
+ "seed": 202612091,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:langrisser_2/swim · situ:knot · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-records",
+ "shadeRead": "../usage-records",
+ "cuts": [
+  {
+   "n": 1,
+   "era": "site",
+   "place": "site_neon_workshop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chin_close",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "diner_waitress",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "jet",
+   "event": "hide_peek",
+   "hair": "tucked",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "aloof"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "satin_pyjamas",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "time": "overcast",
+   "weather": "autumn",
+   "light": "dappled",
+   "turn": "front",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "aloof"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "water_pool",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_swim__cutout_onepiece",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "langrisser_2",
+    "character": "Sherry",
+    "cut": "swim",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_swim__cutout_onepiece",
+     "design": "swimwear.cutout_onepiece",
+     "ko": "컷아웃 원피스",
+     "en": "a fully lined one-piece swimsuit with large cut-outs at the sides of the waist",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "cutout_onepiece"
+     },
+     "group": "onepiece"
+    }
+   },
+   "event": "el_rn_snowman",
+   "time": "golden",
+   "light": "back",
+   "depth": "deep",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "shy",
+    "second": "aloof"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "pt_sequin_mini",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "gingham",
+   "time": "day_indoor",
+   "turn": "right",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "bodycon",
+    "acc": "hair_clip"
+   },
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "shy",
+    "second": "aloof"
+   },
+   "reaction": {
+    "id": "shy.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙이고 눈 피함 · 볼 붉음",
+    "en": "her chin has dipped and her eyes slide shyly away, a blush spreading across her cheeks and her shoulders drawn up a little",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_lookback",
+   "use": "tamb_tap",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
+   "gaze": "camera",
+   "item": "emo",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "knot",
+   "kind": "hold",
+   "time": "lamplight",
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "aloof"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "stage_convention",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_heel_on",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "bridal_lace",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "fam_br_ribbon_wrist",
+   "time": "fluorescent",
+   "hair": "messy_bun",
+   "light": "top",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "aloof"
+   },
+   "reaction": {
+    "id": "shy.face.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙여 눈만 들어 봄",
+    "en": "she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "her own room in a house of her element's kingdom — holds a small sealed capsule glowing faint blue and warm at chest height",
+    "a clockwork railway station concourse, the final carriage doorway beginning to close beyond her — a courier sprinting to deliver a sealed blank envelope before the departure bell, her whole body leaning forward, the envelope clearly",
+    "a sheltered boating lake at late afternoon, a small wooden pedal boat beside floating lily leaves — she has nearly caught her own floating straw hat with a long boat hook, leaning forward with fiery determination while keeping the boat",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side",
+    "the plaza at the foot of a roller coaster — crouching down low",
+    "a jeweller's bench with a loupe lamp — holds a small sealed capsule glowing faint blue and warm up beside her face",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "a kitchen or galley in her element's kingdom — standing",
+    "a neon sign workshop — seated sideways on a stool or bench",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "an outdoor pool with lounge chairs and clear blue water — lying on her front",
+    "a chandelier ballroom at a masquerade — holds a small stoppered glass bottle that looks empty but glows faint pale yellow at the bottom at chest height",
+    "a mirrored labyrinth of endless reflections and soft coloured light — taps a tambourine against her hip",
+    "a convention photo zone under ring lights — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "shy",
+    "second": "aloof"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "her own room in a house of her element's kingdom — holds a small sealed capsule glowing faint blue and warm at chest height",
+    "a clockwork railway station concourse, the final carriage doorway beginning to close beyond her — a courier sprinting to deliver a sealed blank envelope before the departure bell, her whole body leaning forward, the envelope clearly",
+    "a sheltered boating lake at late afternoon, a small wooden pedal boat beside floating lily leaves — she has nearly caught her own floating straw hat with a long boat hook, leaning forward with fiery determination while keeping the boat",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side",
+    "the plaza at the foot of a roller coaster — crouching down low",
+    "a jeweller's bench with a loupe lamp — holds a small sealed capsule glowing faint blue and warm up beside her face",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "a kitchen or galley in her element's kingdom — standing",
+    "a neon sign workshop — seated sideways on a stool or bench",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "an outdoor pool with lounge chairs and clear blue water — lying on her front",
+    "a chandelier ballroom at a masquerade — holds a small stoppered glass bottle that looks empty but glows faint pale yellow at the bottom at chest height",
+    "a mirrored labyrinth of endless reflections and soft coloured light — taps a tambourine against her hip",
+    "a convention photo zone under ring lights — seated on a chair"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "temper": {
+    "base": "shy",
+    "second": "aloof"
+   }
+  }
+ ]
+}

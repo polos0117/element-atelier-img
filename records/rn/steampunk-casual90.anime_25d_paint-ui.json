@@ -1,0 +1,99 @@
+{
+ "atelier": "element",
+ "card": "rn",
+ "tier": "root",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "rn_steampunk_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_study",
+  "ofam": "everyday",
+  "posture": "sit_chair",
+  "support": "back_seat",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "lap",
+  "left": "natural",
+  "use": "",
+  "legs": "ankles_crossed",
+  "gaze": "camera",
+  "time": "lamplight",
+  "own": "steampunk",
+  "placeText": "a séance parlour of her element's kingdom — a round table under a fringed cloth, a single candle, heavy drapes and a faint mist low over the floor",
+  "expr": "wink",
+  "preset": "ankles_sit",
+  "prop": "",
+  "outfit": "a spirit medium look fitted to her body — a sheer lace shawl over a low-cut velvet gown with a high slit, long beaded necklaces and lace gloves",
+  "scene": "she is a spirit medium waiting for an unseen guest to answer",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "shy",
+   "second": "aloof"
+  },
+  "reaction": {
+   "id": "aloof.any.2",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "몸 젖혀 비낌 · 고개 돌림",
+   "en": "she leans back with her shoulders loose and her head tilted away, her body angled off to one side",
+   "expr": "bored"
+  }
+ },
+ "file": "rn_steampunk_anime_25d_paint_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Radon (Rn) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a séance parlour of her element's kingdom — a round table under a fringed cloth, a single candle, heavy drapes and a faint mist low over the floor\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nOutfit: a spirit medium look fitted to her body — a sheer lace shawl over a low-cut velvet gown with a high slit, long beaded necklaces and lace gloves, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: seated on a chair.\nSUPPORT: her back rests against the seat back.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters toward the camera; camera at her eye level.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests on her knee — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: both legs held close together, one ankle crossed over the other at the feet.\nREACTION: she leans back with her shoulders loose and her head tilted away, her body angled off to one side. Her face shape and features stay exactly as in the attached image.\nScene note: she is a spirit medium waiting for an unseen guest to answer\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — radon: a colourless, odourless radioactive noble gas, one of the heaviest of all gases, breathed out by radium as it decays and identified in 1900 as radium emanation; seeping up from uranium in the rock, it drifts low and pools unseen in cellars and basements; half of it is gone in under four days; frozen solid it glows bright yellow, turning orange-red as it grows colder — may show in the outfit's details, motifs or small accessories.\n\nFigure: petite, small-framed — keep this exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-09",
+ "record": "records/rn/steampunk-casual90.anime_25d_paint-ui.json",
+ "own": {
+  "job_ko": "강령회 영매",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "fd7bc3b9f68a967ac0255d28086c525934897ebec024a9792e2328702169a96b",
+  "ref_sha256": "b079a5d810f50177dc98908fcee12aa885e506f833afeb7cd557555e6b4f8848",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 유지; 화면비가 같은 큰 정사각 원본만 표준 크기로 축소",
+  "own": {
+   "level": "bold",
+   "tries": 1,
+   "blocked": []
+  }
+ },
+ "execution": "element-radon-20261209-d6939b21",
+ "imported": "2026-12-09",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "fd7bc3b9f68a967ac0255d28086c525934897ebec024a9792e2328702169a96b",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "의자에 앉은 영매와 수정구, 양손과 교차한 다리 연결 확인",
+   "선택된 세계컷의 얼굴·머리색 및 화풍을 참고한 성인 여성 1인",
+   "의상·배경에 원소 장식이 계획보다 많이 반영되는 경향이 있음; 생성 결과를 재생성하지 않고 보존"
+  ],
+  "cause": "참고 이미지의 장식 영향과 생성된 자세·구도의 일부 차이"
+ },
+ "acceptance": "user selected 1 2 2; authorized normal main update; preserve generated originals"
+}
