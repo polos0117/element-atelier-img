@@ -1,10 +1,10 @@
 {
  "card": "ra",
  "world": "fantasy",
- "seed": 575664437,
+ "seed": 823514621,
  "tree": 2,
- "style": "jp_paint_anime",
- "required": "roleplay · nation · situ:wet · ofree · gfree:swimwear+free",
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:chainsaw_man/cutout_dress · situ:strap · ofree · gfree:lingerie+free",
  "slots": [
   1,
   2,
@@ -12,49 +12,188 @@
   4,
   5,
   6,
-  7
+  7,
+  8
  ],
  "fresh": false,
+ "cosplayRead": "../element-atelier-img,/workspace/scratch/1e2b0bb11cc3/element-atelier-img,/workspace/scratch/2e428140d98d/element-atelier-img",
+ "shadeRead": "../element-atelier-img,/workspace/scratch/1e2b0bb11cc3/element-atelier-img,/workspace/scratch/2e428140d98d/element-atelier-img",
  "cuts": [
   {
    "n": 1,
-   "era": "now",
-   "place": "sports_studio",
+   "era": "site",
+   "place": "site_quarry",
    "ofam": "roleplay",
    "treeV": 2,
    "prop": "",
-   "preset": "vsign_close",
+   "preset": "",
    "use": "",
-   "posture": "stand",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "majorette",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "gingham",
+   "event": "el_ra_watch",
+   "hair": "hat",
+   "light": "dappled",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_study",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chin_close",
+   "use": "",
+   "posture": "sit_chair",
    "support": "none",
    "frame": "face_close",
-   "body": "front",
-   "head": "tilt",
-   "camera": "low",
-   "right": "v_sign",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "chin_table",
    "left": "out",
    "legs": "",
-   "gaze": "camera",
-   "item": "vinyl_stage",
-   "expr": "focused",
+   "gaze": "window",
+   "item": "fleece_joggers",
+   "expr": "soft_smile",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "color": "jewel",
-   "light": "top"
+   "color": "pastel",
+   "shade": "butter",
+   "denier": "d80",
+   "time": "noon",
+   "hair": "messy_bun",
+   "light": "back",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "pattern": "floral"
+   },
+   "moment": "crumb_lip",
+   "temper": {
+    "base": "gentle",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 어깨 으쓱",
+    "en": "her head is tilted far to one side and her shoulders scrunched up cutely as she admires her own things",
+    "expr": "soft_smile"
+   }
   },
   {
-   "n": 2,
-   "era": "nation",
-   "place": "nation_forest",
-   "ofam": "homewear",
+   "n": 3,
+   "era": "now",
+   "place": "amuse_snack",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_cup",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__club_cutout",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "chainsaw_man",
+    "character": "Himeno",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   },
+   "event": "lantern_release",
+   "view": "foreground",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "editorial",
    "treeV": 2,
    "prop": "",
    "preset": "recline_head",
-   "use": "compass_hold",
+   "use": "bouquet_hold",
    "kind": "hold",
    "posture": "recline",
    "support": "back_lounger",
@@ -66,168 +205,183 @@
    "left": "prop",
    "legs": "",
    "gaze": "camera",
-   "item": "satin_pyjamas",
-   "expr": "calm",
+   "item": "luminous_circuit",
+   "expr": "gentle",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
+   "aspect": "3:2",
    "unlocked": [],
-   "color": "earth",
-   "time": "dusk",
-   "depth": "flat"
-  },
-  {
-   "n": 3,
-   "era": "site",
-   "place": "site_dam",
-   "ofam": "subculture",
-   "treeV": 2,
-   "prop": "",
-   "preset": "wall_hair",
-   "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
-   "frame": "waist_up",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "hair_tuck",
-   "left": "out",
-   "legs": "",
-   "gaze": "screen_left",
-   "item": "emo",
-   "expr": "wink",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
+   "color": "jewel",
+   "shade": "amethyst",
+   "time": "morning",
+   "weather": "fog",
+   "light": "side",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "material": "brocade",
+    "acc": "earrings",
+    "pattern": "plain"
    },
-   "aspect": "2:3",
-   "unlocked": [],
-   "spot": "right_third",
-   "view": "foreground"
-  },
-  {
-   "n": 4,
-   "era": "now",
-   "place": "night_rooftop",
-   "ofam": "drape",
-   "treeV": 2,
-   "prop": "",
-   "preset": "stand_use",
-   "use": "scope_look",
-   "posture": "stand",
-   "support": "none",
-   "frame": "environmental",
-   "body": "side",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "prop",
-   "legs": "stand_relaxed",
-   "gaze": "",
-   "item": "roman_stola",
-   "expr": "wistful",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
+   "temper": {
+    "base": "gentle",
+    "second": "charming"
    },
-   "aspect": "2:3",
-   "unlocked": [],
-   "situ": "wet",
-   "color": "pattern",
-   "time": "night",
-   "hair": "hat",
-   "depth": "deep"
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
   },
   {
    "n": 5,
-   "era": "fantasy",
-   "place": "fx_chapel",
-   "ofam": "evening",
+   "era": "now",
+   "place": "train_sleeper",
+   "ofam": "gothic",
    "treeV": 2,
-   "prop": "0",
-   "preset": "bench_fix",
-   "use": "sig_both",
-   "kind": "both",
-   "posture": "sit_sideways",
+   "prop": "",
+   "preset": "worm_lookback",
+   "use": "",
+   "posture": "stand",
    "support": "none",
-   "frame": "three_quarter",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "floor",
-   "right": "prop",
-   "left": "prop",
-   "legs": "",
-   "gaze": "at_prop",
-   "item": "strapless_gloves",
-   "expr": "calm",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "natural",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "gt_lace_dress",
+   "expr": "proud",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "color": "vivid",
+   "color": "pop",
+   "shade": "oat_emerald",
+   "situ": "strap",
    "time": "lamplight",
-   "weather": "rain",
-   "light": "side"
+   "hair": "pinned_up",
+   "light": "top",
+   "ostyle": {
+    "fit": "bodycon",
+    "acc": "round_glasses"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
   },
   {
    "n": 6,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "traditional",
    "treeV": 2,
-   "sfree": true,
-   "ofree": true,
-   "recent": [
-    "the main square of her element's kingdom — carries a small titanium carabiner blooming low at her side",
-    "A tiny community theatre costume room opening onto a rehearsal stage, sun falling through tall plain windows and a rack of anonymous costumes in soft focus — As the amateur show magician, she practices making a long silk streamer unfold from her gloved palm, laughing softly at its unexpected length",
-    "An old rooftop pigeon loft in a quiet coastal town, weathered brick parapets and pale laundry lines far behind under clean early-morning sun — She lets a homing pigeon launch from her open right palm, following its first wingbeat with a pleased small smile",
-    "a jeweller's bench with a loupe lamp — holds a small titanium carabiner blooming at chest height",
-    "a museum hands-on workshop table before opening — seated sideways on a stool or bench",
-    "a second-hand book stall under an awning on a quiet street — standing",
-    "a military camp tent or ready room in her element's kingdom — standing",
-    "a desert oasis at golden hour — sitting on the ground",
-    "a mirrored dance — standing",
-    "a forest path in her element's kingdom — holds a brass compass flat in her palm at chest height",
-    "the crest walkway of a hydroelectric dam — standing",
-    "a city rooftop party under string lights — looks into a small brass telescope",
-    "an old stone chapel lit by candles — holds a small antique pocket watch whose hands and hour marks glow faintly in the dark in both hands in front of her"
-   ],
+   "prop": "0",
+   "preset": "lounger_drink",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "legs_extended",
+   "gaze": "camera",
+   "item": "xinzhongshi_knot_dress",
+   "expr": "nostalgic",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_tangerine",
+   "time": "dawn",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 7,
    "treeV": 2,
    "sfree": true,
-   "gfree": "swimwear",
-   "gsitu": "free",
+   "ofree": true,
    "recent": [
-    "the main square of her element's kingdom — carries a small titanium carabiner blooming low at her side",
-    "A tiny community theatre costume room opening onto a rehearsal stage, sun falling through tall plain windows and a rack of anonymous costumes in soft focus — As the amateur show magician, she practices making a long silk streamer unfold from her gloved palm, laughing softly at its unexpected length",
-    "An old rooftop pigeon loft in a quiet coastal town, weathered brick parapets and pale laundry lines far behind under clean early-morning sun — She lets a homing pigeon launch from her open right palm, following its first wingbeat with a pleased small smile",
-    "a jeweller's bench with a loupe lamp — holds a small titanium carabiner blooming at chest height",
-    "a museum hands-on workshop table before opening — seated sideways on a stool or bench",
-    "a second-hand book stall under an awning on a quiet street — standing",
-    "a military camp tent or ready room in her element's kingdom — standing",
-    "a desert oasis at golden hour — sitting on the ground",
-    "a mirrored dance — standing",
-    "a forest path in her element's kingdom — holds a brass compass flat in her palm at chest height",
-    "the crest walkway of a hydroelectric dam — standing",
-    "a city rooftop party under string lights — looks into a small brass telescope",
-    "an old stone chapel lit by candles — holds a small antique pocket watch whose hands and hour marks glow faintly in the dark in both hands in front of her"
+    "a marble quarry of stepped white terraces — holds a brass compass flat in her palm at chest height",
+    "a study or library in her element's kingdom — seated on a chair",
+    "an amusement-park snack street of striped stalls selling cotton candy — turns an ice cream cone to catch a drip before it reaches her fingers",
+    "a misty enchanted garden of moss — holds a small bouquet at chest height",
+    "a night-train sleeper compartment with a narrow berth — standing",
+    "a floating sky garden of hanging vines and flowering terraces above the clouds — holds a small antique pocket watch whose hands and hour marks glow faintly in the dark at chest height"
    ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "temper": {
+    "base": "gentle",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a marble quarry of stepped white terraces — holds a brass compass flat in her palm at chest height",
+    "a study or library in her element's kingdom — seated on a chair",
+    "an amusement-park snack street of striped stalls selling cotton candy — turns an ice cream cone to catch a drip before it reaches her fingers",
+    "a misty enchanted garden of moss — holds a small bouquet at chest height",
+    "a night-train sleeper compartment with a narrow berth — standing",
+    "a floating sky garden of hanging vines and flowering terraces above the clouds — holds a small antique pocket watch whose hands and hour marks glow faintly in the dark at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "temper": {
+    "base": "gentle",
+    "second": "charming"
+   }
   }
  ]
 }
