@@ -1,0 +1,444 @@
+{
+  "card": "db",
+  "name": "더브늄",
+  "style": "anime_25d_paint",
+  "execution": "element-db-20261210",
+  "status": "awaiting_world_selection",
+  "order": [
+    "fantasy",
+    "steampunk",
+    "mecha"
+  ],
+  "candidates": [
+    {
+      "world": "fantasy",
+      "number": 1,
+      "design": "ours1",
+      "file": "originals/fantasy-1.png",
+      "sha256": "6ee33cc1144d0b613f6eef7d4e82f062cdc336cfbc28cef8ecdba5c3119285ab",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/fantasy-prompt.txt",
+      "prompt_sha256": "aa46921bd91aa55433693f6db751c5c6e2974e446ddf48a095f43fd003721e3e",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "fantasy",
+      "number": 2,
+      "design": "ours1",
+      "file": "originals/fantasy-2.png",
+      "sha256": "def929d83c709b1b7fab9a25152193aa05a51394d6de694155ac0b45f1bd83ad",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/fantasy-prompt.txt",
+      "prompt_sha256": "aa46921bd91aa55433693f6db751c5c6e2974e446ddf48a095f43fd003721e3e",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "fantasy",
+      "number": 3,
+      "design": "ours2",
+      "file": "originals/fantasy-3.png",
+      "sha256": "91c701a3a150df1ac8514d3896d67f59fa9aa6ccc72646ae9dee94bdd2ab30c1",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/fantasy-prompt2.txt",
+      "prompt_sha256": "3ea1756d394f32841935cf36d8a18a38fecf46e3400c1903fc0de84dc255329e",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "fantasy",
+      "number": 4,
+      "design": "ours2",
+      "file": "originals/fantasy-4.png",
+      "sha256": "7c55362a882cfa94335eb5a14126b844618916b3c0c59772dfb7fd161ea65275",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/fantasy-prompt2.txt",
+      "prompt_sha256": "3ea1756d394f32841935cf36d8a18a38fecf46e3400c1903fc0de84dc255329e",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "fantasy",
+      "number": 5,
+      "design": "gpt1",
+      "file": "originals/fantasy-5.png",
+      "sha256": "d980982926bd30c9002f241059b548616652bdf66d69b82cb898a5a154ad268a",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/fantasy-gpt1.txt",
+      "prompt_sha256": "4af86a013dea62ebe6b7388af52507aa5933dffec644944d9c08ee6139dd2f05",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": false,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음",
+          "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+        ],
+        "cause": "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+      }
+    },
+    {
+      "world": "fantasy",
+      "number": 6,
+      "design": "gpt2",
+      "file": "originals/fantasy-6.png",
+      "sha256": "e98b409908333aad6ba5c5b7efd8d70b5921f45e3543df9b83a56bb1d66a57d1",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/fantasy-gpt2.txt",
+      "prompt_sha256": "3e9742b732ec5d6f399d1feda2cb7d193f6217319fe2c994a08cae2f65f3a263",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": false,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음",
+          "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+        ],
+        "cause": "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+      }
+    },
+    {
+      "world": "steampunk",
+      "number": 1,
+      "design": "ours1",
+      "file": "originals/steampunk-1.png",
+      "sha256": "8e92baa1c045867af5b29d699865eb2a958eb73bcd361d13a26c93419030fd87",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/steampunk-prompt.txt",
+      "prompt_sha256": "d0656ab6653cc5a5d4af5bbe55f65c5656148ba37c1f819b9068a43f050e2a2c",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "steampunk",
+      "number": 2,
+      "design": "ours1",
+      "file": "originals/steampunk-2.png",
+      "sha256": "5aa5d3954174ac2f7bc79feec7a4039ec45fadea4e3a341d47c79a230290fab8",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/steampunk-prompt.txt",
+      "prompt_sha256": "d0656ab6653cc5a5d4af5bbe55f65c5656148ba37c1f819b9068a43f050e2a2c",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "steampunk",
+      "number": 3,
+      "design": "ours2",
+      "file": "originals/steampunk-3.png",
+      "sha256": "9c16feee1bb687dfb45cb05606f696c5cfe4554d9bb83e6e5786056dd5bd931a",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/steampunk-prompt2.txt",
+      "prompt_sha256": "e291549283581a5e07236178c73cf9cf3980c420883ad4272c251be09c9137c0",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "steampunk",
+      "number": 4,
+      "design": "ours2",
+      "file": "originals/steampunk-4.png",
+      "sha256": "a5e8f0c8fcccb24e45fb818584684df8ae9cba4e82771840e04826a3addda25e",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/steampunk-prompt2.txt",
+      "prompt_sha256": "e291549283581a5e07236178c73cf9cf3980c420883ad4272c251be09c9137c0",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "steampunk",
+      "number": 5,
+      "design": "gpt1",
+      "file": "originals/steampunk-5.png",
+      "sha256": "aeefc12385f26526e896e03e013856fc971791fbce318af856f16b73d315ff70",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/steampunk-gpt1.txt",
+      "prompt_sha256": "e9bda276284173cb365011fc8d7fb4e0ed9dcc9234c22ce05c1b05ef1ac22315",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": false,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음",
+          "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+        ],
+        "cause": "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+      }
+    },
+    {
+      "world": "steampunk",
+      "number": 6,
+      "design": "gpt2",
+      "file": "originals/steampunk-6.png",
+      "sha256": "c6abb30c9e067de954aaeab8aaac382cfa2d371ae5a615a683655b52ddfd3221",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/steampunk-gpt2.txt",
+      "prompt_sha256": "83a805893403127cb7c5b41e3619aaff90955c05fd68ec55521c2dfee15009ff",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": false,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음",
+          "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+        ],
+        "cause": "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+      }
+    },
+    {
+      "world": "mecha",
+      "number": 1,
+      "design": "ours1",
+      "file": "originals/mecha-1.png",
+      "sha256": "bd6ecafb3a1ed3ab0863c52ee9d183092b54dbb877fd5ecefdb8d995503e43c6",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/mecha-prompt.txt",
+      "prompt_sha256": "f6cbd316a43683060c4ca4747d75f7e16f4393a02989f6ea707ae603d3b5f764",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "mecha",
+      "number": 2,
+      "design": "ours1",
+      "file": "originals/mecha-2.png",
+      "sha256": "475a84e291a431f3327bafcf9074567bdf571e414ec64e80f945fcae7307c77f",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/mecha-prompt.txt",
+      "prompt_sha256": "f6cbd316a43683060c4ca4747d75f7e16f4393a02989f6ea707ae603d3b5f764",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "mecha",
+      "number": 3,
+      "design": "ours2",
+      "file": "originals/mecha-3.png",
+      "sha256": "59286af3b282f69d52b9abe3c008aaf5150e21035d3e0367466b7c78ca2d2fb9",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/mecha-prompt2.txt",
+      "prompt_sha256": "41f17c1969fdcab368e9cc6a2a2f3149d2a445b3bcbb2e1c458fb755275c4c83",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "mecha",
+      "number": 4,
+      "design": "ours2",
+      "file": "originals/mecha-4.png",
+      "sha256": "0c4411cca5b492bcfe0afc97d0965bc9ac2672c849a743c8f6c669885b928aea",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/mecha-prompt2.txt",
+      "prompt_sha256": "41f17c1969fdcab368e9cc6a2a2f3149d2a445b3bcbb2e1c458fb755275c4c83",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": true,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음"
+        ],
+        "cause": ""
+      }
+    },
+    {
+      "world": "mecha",
+      "number": 5,
+      "design": "gpt1",
+      "file": "originals/mecha-5.png",
+      "sha256": "f282dfd6e59288294dc00ffedeee21767a1e291f1027a95a65305aee4a3011d7",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/mecha-gpt1.txt",
+      "prompt_sha256": "d496c5832c119bde77809ce0de64d59c5208376436bf66dab7537e4498ac4635",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": false,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음",
+          "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨",
+          "허벅지 피부 노출로 가슴·상완 외 전신 장갑 지시와 차이"
+        ],
+        "cause": "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨; 허벅지 피부 노출로 가슴·상완 외 전신 장갑 지시와 차이"
+      }
+    },
+    {
+      "world": "mecha",
+      "number": 6,
+      "design": "gpt2",
+      "file": "originals/mecha-6.png",
+      "sha256": "470534dfcb4ddf6901b65709e3aef1994986e2570a668bc48c5c10aec02ee4c0",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt_file": "pack/mecha-gpt2.txt",
+      "prompt_sha256": "653f091ca1a1040162f7034f0f682ec1c0b4d75c3bdceaa04c5fbdfc651035cb",
+      "qa": {
+        "reviewer": "gpt",
+        "passed": false,
+        "anatomy": "ok",
+        "observations": [
+          "원본 1024×1536, 전신 1인과 두 팔·두 다리 확인",
+          "세계별 배경·화풍 확인; 원본 보존, 재생성 없음",
+          "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+        ],
+        "cause": "일부 의상 외곽·머리 길이·체형이 GPT 설계 지시문과 다르게 표현됨"
+      }
+    }
+  ],
+  "generation": {
+    "tool": "image_gen",
+    "prompt_policy": "각 후보에 해당 prompt_file 전체를 전달; 첨부 기준 이미지 없음",
+    "regenerated": false
+  },
+  "deliverables": {
+    "sheet": "libfile_f95cf0c820c48191b1c8f7dfd84f376d",
+    "checkpoint": "libfile_f10bb77175e08191ad5ad7b83ef7e012"
+  }
+}
