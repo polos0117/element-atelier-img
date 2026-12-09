@@ -1,0 +1,62 @@
+{
+  "card": "fr",
+  "style": "anime_25d_paint",
+  "execution": "francium-20261209",
+  "selection": {
+    "fantasy": 5,
+    "steampunk": 5,
+    "mecha": 4
+  },
+  "counts": {
+    "world": 3,
+    "casual": 24,
+    "profession": 3,
+    "total": 30
+  },
+  "thumbnail_check": {
+    "expected": 30,
+    "found": 30
+  },
+  "deliverables": [
+    {
+      "filename": "francium-complete-sheet.jpg",
+      "library_file_id": "libfile_d7ad6654fa888191ab5d06d29aa2fe62",
+      "bytes": 4604983
+    },
+    {
+      "filename": "francium-complete-originals.zip",
+      "library_file_id": "libfile_1317917d01bc8191a3c81e9c9b4598d5",
+      "bytes": 95803985
+    }
+  ],
+  "image_commits": [
+    "4b41cbdba7a24724e43c78a17562f57f11afb0ce",
+    "db7deb747058145d552376691c63cbbd7bec0211",
+    "9d6ec92958d2bd42a3d08d1dab0a821657feb4cc",
+    "bd645927692e52342ca89f917d62e67829304a71"
+  ],
+  "thumbnail_runs": [
+    48305000261,
+    48307607031,
+    48310553653
+  ],
+  "qa_note": "Observed deviations are retained in per-image qa; all generated originals preserved without replacement.",
+  "registration": {
+    "workflow_run": 48310711535,
+    "status": "success",
+    "worlds": {
+      "fantasy": {
+        "world": 1,
+        "casual_and_profession": 9
+      },
+      "steampunk": {
+        "world": 1,
+        "casual_and_profession": 9
+      },
+      "mecha": {
+        "world": 1,
+        "casual_and_profession": 9
+      }
+    }
+  }
+}
