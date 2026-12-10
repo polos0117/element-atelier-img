@@ -1,10 +1,10 @@
 {
  "card": "bh",
  "world": "fantasy",
- "seed": 107202611,
+ "seed": 107621,
  "tree": 2,
- "style": "jp_paint_anime",
- "required": "swimwear · nation · cosplay:starcraft/leotard · situ:strap · ofree · gfree:roleplay+free",
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:marvel_endgame/festival · situ:strap · ofree · gfree:roleplay+free",
  "slots": [
   1,
   2,
@@ -12,123 +12,76 @@
   4,
   5,
   6,
-  7
+  7,
+  8
  ],
  "fresh": false,
- "cosplayRead": "element-atelier-img",
- "shadeRead": "element-atelier-img",
+ "cosplayRead": "/workspace/scratch/276689240728/element-atelier-img",
+ "shadeRead": "/workspace/scratch/276689240728/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
-   "era": "fantasy",
-   "place": "fx_cloudpavilion",
+   "era": "now",
+   "place": "camper_van",
    "ofam": "swimwear",
    "treeV": 2,
    "prop": "",
-   "preset": "crossed_wall",
+   "preset": "stand_rear_3q_env",
    "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
-   "frame": "chest_up",
-   "body": "front_3q",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
    "head": "with_body",
    "camera": "eye",
-   "right": "arms_crossed",
-   "left": "arms_crossed",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "camera",
+   "gaze": "",
    "item": "heritage_pattern_swim",
-   "expr": "wink",
+   "expr": "focused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
+   "aspect": "3:2",
    "unlocked": [],
-   "color": "vivid",
-   "shade": "cobalt",
-   "light": "side"
+   "color": "block",
+   "shade": "block_fuchsia",
+   "event": "laundry_rush",
+   "time": "neon",
+   "hair": "tied",
+   "depth": "deep",
+   "ostyle": {
+    "material": "textured_swim"
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "calm",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 2,
    "era": "nation",
-   "place": "nation_roof",
+   "place": "nation_garden",
    "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "sideways_lookback",
-   "use": "",
-   "posture": "sit_sideways",
-   "support": "none",
-   "frame": "three_quarter",
-   "body": "rear_3q",
-   "head": "over_shoulder",
-   "camera": "floor",
-   "right": "lap",
-   "left": "natural",
-   "legs": "",
-   "gaze": "camera",
-   "item": "robe_morning",
-   "expr": "relieved",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": [],
-   "color": "jewel",
-   "shade": "amethyst",
-   "time": "forenoon",
-   "hair": "tied",
-   "depth": "deep"
-  },
-  {
-   "n": 3,
-   "era": "now",
-   "place": "stage_convention",
-   "ofam": "game_cosplay",
-   "treeV": 2,
-   "prop": "",
-   "preset": "walk_away",
-   "use": "camera_carry",
-   "kind": "hold",
-   "posture": "walk",
-   "support": "none",
-   "frame": "environmental",
-   "body": "back",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "down",
-   "legs": "walk_stride",
-   "gaze": "horizon",
-   "item": "gc_leotard",
-   "expr": "",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": [],
-   "cosplay": {
-    "game": "starcraft",
-    "character": "Zagara",
-    "cut": "leotard",
-    "round": 1
-   },
-   "time": "lamplight",
-   "light": "low_warm",
-   "depth": "flat",
-   "view": "foreground"
-  },
-  {
-   "n": 4,
-   "era": "now",
-   "place": "home_veranda",
-   "ofam": "bridal",
-   "treeV": 2,
-   "prop": "",
-   "preset": "thumbs_waist",
+   "preset": "wave_waist",
    "use": "",
    "posture": "stand",
    "support": "none",
@@ -136,11 +89,123 @@
    "body": "front",
    "head": "with_body",
    "camera": "eye",
-   "right": "thumbs_up",
-   "left": "hip",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "camera",
-   "item": "slip_wedding",
+   "gaze": "",
+   "item": "glamping_knit",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "liquid_silver",
+   "event": "el_bh_halves",
+   "time": "dusk",
+   "light": "back",
+   "spot": "left_third",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "oversized",
+    "pattern": "dot"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "behind_head_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "behind_head",
+   "left": "out",
+   "legs": "",
+   "gaze": "up",
+   "item": "gc_festival__yukata_offshoulder",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Thor",
+    "cut": "festival",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_festival__yukata_offshoulder",
+     "design": "cosplay.festival.yukata_offshoulder",
+     "ko": "오프숄더 유카타",
+     "en": "a short off-shoulder yukata with bare shoulders, wide sleeves and a fitted obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "situ": "strap",
+   "time": "night",
+   "light": "side",
+   "turn": "left",
+   "temper": {
+    "base": "calm",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "rs_short_kaftan",
    "expr": "serious",
    "axes": {
     "overall_intensity": "strong",
@@ -148,103 +213,200 @@
    },
    "aspect": "2:3",
    "unlocked": [],
-   "color": "pastel",
-   "shade": "butter",
-   "situ": "strap",
-   "time": "dawn",
-   "hair": "down",
-   "depth": "layered",
-   "view": "glass"
+   "color": "twotone",
+   "shade": "green_ivory",
+   "time": "forenoon",
+   "weather": "autumn",
+   "light": "two_tone",
+   "turn": "right",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "earrings"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "calm.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 어깨 수평",
+    "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+    "expr": "serious"
+   }
   },
   {
    "n": 5,
-   "era": "site",
-   "place": "site_jeweler",
-   "ofam": "active",
+   "era": "now",
+   "place": "night_club",
+   "ofam": "adventure",
    "treeV": 2,
    "prop": "0",
-   "preset": "sip_close",
-   "use": "sig_raise",
-   "kind": "raise",
-   "posture": "sit_chair",
-   "support": "back_seat",
-   "frame": "face_close",
+   "preset": "edge_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
    "body": "front_3q",
-   "head": "with_body",
+   "head": "tilt",
    "camera": "eye",
    "right": "prop",
-   "left": "out",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "aviatrix",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "ultraviolet",
+   "time": "lamplight",
+   "light": "top",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "acc": "belt",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "calm",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_lab",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_side_high",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "camera",
-   "item": "ski_set",
-   "expr": "wistful",
+   "gaze": "",
+   "item": "cs_moon_priestess_sculpt",
+   "expr": "determined",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "color": "denim",
-   "shade": "indigo",
+   "event": "site_pipette_drop",
    "time": "noon",
-   "hair": "braid",
-   "light": "two_tone",
-   "depth": "flat"
+   "weather": "summer",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
   },
   {
-   "n": 6,
+   "n": 7,
    "treeV": 2,
    "sfree": true,
    "ofree": true,
    "recent": [
     "a study or library in her element's kingdom — standing close to a high shelf or line",
-    "An off-hours community theater stair landing with paper sea-creature cutouts and soft light from an open rehearsal room — In a volunteer sailor costume, she peers down from the landing and calls the other players up for a group photo",
-    "A riverside brass band pavilion between songs, with empty chairs and a few warm globe lights reflected in the river — Walking home from a long day, she stops to hear the last note reverberate and quietly taps the rhythm against her palm",
-    "a jeweller's bench with a loupe lamp — holds a small brass pocket compass whose lid is engraved up beside her face",
-    "an indoor lap pool with lane ropes — chest-deep in the water",
-    "an arcade hall of upright cabinets whose screens show only coloured glow — frames a shot on a smartphone held out in both hands",
-    "an outdoor bath — perched on a ledge or edge",
-    "a night river covered with floating paper lanterns — lights the wick of a small hand lantern with a long match",
-    "an open pavilion floating above a sea of clouds at sunrise — standing",
-    "a rooftop or terrace above the town of her element's kingdom — seated sideways on a stool or bench",
-    "a convention photo zone under ring lights — carries a camera by its grip at her side",
+    "an outdoor conservatory tidal pool used to float living specimen gardens, glass greenhouse beyond, a new row of small garden rafts drifting from their mooring in afternoon sun — while testing the garden rafts before the exhibit opens, she",
+    "a quiet brick courtyard behind a tiny station bakery in the early morning, a long folding paper route map spread between a bench and her knees — she is trying to eat a warm ring-shaped pastry while the comically long accordion-fold map",
+    "a fashion runway under white spotlights — holds a small brass pocket compass whose lid is engraved at chest height",
     "a sunny enclosed veranda with drying racks overhead — standing",
-    "a jeweller's bench with a loupe lamp — holds a small brass atom model of nested wire rings up beside her face"
+    "a mine gallery of rough rock walls — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "the open side door of a camper van parked by a lake at night — standing",
+    "a garden with a pond in her element's kingdom — standing",
+    "an old stone chapel lit by candles — standing",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — holds a small brass atom model of nested wire rings at chest height",
+    "a chemistry laboratory with a long worktable of glass flasks — crouching down low"
    ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "evkind": "encounter",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "gentle"
+   }
   },
   {
-   "n": 7,
+   "n": 8,
    "treeV": 2,
    "sfree": true,
    "gfree": "roleplay",
    "gsitu": "free",
    "recent": [
     "a study or library in her element's kingdom — standing close to a high shelf or line",
-    "An off-hours community theater stair landing with paper sea-creature cutouts and soft light from an open rehearsal room — In a volunteer sailor costume, she peers down from the landing and calls the other players up for a group photo",
-    "A riverside brass band pavilion between songs, with empty chairs and a few warm globe lights reflected in the river — Walking home from a long day, she stops to hear the last note reverberate and quietly taps the rhythm against her palm",
-    "a jeweller's bench with a loupe lamp — holds a small brass pocket compass whose lid is engraved up beside her face",
-    "an indoor lap pool with lane ropes — chest-deep in the water",
-    "an arcade hall of upright cabinets whose screens show only coloured glow — frames a shot on a smartphone held out in both hands",
-    "an outdoor bath — perched on a ledge or edge",
-    "a night river covered with floating paper lanterns — lights the wick of a small hand lantern with a long match",
-    "an open pavilion floating above a sea of clouds at sunrise — standing",
-    "a rooftop or terrace above the town of her element's kingdom — seated sideways on a stool or bench",
-    "a convention photo zone under ring lights — carries a camera by its grip at her side",
+    "an outdoor conservatory tidal pool used to float living specimen gardens, glass greenhouse beyond, a new row of small garden rafts drifting from their mooring in afternoon sun — while testing the garden rafts before the exhibit opens, she",
+    "a quiet brick courtyard behind a tiny station bakery in the early morning, a long folding paper route map spread between a bench and her knees — she is trying to eat a warm ring-shaped pastry while the comically long accordion-fold map",
+    "a fashion runway under white spotlights — holds a small brass pocket compass whose lid is engraved at chest height",
     "a sunny enclosed veranda with drying racks overhead — standing",
-    "a jeweller's bench with a loupe lamp — holds a small brass atom model of nested wire rings up beside her face"
+    "a mine gallery of rough rock walls — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "the open side door of a camper van parked by a lake at night — standing",
+    "a garden with a pond in her element's kingdom — standing",
+    "an old stone chapel lit by candles — standing",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — holds a small brass atom model of nested wire rings at chest height",
+    "a chemistry laboratory with a long worktable of glass flasks — crouching down low"
    ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "gentle"
+   }
   }
  ]
 }
