@@ -1,0 +1,109 @@
+{
+ "atelier": "element",
+ "card": "db",
+ "tier": "root",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "db_steampunk_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "escape_room",
+  "ofam": "game_cosplay",
+  "item": "gc_mini_dress__sequin_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "natural",
+  "left": "natural",
+  "use": "",
+  "legs": "stand_relaxed",
+  "gaze": "horizon",
+  "time": "fluorescent",
+  "light": "top",
+  "situ": "strap",
+  "cosplay": {
+   "game": "black_lagoon",
+   "character": "Revy",
+   "cut": "mini_dress",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_mini_dress__sequin_mini",
+    "design": "evening.sequin_mini",
+    "ko": "스팽글 미니",
+    "en": "a sequined bodycon mini dress",
+    "features": [
+     "act_evening",
+     "act_sequin",
+     "allure",
+     "heels"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "evening",
+     "item": "sequin_mini"
+    }
+   }
+  },
+  "expr": "",
+  "preset": "stand_rear_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "db_steampunk_anime_25d_paint_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Dubnium (Db) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: an escape room dressed as an old study — locked chests, a wall of clue cards without readable text, a dim desk lamp and a heavy wooden door\nTime of day: cool white overhead light, flat and bright; flat white light with crisp edges, no warm glow.\nLight direction: a pool of light from above, the surroundings dimmer.\nOutfit: a daring adult cosplay of Revy from Black Lagoon, reinterpreted as a sequined bodycon mini dress; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature: whatever the cut, keep Revy's single most recognisable signature item or detail clearly visible and true to the original — the prop, sash, jacket, emblem or hair ornament that makes the character read at a glance.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; back to the camera; camera at her eye level; seen from behind — her head, shoulders, back and hips all face away from the camera in one line, no twist at the waist; her face and chest are not shown, and any skin the outfit reveals shows only from behind (shoulders, open back, the backs of her legs).\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand rests naturally for the posture, relaxed and empty — on the image's right side, since her back is to the camera.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — on the image's left side, since her back is to the camera.\nLEGS: weight even on both legs.\nGAZE: she looks toward the far distance.\n\nCostume: her outfit itself shows that anime or manga character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it; only the costume's own pieces.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-10",
+ "refDesign": "gpt_free",
+ "record": "records/db/steampunk-casual3.anime_25d_paint-ui.json",
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "c6abb30c9e067de954aaeab8aaac382cfa2d371ae5a615a683655b52ddfd3221",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "8b036dc9ba69abe9f28e23a97e1210eaa98ea584418242d541dabfaa32e9e1f5",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "원본 PNG는 별도 보존, WebP만 그림 저장소에 등록",
+  "cosplay": {
+   "game": "black_lagoon",
+   "character": "Revy",
+   "cut": "mini_dress",
+   "source": "anime"
+  }
+ },
+ "execution": "element-db-20261210",
+ "imported": "2026-12-10",
+ "acceptance": "user_approved_generate_and_push_2026-12-10",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "8b036dc9ba69abe9f28e23a97e1210eaa98ea584418242d541dabfaa32e9e1f5",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "参考世界컷과 얼굴·머리색·체형 일치, 보이는 팔다리와 손의 연결 확인",
+   "방탈출 방·뒷모습·스팽글 미니·권총집 확인; 얼굴을 확인하기 어려운 구도"
+  ],
+  "cause": "요청 프레이밍·자세·의상 또는 참고 그림 장식 재사용 차이; 원본 보존"
+ }
+}

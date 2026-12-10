@@ -1,0 +1,97 @@
+{
+ "atelier": "element",
+ "card": "db",
+ "tier": "root",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "db_mecha_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "waterski_bay",
+  "ofam": "roleplay",
+  "item": "rp_idol_stage_cape_layer",
+  "posture": "board_stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "time": "dawn",
+  "event": "el_db_stones",
+  "depth": "deep",
+  "color": "jewel",
+  "shade": "emerald",
+  "expr": "playful",
+  "preset": "board_tow",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "defiant"
+  },
+  "reaction": {
+   "id": "defiant.ev",
+   "sit": "ev.challenge",
+   "lead": "second",
+   "gap": false,
+   "ko": "어깨 펴고 턱 내밀어 맞섬",
+   "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+   "expr": "mildly_annoyed"
+  },
+  "poseBy": "event",
+  "eventPose": "stand"
+ },
+ "file": "db_mecha_anime_25d_paint_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Dubnium (Db) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line below — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a sunny bay behind a speedboat, a towline stretched taut ahead, spray rising from her water skis\nEVENT — the picture is about this instant, caught mid-way: she is standing with one foot on each of two stepping stones right where two streams meet, arms out, the currents swirling together beneath her.\nTime of day: dawn — the first pale light, cool and quiet, the sky just turning; a pale lilac sky, mist low on the ground.\nOutfit: a K-pop idol stage outfit cut as a short fitted dress under a dramatic cape — sparkle, sheer side panels and a small headset microphone — in deep emerald green; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — dubnium: a heavy synthetic metal below niobium and tantalum, named for a research town founded in 1956 in pine and oak forest where two great rivers meet, a name said to hide an old word for oak; claimed almost at once by that river town and by a hillside laboratory across the ocean, it passed through several proposed names in a naming quarrel that lasted nearly thirty years before the river town's name was given to it; the town once held the largest particle accelerator on earth, a ring of iron magnets weighing tens of thousands of tonnes in a riverside hall, and its longest-lived form lasts about a day — may show in the outfit's details, motifs or small accessories.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-10",
+ "refDesign": "gpt_free",
+ "record": "records/db/mecha-casual1.anime_25d_paint-ui.json",
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "f282dfd6e59288294dc00ffedeee21767a1e291f1027a95a65305aee4a3011d7",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "ee4dcab635e278a10d4128328d2d68fbca744dfa7e7ab2420b2ba6f960e69356",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "note": "원본 PNG는 별도 보존, WebP만 그림 저장소에 등록"
+ },
+ "execution": "element-db-20261210",
+ "imported": "2026-12-10",
+ "acceptance": "user_approved_generate_and_push_2026-12-10",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "ee4dcab635e278a10d4128328d2d68fbca744dfa7e7ab2420b2ba6f960e69356",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "参考世界컷과 얼굴·머리색·체형 일치, 보이는 팔다리와 손의 연결 확인",
+   "합류하는 물줄기·징검돌에 한 발씩 균형 잡기 확인; 옷에 원소 문양이 남음"
+  ],
+  "cause": "요청 프레이밍·자세·의상 또는 참고 그림 장식 재사용 차이; 원본 보존"
+ }
+}
