@@ -1,10 +1,10 @@
 {
  "card": "hs",
  "world": "steampunk",
- "seed": 108202612,
+ "seed": 1084313,
  "tree": 2,
- "style": "jp_paint_anime",
- "required": "roleplay · nation · cosplay:dead_or_alive_5/lingerie · situ:wet · ofree · gfree:lingerie+free",
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:world_of_warcraft/slit_gown · situ:wind · ofree · gfree:lingerie+free",
  "slots": [
   1,
   2,
@@ -12,77 +12,130 @@
   4,
   5,
   6,
-  7
+  7,
+  8
  ],
  "fresh": false,
- "cosplayRead": "element-atelier-img",
- "shadeRead": "element-atelier-img",
+ "cosplayRead": "/workspace/scratch/276689240728/element-atelier-img,/workspace/scratch/843d9c0ce9a5/element-atelier-img",
+ "shadeRead": "/workspace/scratch/276689240728/element-atelier-img,/workspace/scratch/843d9c0ce9a5/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../276689240728",
+    "../843d9c0ce9a5"
+   ],
+   "cuts": 2079
+  }
+ },
  "cuts": [
   {
    "n": 1,
-   "era": "now",
-   "place": "stage_show",
+   "era": "site",
+   "place": "site_lab",
    "ofam": "roleplay",
    "treeV": 2,
    "prop": "",
-   "preset": "bench_sit",
-   "use": "popcorn_hold",
-   "kind": "hold",
-   "posture": "sit_chair",
+   "preset": "hang_line",
+   "use": "",
+   "kind": "both",
+   "posture": "reach_up",
    "support": "none",
-   "frame": "environmental",
-   "body": "front",
-   "head": "turn_side",
-   "camera": "eye",
-   "right": "prop",
-   "left": "lap",
-   "legs": "knees_together",
-   "gaze": "screen_left",
-   "item": "cheer_costume",
-   "expr": "confident",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "retro_racer",
+   "expr": "amused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
+   "aspect": "1:1",
    "unlocked": [],
-   "time": "fluorescent",
-   "spot": "right_third",
-   "depth": "deep"
+   "color": "dusty",
+   "shade": "muted_coral",
+   "event": "el_hs_scarf",
+   "time": "golden",
+   "spot": "left_third",
+   "depth": "layered",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "drowsy.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 졸며 끼어듦",
+    "en": "she has joined in half-asleep, her eyelids drooping and her head lolling lazily to one side",
+    "expr": "heavy_lidded"
+   }
   },
   {
    "n": 2,
    "era": "nation",
-   "place": "nation_study",
+   "place": "nation_garden",
    "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "side_chair_cross",
-   "use": "tool_hold",
-   "posture": "sit_chair",
-   "support": "back_seat",
-   "frame": "full_body",
-   "body": "side",
-   "head": "with_body",
-   "camera": "high",
-   "right": "prop",
-   "left": "lap",
-   "legs": "cross_legs",
-   "gaze": "camera",
-   "item": "offshoulder_knit",
-   "expr": "nostalgic",
+   "preset": "close_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "deep_armhole_tank",
+   "expr": "calm",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
+   "aspect": "1:1",
    "unlocked": [],
-   "color": "pastel",
-   "shade": "baby_blue",
-   "denier": "d80",
-   "time": "morning",
-   "weather": "fog",
-   "spot": "left_third"
+   "color": "pattern",
+   "shade": "stripe",
+   "event": "blossom_branch",
+   "time": "overcast",
+   "ostyle": {
+    "material": "crinkle_silk",
+    "acc": "earrings",
+    "pattern": "stripe"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
   },
   {
    "n": 3,
@@ -91,20 +144,21 @@
    "ofam": "game_cosplay",
    "treeV": 2,
    "prop": "",
-   "preset": "hip_contra",
-   "use": "",
+   "preset": "wrap_close",
+   "use": "mic_stand",
+   "kind": "both",
    "posture": "stand",
    "support": "none",
-   "frame": "three_quarter",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "low",
-   "right": "hip",
-   "left": "hair_tuck",
-   "legs": "contrapposto",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
    "gaze": "camera",
-   "item": "gc_lingerie",
-   "expr": "pensive",
+   "item": "gc_slit_gown__gt_slit_maxi",
+   "expr": "curious",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
@@ -112,121 +166,258 @@
    "aspect": "2:3",
    "unlocked": [],
    "cosplay": {
-    "game": "dead_or_alive_5",
-    "character": "Alpha-152",
-    "cut": "lingerie",
-    "round": 1
+    "game": "world_of_warcraft",
+    "character": "a blood elf paladin",
+    "cut": "slit_gown",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_slit_gown__gt_slit_maxi",
+     "design": "cosplay.slit_gown.gt_slit_maxi",
+     "ko": "홀터 슬릿 맥시",
+     "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_slit_maxi"
+     }
+    }
    },
+   "situ": "wind",
    "time": "night",
    "weather": "night_snow",
-   "spot": "left_third",
-   "depth": "deep"
+   "turn": "left",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 4,
-   "era": "site",
-   "place": "site_mint",
-   "ofam": "dongtan",
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "editorial",
    "treeV": 2,
-   "prop": "",
-   "preset": "counter_work",
-   "use": "cup_wrap",
-   "posture": "lean_counter",
+   "prop": "0",
+   "preset": "stride_prop",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
    "support": "none",
-   "frame": "waist_up",
+   "frame": "full_body",
    "body": "front_3q",
    "head": "with_body",
    "camera": "eye",
    "right": "prop",
-   "left": "prop",
-   "legs": "",
-   "gaze": "",
-   "item": "dongtan_crop_skirt",
-   "expr": "confident",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "camera",
+   "item": "deconstructed_frame",
+   "expr": "heavy_lidded",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "color": "vivid",
-   "shade": "sunflower",
+   "color": "jewel",
+   "shade": "topaz",
    "time": "day_indoor",
-   "light": "low_warm",
-   "view": "foreground"
+   "light": "top",
+   "turn": "left",
+   "ostyle": {
+    "material": "brocade",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "moment": "foam_shoulder",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3+elegant.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈 · 쇄골에 손 · 새끼손가락",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side; her left hand rests at her collarbone with the little finger lifted",
+    "expr": "heavy_lidded"
+   }
   },
   {
    "n": 5,
    "era": "now",
-   "place": "street_bike_path",
-   "ofam": "subculture",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "ac_cycling_set",
    "treeV": 2,
-   "prop": "0",
-   "preset": "light_check",
-   "use": "sig_raise",
-   "kind": "raise",
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "color": "pop",
+   "shade": "grey_pink",
+   "denier": "d60",
+   "event": "sp_cycle_chain",
+   "time": "fluorescent",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "acc": "cap_backward",
+    "pattern": "gradient"
+   },
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
    "posture": "stand",
    "support": "none",
-   "frame": "chest_up",
-   "body": "side",
+   "frame": "face_close",
+   "body": "front",
    "head": "tilt",
    "camera": "low",
-   "right": "prop",
+   "right": "v_sign",
    "left": "out",
    "legs": "",
-   "gaze": "at_prop",
-   "item": "visual_kei",
-   "expr": "sensual",
+   "gaze": "camera",
+   "item": "bridal_prep_robe",
+   "expr": "curious",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "situ": "wet",
-   "time": "dusk",
-   "weather": "rain",
-   "light": "dappled",
-   "depth": "flat"
-  },
-  {
-   "n": 6,
-   "treeV": 2,
-   "sfree": true,
-   "ofree": true,
-   "recent": [
-    "the front row of a fashion show beside a lit runway — hugs a striped tub of popcorn against her side",
-    "a study or library in her element's kingdom — holds a small screwdriver at chest height",
-    "a stage under a painted night sky of crystal stars — standing",
-    "a mint vault of stacked gold bars — holds a cup in both hands",
-    "a riverside cycle path with a parked bicycle — holds a small red sandstone castle-tower charm hung up beside her face"
-   ],
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
+   "time": "neon",
+   "light": "side",
+   "depth": "flat",
+   "turn": "front",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 7,
    "treeV": 2,
    "sfree": true,
-   "gfree": "lingerie",
-   "gsitu": "free",
+   "ofree": true,
    "recent": [
-    "the front row of a fashion show beside a lit runway — hugs a striped tub of popcorn against her side",
-    "a study or library in her element's kingdom — holds a small screwdriver at chest height",
+    "a study or library in her element's kingdom — standing close to a high shelf or line",
+    "an outdoor conservatory tidal pool used to float living specimen gardens, glass greenhouse beyond, a new row of small garden rafts drifting from their mooring in afternoon sun — while testing the garden rafts before the exhibit opens, she",
+    "a quiet brick courtyard behind a tiny station bakery in the early morning, a long folding paper route map spread between a bench and her knees — she is trying to eat a warm ring-shaped pastry while the comically long accordion-fold map",
+    "a fashion runway under white spotlights — holds a small brass pocket compass whose lid is engraved at chest height",
+    "a sunny enclosed veranda with drying racks overhead — standing",
+    "a mine gallery of rough rock walls — standing",
     "a stage under a painted night sky of crystal stars — standing",
-    "a mint vault of stacked gold bars — holds a cup in both hands",
-    "a riverside cycle path with a parked bicycle — holds a small red sandstone castle-tower charm hung up beside her face"
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "a chemistry laboratory with a long worktable of glass flasks — lifts a small storage box onto the shelf above her",
+    "a garden with a pond in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone",
+    "a Roman marble bath hall — carries a small red sandstone castle-tower charm hung low at her side",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a riverside cycle path with a parked bicycle — standing"
    ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "evkind": "work_moment",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a study or library in her element's kingdom — standing close to a high shelf or line",
+    "an outdoor conservatory tidal pool used to float living specimen gardens, glass greenhouse beyond, a new row of small garden rafts drifting from their mooring in afternoon sun — while testing the garden rafts before the exhibit opens, she",
+    "a quiet brick courtyard behind a tiny station bakery in the early morning, a long folding paper route map spread between a bench and her knees — she is trying to eat a warm ring-shaped pastry while the comically long accordion-fold map",
+    "a fashion runway under white spotlights — holds a small brass pocket compass whose lid is engraved at chest height",
+    "a sunny enclosed veranda with drying racks overhead — standing",
+    "a mine gallery of rough rock walls — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "a chemistry laboratory with a long worktable of glass flasks — lifts a small storage box onto the shelf above her",
+    "a garden with a pond in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone",
+    "a Roman marble bath hall — carries a small red sandstone castle-tower charm hung low at her side",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a riverside cycle path with a parked bicycle — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   }
   }
  ]
 }
