@@ -1,0 +1,411 @@
+{
+ "card": "mc",
+ "world": "fantasy",
+ "seed": 967690304,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:violet_evergarden/mini_dress · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "spa_onsen",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lace_stool",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "bustier_inspired",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "neon_orange",
+   "event": "el_pt_key",
+   "time": "overcast",
+   "weather": "rain",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "fiery.face.1",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈썹 내리꽂고 턱 꽉",
+    "en": "her brows are slammed down in a fierce scowl, her jaw set and her nostrils flared",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "satin_lounge",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "navy_white",
+   "event": "lantern_release",
+   "light": "dappled",
+   "depth": "deep",
+   "ostyle": {
+    "layer": "cardigan",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "thumbs_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "thumbs_up",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_mini_dress__sequin_mini",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "violet_evergarden",
+    "character": "Violet Evergarden",
+    "cut": "mini_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_mini_dress__sequin_mini",
+     "design": "evening.sequin_mini",
+     "ko": "스팽글 미니",
+     "en": "a sequined bodycon mini dress",
+     "features": [
+      "act_evening",
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "sequin_mini"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "night",
+   "depth": "deep",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "dr_moon_drape",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "lavender",
+   "time": "lamplight",
+   "light": "side",
+   "turn": "left",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "gallery_white",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sundress_backless",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "leaf",
+   "event": "qt_whisper",
+   "time": "fluorescent",
+   "depth": "flat",
+   "ostyle": {
+    "layer": "shawl",
+    "acc": "hair_scarf",
+    "pattern": "stripe"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_mine",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_cheek_high",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "steampunk",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "teal",
+   "event": "blackout_candle",
+   "time": "day_indoor",
+   "spot": "left_third",
+   "turn": "",
+   "ostyle": {
+    "fit": "cropped"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "aloof.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "안 움직임 · 고개만 돌림",
+    "en": "she has not moved at all except to turn her head away, her body still angled aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small round red-enamel box rimmed at chest height",
+    "a glassy turquoise cove in the morning — chest-deep in the water",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a small round red-enamel box rimmed up beside her face",
+    "a stage under a painted night sky of crystal stars — crouching down low",
+    "an outdoor bath — standing",
+    "her living room with a deep sofa — sitting on the ground",
+    "a training yard or simulator room in her element's kingdom — seated sideways on a stool or bench",
+    "a mint vault of stacked gold bars — holds a small round red-enamel box rimmed at chest height",
+    "an open-air hot spring among steaming rocks — seated sideways on a stool or bench",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a chandelier ballroom at a masquerade — holds a small round red-enamel box rimmed up beside her face",
+    "a bright art museum gallery of white walls hung with large abstract paintings — holds a smartphone to her ear",
+    "a mine gallery of rough rock walls — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "aloof",
+    "second": "fiery"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small round red-enamel box rimmed at chest height",
+    "a glassy turquoise cove in the morning — chest-deep in the water",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a small round red-enamel box rimmed up beside her face",
+    "a stage under a painted night sky of crystal stars — crouching down low",
+    "an outdoor bath — standing",
+    "her living room with a deep sofa — sitting on the ground",
+    "a training yard or simulator room in her element's kingdom — seated sideways on a stool or bench",
+    "a mint vault of stacked gold bars — holds a small round red-enamel box rimmed at chest height",
+    "an open-air hot spring among steaming rocks — seated sideways on a stool or bench",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a chandelier ballroom at a masquerade — holds a small round red-enamel box rimmed up beside her face",
+    "a bright art museum gallery of white walls hung with large abstract paintings — holds a smartphone to her ear",
+    "a mine gallery of rough rock walls — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "work_moment",
+   "temper": {
+    "base": "aloof",
+    "second": "fiery"
+   }
+  }
+ ]
+}
