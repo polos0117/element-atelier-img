@@ -1,0 +1,422 @@
+{
+ "card": "pr",
+ "world": "mecha",
+ "seed": 835336,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:overlord/cutout_dress · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/714b12596c87/praseodymium/usage",
+ "shadeRead": "/workspace/scratch/714b12596c87/praseodymium/usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_strappy_lattice",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "charcoal",
+   "event": "el_pr_sort",
+   "time": "golden",
+   "spot": "left_third",
+   "depth": "layered",
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "wide_hat",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_walk",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_waffle_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "black_cobalt",
+   "denier": "d40",
+   "event": "cake_lean",
+   "time": "day_indoor",
+   "light": "top",
+   "turn": "",
+   "ostyle": {
+    "acc": "anklet",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_cutout_dress__cutout_mini",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "overlord",
+    "character": "Ainz Ooal Gown",
+    "cut": "cutout_dress",
+    "round": 2,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "fluorescent",
+   "depth": "deep",
+   "view": "foreground",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "recline_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "gt_corset_skirt",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "light": "back",
+   "depth": "deep",
+   "turn": "front",
+   "ostyle": {
+    "material": "leather",
+    "wear": "off_shoulder",
+    "fit": "tailored",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 들고 몸 통통",
+    "en": "her shoulders are lifted high and her whole upper body bounces along with the moment",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "cafe_dog",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "reach_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "reach",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_pencil_suit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "ultraviolet",
+   "denier": "d80",
+   "time": "morning",
+   "weather": "autumn",
+   "turn": "front",
+   "ostyle": {
+    "acc": "pearls"
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_control",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_peacoat",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d60",
+   "event": "book_doze",
+   "time": "lamplight",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "wear": "layer_peek",
+    "fit": "oversized",
+    "acc": "earrings"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the cockpit of a small starship of her element's kingdom — holds a palm-sized brass orrery at chest height",
+    "an adult first-snow festival on an orbital habitat observation deck, transparent roof, slowly falling artificial snow and a ring of hanging ice prisms around a warm golden central lamp — as a festival ice-guide she releases the first small",
+    "a silent airport nap pod beside enormous windows at blue hour, a curved upholstered seat, a soft travel blanket and distant aircraft lights — waiting between flights she dozes sitting upright until the sun-shaped reflection on the curved",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a retro-futurist home of rounded chrome appliances and soft panels — sitting on the ground",
+    "a kitchen or galley in her element's kingdom — walking",
+    "an escape room dressed as an old study — standing close to a high shelf or line",
+    "a desert oasis at golden hour — holds a pair of round green-glass welding goggles on a leather strap in both hands in front of her",
+    "a bright dog café with wooden benches — standing",
+    "a power-plant control room with a curved console of dials — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the cockpit of a small starship of her element's kingdom — holds a palm-sized brass orrery at chest height",
+    "an adult first-snow festival on an orbital habitat observation deck, transparent roof, slowly falling artificial snow and a ring of hanging ice prisms around a warm golden central lamp — as a festival ice-guide she releases the first small",
+    "a silent airport nap pod beside enormous windows at blue hour, a curved upholstered seat, a soft travel blanket and distant aircraft lights — waiting between flights she dozes sitting upright until the sun-shaped reflection on the curved",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a retro-futurist home of rounded chrome appliances and soft panels — sitting on the ground",
+    "a kitchen or galley in her element's kingdom — walking",
+    "an escape room dressed as an old study — standing close to a high shelf or line",
+    "a desert oasis at golden hour — holds a pair of round green-glass welding goggles on a leather strap in both hands in front of her",
+    "a bright dog café with wooden benches — standing",
+    "a power-plant control room with a curved console of dials — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "nimble"
+   }
+  }
+ ]
+}
