@@ -1,0 +1,425 @@
+{
+ "card": "fl",
+ "world": "fantasy",
+ "seed": 114255,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:bleach/knit · situ:sheer_light · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../fl-work/usage,/workspace/scratch/e8930b724d50/plans/cn,/workspace/scratch/556af12e3ee9/casual",
+ "shadeRead": "../fl-work/usage,/workspace/scratch/e8930b724d50/plans/cn,/workspace/scratch/556af12e3ee9/casual",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../e8930b724d50/plans",
+    "../556af12e3ee9/casual"
+   ],
+   "cuts": 54
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "site",
+   "place": "site_lab",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_diner_waitress_cape_layer",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "sapphire",
+   "event": "site_goggle_marks",
+   "time": "dusk",
+   "light": "dappled",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lace_stool",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "knit_dress_home",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "event": "el_fl_cairn",
+   "time": "morning",
+   "hair": "side_tail",
+   "light": "back",
+   "turn": "",
+   "ostyle": {
+    "wear": "belted",
+    "fit": "maxi",
+    "acc": "anklet",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "curious.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 쭉 내밀어 구경",
+    "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "raise_chest",
+   "use": "lipstick_apply",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_knit__knit_dress_home",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "bleach",
+    "character": "Nelliel Tu Odelschwanck (adult form)",
+    "cut": "knit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_knit__knit_dress_home",
+     "design": "cosplay.knit.knit_dress_home",
+     "ko": "오프숄더 니트 미니",
+     "en": "an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "homewear",
+      "item": "knit_dress_home"
+     }
+    }
+   },
+   "situ": "sheer_light",
+   "kind": "raise",
+   "time": "forenoon",
+   "light": "back",
+   "depth": "flat",
+   "turn": "right",
+   "temper": {
+    "base": "curious",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "cycling_kit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "color": "denim",
+   "shade": "mid_wash",
+   "denier": "d60",
+   "event": "sp_cycle_chain",
+   "time": "fluorescent",
+   "spot": "low_small",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "fit": "cropped",
+    "layer": "waist_tied",
+    "acc": "hair_scarf",
+    "pattern": "stripe"
+   },
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "curious",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "curious.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 관심 없음",
+    "en": "for once she could not care less, her eyes half-lidded and her head turned away",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "dr_peplos",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "time": "lamplight",
+   "weather": "night_snow",
+   "light": "top",
+   "spot": "left_third",
+   "turn": "left",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "pattern": "plain"
+   },
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "curious",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "ad_sky_pirate",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "leaf",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "curious",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "curious.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "멈칫 · 고개 내밀고 손가락질",
+    "en": "she has frozen to stare at something new, her head pushed forward and her right hand pointing straight at it",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the cockpit of a small starship of her element's kingdom — holds a palm-sized brass orrery at chest height",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a boudoir photo set — lying on her front",
+    "an inn or tavern of her element's kingdom at night — holds a palm-sized brass orrery up beside her face",
+    "a chemistry laboratory with a long worktable of glass flasks — standing",
+    "a garden with a pond in her element's kingdom — seated sideways on a stool or bench",
+    "a themed concept café of pastel booths — glides a slim tube of deep-red lipstick slowly across her lower lip",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a night observatory under an open dome — holds a small glass fishing float holding a pinch of white coral sand and a single gleaming silver bead in both hands in front of her",
+    "a chandelier ballroom at a masquerade — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "curious",
+    "second": "bold"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the cockpit of a small starship of her element's kingdom — holds a palm-sized brass orrery at chest height",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a boudoir photo set — lying on her front",
+    "an inn or tavern of her element's kingdom at night — holds a palm-sized brass orrery up beside her face",
+    "a chemistry laboratory with a long worktable of glass flasks — standing",
+    "a garden with a pond in her element's kingdom — seated sideways on a stool or bench",
+    "a themed concept café of pastel booths — glides a slim tube of deep-red lipstick slowly across her lower lip",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a night observatory under an open dome — holds a small glass fishing float holding a pinch of white coral sand and a single gleaming silver bead in both hands in front of her",
+    "a chandelier ballroom at a masquerade — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "temper": {
+    "base": "curious",
+    "second": "bold"
+   }
+  }
+ ]
+}
