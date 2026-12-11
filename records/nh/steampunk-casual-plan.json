@@ -1,10 +1,10 @@
 {
  "card": "nh",
  "world": "steampunk",
- "seed": 113245,
+ "seed": 950302010,
  "tree": 2,
- "style": "jp_paint_anime",
- "required": "swimwear · nation · cosplay:the_king_of_fighters_2002/knit · situ:strap · ofree · gfree:lingerie+free",
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:naruto_boruto_era/lingerie · situ:strap · ofree · gfree:roleplay+free",
  "slots": [
   1,
   2,
@@ -12,85 +12,126 @@
   4,
   5,
   6,
-  7
+  7,
+  8
  ],
  "fresh": false,
- "cosplayRead": "element-atelier data/casual-index.json + recent element-atelier-img records and active plans",
- "shadeRead": "element-atelier data/casual-index.json + recent element-atelier-img records and active plans",
+ "cosplayRead": "/workspace/scratch/e8930b724d50/element-atelier-img",
+ "shadeRead": "/workspace/scratch/e8930b724d50/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
    "era": "now",
-   "place": "travel_lake",
+   "place": "ski_slope",
    "ofam": "swimwear",
    "treeV": 2,
    "prop": "",
-   "preset": "kneel_clasp",
+   "preset": "cheek_close",
    "use": "",
-   "posture": "kneel",
+   "posture": "stand",
    "support": "none",
-   "frame": "three_quarter",
-   "body": "front",
-   "head": "with_body",
-   "camera": "high",
-   "right": "lap",
-   "left": "natural",
-   "legs": "knees_together",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "cheek",
+   "left": "out",
+   "legs": "",
    "gaze": "camera",
-   "item": "sw_hw_chain",
-   "expr": "gentle",
+   "item": "sw_couture_feather",
+   "expr": "amused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "1:1",
+   "aspect": "2:3",
    "unlocked": [],
    "color": "neutral",
    "shade": "oatmeal",
-   "time": "golden",
-   "weather": "summer",
-   "light": "back",
-   "depth": "deep",
-   "turn": "front",
+   "time": "overcast",
+   "light": "dappled",
+   "turn": "left",
    "ostyle": {
-    "material": "textured_swim",
-    "layer": "sheer_shirt"
+    "layer": "sheer_robe",
+    "acc": "straw_hat",
+    "pattern": "stripe"
+   },
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "cheerful",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high",
+    "expr": "amused"
    }
   },
   {
    "n": 2,
    "era": "nation",
-   "place": "nation_roof",
-   "ofam": "bath",
+   "place": "nation_room",
+   "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "rail_sky_low",
+   "preset": "chair_3q_high",
    "use": "",
-   "posture": "lean_rail",
-   "support": "none",
+   "posture": "sit_chair",
+   "support": "back_seat",
    "frame": "waist_up",
-   "body": "front",
+   "body": "front_3q",
    "head": "tilt",
-   "camera": "low",
-   "right": "rail",
-   "left": "hair_tuck",
+   "camera": "high",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "up",
-   "item": "peshtemal",
-   "expr": "serious",
+   "gaze": "",
+   "item": "hoodie_shorts",
+   "expr": "determined",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "1:1",
    "unlocked": [],
-   "time": "noon",
-   "weather": "rain",
-   "light": "side",
+   "color": "tonal",
+   "shade": "tonal_blue",
+   "event": "el_nh_roly",
+   "time": "dawn",
+   "weather": "fog",
+   "depth": "deep",
    "view": "foreground",
-   "turn": "right",
+   "turn": "",
    "ostyle": {
-    "wear": "wrap_side"
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.ev",
+    "sit": "ev.prank",
+    "lead": "second",
+    "gap": false,
+    "ko": "온몸으로 버팀",
+    "en": "she has dug in with her whole weight leaning back against it, shoulders set and jaw clenched",
+    "expr": "determined"
    }
   },
   {
@@ -100,19 +141,19 @@
    "ofam": "game_cosplay",
    "treeV": 2,
    "prop": "",
-   "preset": "behind_head_chest",
+   "preset": "lie_front_face",
    "use": "",
-   "posture": "stand",
-   "support": "none",
+   "posture": "lie_front",
+   "support": "front_floor",
    "frame": "chest_up",
-   "body": "front_3q",
-   "head": "tilt",
+   "body": "front",
+   "head": "with_body",
    "camera": "floor",
-   "right": "behind_head",
-   "left": "out",
+   "right": "chin_both",
+   "left": "chin_both",
    "legs": "",
-   "gaze": "up",
-   "item": "gc_knit",
+   "gaze": "camera",
+   "item": "gc_lingerie__lg_tri_bralette",
    "expr": "wistful",
    "axes": {
     "overall_intensity": "strong",
@@ -121,142 +162,253 @@
    "aspect": "2:3",
    "unlocked": [],
    "cosplay": {
-    "game": "the_king_of_fighters_2002",
-    "character": "Ángel",
-    "cut": "knit",
-    "round": 1
+    "game": "naruto_boruto_era",
+    "character": "Tsunade",
+    "cut": "lingerie",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_lingerie__lg_tri_bralette",
+     "design": "lingerie.lg_tri_bralette",
+     "ko": "삼각 브라렛 세트",
+     "en": "a lingerie set with a soft triangle bralette and matching mid-rise briefs",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_tri_bralette"
+     }
+    }
    },
+   "situ": "strap",
    "time": "night",
    "weather": "night_snow",
-   "light": "side",
-   "turn": "left"
-  },
-  {
-   "n": 4,
-   "era": "now",
-   "place": "travel_cablecar",
-   "ofam": "halloween",
-   "treeV": 2,
-   "prop": "0",
-   "preset": "side_chair_read",
-   "use": "sig_both",
-   "kind": "both",
-   "posture": "sit_chair",
-   "support": "none",
-   "frame": "full_body",
-   "body": "side",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "prop",
-   "legs": "knees_together",
-   "gaze": "at_prop",
-   "item": "hw2_pirate_crop_set",
-   "expr": "proud",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
+   "turn": "front",
+   "temper": {
+    "base": "cheerful",
+    "second": "tenacious"
    },
-   "aspect": "2:3",
-   "unlocked": [],
-   "color": "vivid",
-   "shade": "cobalt",
-   "situ": "strap",
-   "time": "fluorescent",
-   "hair": "tied",
-   "light": "two_tone",
-   "depth": "layered",
-   "view": "foreground",
-   "turn": "right",
-   "ostyle": {
-    "acc": "bangles"
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
    }
   },
   {
-   "n": 5,
+   "n": 4,
    "era": "site",
-   "place": "site_mint",
-   "ofam": "workwear",
+   "place": "site_darkroom",
+   "ofam": "traditional",
    "treeV": 2,
-   "prop": "",
-   "preset": "hair_close",
-   "use": "",
-   "posture": "stand",
+   "prop": "0",
+   "preset": "squat_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "squat",
    "support": "none",
-   "frame": "face_close",
-   "body": "side",
-   "head": "with_body",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
    "camera": "high",
-   "right": "hair_tuck",
-   "left": "out",
-   "legs": "",
-   "gaze": "down",
-   "item": "dungaree_bandeau",
-   "expr": "pensive",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "at_prop",
+   "item": "kilt_inspired",
+   "expr": "serious",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "time": "day_indoor",
-   "light": "top",
-   "depth": "flat",
-   "turn": "left",
-   "moment": "flour_cheek"
+   "denier": "d60",
+   "light": "side",
+   "spot": "right_third",
+   "turn": "front",
+   "temper": {
+    "base": "cheerful",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
-   "n": 6,
+   "n": 5,
+   "era": "now",
+   "place": "maintenance_shed",
+   "ofam": "dongtan",
    "treeV": 2,
-   "sfree": true,
-   "ofree": true,
-   "recent": [
-    "a study or library in her element's kingdom — holds a small stoppered glass vial of seawater that shifts from pale violet to sea-green as it is tilted in both hands in front of her",
-    "A sheltered outdoor seawater pool built into an old coastal railway viaduct, with no one else on the broad stone steps — Just before entering the pool she sets her dry sandals onto the sun-warmed bench",
-    "An open-air funicular platform over tidal flats at golden hour, with a curved canopy and the empty car visible farther down the rails — She tastes a curl of candied orange while waiting for the last uphill car",
-    "a glass greenhouse full of plants with a wooden potting bench — holds a small stoppered glass vial of seawater that shifts from pale violet to sea-green as it is tilted at chest height",
-    "a power-plant control room with a curved console of dials — standing",
-    "a stage under a painted night sky of crystal stars — standing",
-    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
-    "the entryway of her home with a shoe bench — sitting on the ground",
-    "a lakeside of flat rocks and still water — kneeling on the ground",
-    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
-    "a cable car cabin over a misty valley — holds a small round red-lacquered case holding one pressed morning-glory flower and three tiny gold beads in both hands in front of her",
-    "a mint vault of stacked gold bars — standing"
-   ],
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_ribbed_maxi",
+   "expr": "surprised",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "white_red",
+   "event": "key_snap",
+   "time": "noon",
+   "hair": "braid",
+   "ostyle": {
+    "fit": "tailored",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "flowing_train",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "muted_coral",
+   "event": "wear_train_stairs",
+   "time": "golden",
+   "light": "back",
+   "depth": "flat",
+   "ostyle": {
+    "material": "embroidery",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 7,
    "treeV": 2,
    "sfree": true,
-   "gfree": "lingerie",
-   "gsitu": "free",
+   "ofree": true,
    "recent": [
-    "a study or library in her element's kingdom — holds a small stoppered glass vial of seawater that shifts from pale violet to sea-green as it is tilted in both hands in front of her",
-    "A sheltered outdoor seawater pool built into an old coastal railway viaduct, with no one else on the broad stone steps — Just before entering the pool she sets her dry sandals onto the sun-warmed bench",
-    "An open-air funicular platform over tidal flats at golden hour, with a curved canopy and the empty car visible farther down the rails — She tastes a curl of candied orange while waiting for the last uphill car",
-    "a glass greenhouse full of plants with a wooden potting bench — holds a small stoppered glass vial of seawater that shifts from pale violet to sea-green as it is tilted at chest height",
-    "a power-plant control room with a curved console of dials — standing",
-    "a stage under a painted night sky of crystal stars — standing",
-    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
-    "the entryway of her home with a shoe bench — sitting on the ground",
-    "a lakeside of flat rocks and still water — kneeling on the ground",
-    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
-    "a cable car cabin over a misty valley — holds a small round red-lacquered case holding one pressed morning-glory flower and three tiny gold beads in both hands in front of her",
-    "a mint vault of stacked gold bars — standing"
+    "an adult first-snow festival on an orbital habitat observation deck, transparent roof, slowly falling artificial snow and a ring of hanging ice prisms around a warm golden central lamp — as a festival ice-guide she releases the first small",
+    "a silent airport nap pod beside enormous windows at blue hour, a curved upholstered seat, a soft travel blanket and distant aircraft lights — waiting between flights she dozes sitting upright until the sun-shaped reflection on the curved",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a boudoir photo set — lying on her front",
+    "a groomed ski slope under a bright winter sky — standing",
+    "her own room in a house of her element's kingdom — seated on a chair",
+    "a stage under a painted night sky of crystal stars — lying on her front",
+    "a photographic darkroom under red safelight — holds a small round red-lacquered case holding one pressed morning-glory flower and three tiny gold beads at chest height",
+    "a maintenance shed with a long workbench — standing",
+    "overgrown jungle temple ruins — standing close to a high shelf or line"
    ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "an adult first-snow festival on an orbital habitat observation deck, transparent roof, slowly falling artificial snow and a ring of hanging ice prisms around a warm golden central lamp — as a festival ice-guide she releases the first small",
+    "a silent airport nap pod beside enormous windows at blue hour, a curved upholstered seat, a soft travel blanket and distant aircraft lights — waiting between flights she dozes sitting upright until the sun-shaped reflection on the curved",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a boudoir photo set — lying on her front",
+    "a groomed ski slope under a bright winter sky — standing",
+    "her own room in a house of her element's kingdom — seated on a chair",
+    "a stage under a painted night sky of crystal stars — lying on her front",
+    "a photographic darkroom under red safelight — holds a small round red-lacquered case holding one pressed morning-glory flower and three tiny gold beads at chest height",
+    "a maintenance shed with a long workbench — standing",
+    "overgrown jungle temple ruins — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "tenacious"
+   }
   }
  ]
 }
