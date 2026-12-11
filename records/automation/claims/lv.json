@@ -29,7 +29,7 @@
       "claimed_at": "2026-12-11T06:05:00.376Z",
       "date_kst": "2026-12-12",
       "date_utc": "2026-12-11",
-      "phase": "awaiting_world_selection",
+      "phase": "selected_worlds",
       "world_candidates": 18,
       "style": "anime_25d_paint",
       "candidate_sheet_size": [
@@ -37,7 +37,12 @@
         5014
       ],
       "note": "18개 세계 후보 생성 완료. 대표컷 미선택으로 이미지 및 도감 등록 전. 영구 파일 저장은 library_storage_limit_exceeded로 실패. 원본·지시문·검수 기록 ZIP은 세션 다운로드로 제공.",
-      "workspace": "/workspace/scratch/b45c1c21936a/livermorium"
+      "workspace": "/workspace/scratch/b45c1c21936a/livermorium",
+      "selected": {
+        "fantasy": 1,
+        "steampunk": 4,
+        "mecha": 6
+      }
     }
   ]
 }
