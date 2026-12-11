@@ -34,7 +34,7 @@
   {
    "key": "mc",
    "execution": "element-mc-20261211T1420Z",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-11T05:20:30.152Z",
    "date_kst": "2026-12-11",
    "date_utc": "2026-12-11",
@@ -67,13 +67,41 @@
     "mc_mecha_anime_25d_paint_f_casual7.webp",
     "mc_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "complete",
    "world_sheet": "libfile_0da351e4544c819192604150de396603",
    "world_checkpoint": "libfile_57e27ff829a08191a1bc8f038b42d27c",
    "world_candidates": 18,
    "style": "anime_25d_paint",
-   "note": "18 world images generated; originals preserved without regeneration. Choose fantasy/steampunk/mecha 1–6 before registration and casual generation. Persistent checkpoint contains quality-90 WebP, exact prompts and UI records; PNG original bundle exceeded account storage limit."
+   "note": "Completed selected worlds 2/2/2 and all 27 casual/own images; 30 files registered. Full sheet and image ZIP could not be additionally saved because account storage is full; all registered images and records are on remote main.",
+   "done_at": "2026-12-11T06:16:56.964Z",
+   "done_by": "element-mc-20261211T1420Z",
+   "selected": {
+    "fantasy": 2,
+    "steampunk": 2,
+    "mecha": 2
+   },
+   "registered": 30,
+   "publication": {
+    "images": "e928dad81ac59cf8986ba76a84fd08672775f6ac",
+    "records": "023a771f1fe02064b0d9f92b8f6077da82b1ccc4",
+    "catalog": "d953a8f55053d4f980aaa024511583d795e52df3"
+   },
+   "workflows": {
+    "thumbnails": {
+     "id": 48726257994,
+     "conclusion": "success"
+    },
+    "registration": {
+     "id": 48726443414,
+     "conclusion": "success"
+    }
+   },
+   "qa_issues": [
+    "World motifs and ornamental details persist in several casual outfits and backgrounds.",
+    "Fantasy/steampunk planner shares one place (fx_starstage) and one preset (stand_rear_env); both reported in validation record.",
+    "Several poses differ from their plan, including mecha casual4 crouching instead of prone; all generated originals preserved.",
+    "Two invalid own-cut input calls were preserved separately; proper planned own-cut prompts produced the registered casual90 images."
+   ]
   }
  ]
 }
-
