@@ -1,51 +1,68 @@
 {
-  "card": "lv",
-  "runs": [
-    {
-      "execution": "element-lv-e2ab64",
-      "status": "complete",
-      "claimed_at": "2026-11-24T16:15:22.762Z",
-      "date_kst": "2026-11-25",
-      "date_utc": "2026-11-25",
-      "done_at": "2026-11-24T17:23:08.165Z",
-      "done_by": "element-lv-e2ab64",
-      "selected": {
-        "fantasy": 1,
-        "steampunk": 2,
-        "mecha": 1
-      },
-      "registered_images": 27,
-      "registered_casual_index_rows": 24,
-      "registration_commit": "bcd07cc951a8fb2e3e4efd8a2e33e4be28e70b11",
-      "artifacts": {
-        "sheet_library_file_id": "libfile_fbbac98fe4088191b0c59747c7ef9f6a",
-        "sources_library_file_id": "libfile_1bd17ac450248191b0e0574d252f46c3"
-      },
-      "qa_note": "mecha casual4 arm connection ambiguous; preserved output and flagged qa.anatomy."
-    },
-    {
-      "execution": "element-lv-20261211-b45c1c",
-      "status": "working",
-      "claimed_at": "2026-12-11T06:05:00.376Z",
-      "date_kst": "2026-12-12",
-      "date_utc": "2026-12-11",
-      "phase": "publishing_casuals",
-      "world_candidates": 18,
-      "style": "anime_25d_paint",
-      "candidate_sheet_size": [
-        6284,
-        5014
-      ],
-      "note": "18개 세계 후보 생성 완료. 대표컷 미선택으로 이미지 및 도감 등록 전. 영구 파일 저장은 library_storage_limit_exceeded로 실패. 원본·지시문·검수 기록 ZIP은 세션 다운로드로 제공.",
-      "workspace": "/workspace/scratch/b45c1c21936a/livermorium",
-      "selected": {
-        "fantasy": 1,
-        "steampunk": 4,
-        "mecha": 6
-      },
-      "generated_casuals": 27,
-      "qa": "Completed, prompt deviations preserved in per-image qa",
-      "preview": "records/lv/previews/livermorium-complete-sheet.jpg"
-    }
-  ]
+ "card": "lv",
+ "runs": [
+  {
+   "execution": "element-lv-e2ab64",
+   "status": "complete",
+   "claimed_at": "2026-11-24T16:15:22.762Z",
+   "date_kst": "2026-11-25",
+   "date_utc": "2026-11-25",
+   "done_at": "2026-11-24T17:23:08.165Z",
+   "done_by": "element-lv-e2ab64",
+   "selected": {
+    "fantasy": 1,
+    "steampunk": 2,
+    "mecha": 1
+   },
+   "registered_images": 27,
+   "registered_casual_index_rows": 24,
+   "registration_commit": "bcd07cc951a8fb2e3e4efd8a2e33e4be28e70b11",
+   "artifacts": {
+    "sheet_library_file_id": "libfile_fbbac98fe4088191b0c59747c7ef9f6a",
+    "sources_library_file_id": "libfile_1bd17ac450248191b0e0574d252f46c3"
+   },
+   "qa_note": "mecha casual4 arm connection ambiguous; preserved output and flagged qa.anatomy."
+  },
+  {
+   "execution": "element-lv-20261211-b45c1c",
+   "status": "complete",
+   "claimed_at": "2026-12-11T06:05:00.376Z",
+   "date_kst": "2026-12-11",
+   "date_utc": "2026-12-11",
+   "phase": "complete",
+   "world_candidates": 18,
+   "style": "anime_25d_paint",
+   "candidate_sheet_size": [
+    6284,
+    5014
+   ],
+   "note": "세계컷 선택 1·4·6 + 일상컷 27장 완료. 이미지·기록·썸네일·도감 색인 검증 완료. 생성 원본은 임의 재생성하지 않음.",
+   "workspace": "/workspace/scratch/b45c1c21936a/livermorium",
+   "selected": {
+    "fantasy": 1,
+    "steampunk": 4,
+    "mecha": 6
+   },
+   "generated_casuals": 27,
+   "qa": "Completed, prompt deviations preserved in per-image qa",
+   "preview": "records/lv/previews/livermorium-complete-sheet.jpg",
+   "done_at": "2026-12-11T08:23:07.997Z",
+   "done_by": "element-lv-20261211-b45c1c",
+   "initial_delivery_note": "18개 세계 후보 생성 완료. 대표컷 미선택으로 이미지 및 도감 등록 전. 영구 파일 저장은 library_storage_limit_exceeded로 실패. 원본·지시문·검수 기록 ZIP은 세션 다운로드로 제공.",
+   "registered_images": 30,
+   "registered_casual_index_rows": 27,
+   "registration_commit": "9f61f043fcbf39910fce77ded898f3f517092716",
+   "images_commit": "e9266b6cf2c9a9207a69cba985ec740a7d239251",
+   "records_commit": "c0c0cddfa46ae7306fb78fc06b379afd1f29586c",
+   "preview_url": "https://raw.githubusercontent.com/polos0117/element-atelier-img/main/records/lv/previews/livermorium-complete-sheet.jpg",
+   "thumbnail_workflow": {
+    "id": 48743414610,
+    "conclusion": "success"
+   },
+   "registration_workflow": {
+    "id": 48743645904,
+    "conclusion": "success"
+   }
+  }
+ ]
 }
