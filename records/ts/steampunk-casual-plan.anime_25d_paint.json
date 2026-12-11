@@ -1,0 +1,420 @@
+{
+ "card": "ts",
+ "world": "steampunk",
+ "seed": 984710920,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · swimwear · cosplay:final_fantasy_7/bodysuit · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/237951999a15/element-atelier-img",
+ "shadeRead": "/workspace/scratch/237951999a15/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "site",
+   "place": "site_quarry",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_uniform_inspired_sculpt",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "kind": "both",
+   "event": "el_ts_smoker",
+   "time": "noon",
+   "hair": "half_up",
+   "spot": "left_third",
+   "turn": "",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_study",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "one_shoulder_lounge",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "bronze_metal",
+   "event": "fam_hw_blanket_found",
+   "time": "morning",
+   "depth": "flat",
+   "ostyle": {
+    "pattern": "paisley"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "stage_convention",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "phone_frame",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "gc_bodysuit__lg_min_monochrome_body",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "final_fantasy_7",
+    "character": "Elena",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_bodysuit__lg_min_monochrome_body",
+     "design": "lingerie.lg_min_monochrome_body",
+     "ko": "모노크롬 보디수트",
+     "en": "a minimal monochrome bodysuit with a square neckline and no trim",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_min_monochrome_body"
+     }
+    }
+   },
+   "time": "day_indoor",
+   "light": "top",
+   "depth": "deep",
+   "turn": "right",
+   "temper": {
+    "base": "mischievous",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "턱 꽉 · 어깨 버팀",
+    "en": "her jaw is set and her shoulders braced, holding her place in the crowd",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_scoopback_onepiece",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "dusty_lilac",
+   "time": "lamplight",
+   "hair": "braid",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "textured_swim",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "mischievous.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "비밀 나누듯 비뚜름한 웃음",
+    "en": "she flashes the lens a sly sideways smirk with one eyebrow cocked, as if sharing a secret",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_sparkle_two",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "plaid",
+   "situ": "strap",
+   "time": "day_indoor",
+   "hair": "down",
+   "turn": "front",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "wear": "off_shoulder",
+    "fit": "bodycon"
+   },
+   "moment": "lipstick_fresh",
+   "temper": {
+    "base": "mischievous",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_rink",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dongtan_knit_mini",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "denier": "d80",
+   "event": "qt_first_sip",
+   "time": "fluorescent",
+   "hair": "twin_tails",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "layer": "cardigan",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small round red-enamel box rimmed at chest height",
+    "a first-snow outdoor festival stall where she is dressed as a theatrical winter ringmaster; Activity: a sudden fall of powdery snow from the stall awning lands on her empty serving tray; she jerks the tray outward to shake it away while",
+    "a quiet coastal ferry deck beside a broad blue sea; Activity: taking an impatient bite from a very long baguette while a paper picnic bag crinkles in the breeze; Pose: seated upright on a deck bench; left hand grips the picnic bag on her",
+    "a night observatory under an open dome — standing",
+    "a city rooftop party under string lights — holds a small round red-enamel box rimmed at chest height",
+    "a shipyard slipway beside a half-built steel hull — standing",
+    "a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone",
+    "a forest path in her element's kingdom — standing",
+    "a marble quarry of stepped white terraces — twists the cap off a water bottle",
+    "a study or library in her element's kingdom — standing",
+    "a convention photo zone under ring lights — frames a shot on a smartphone held out in both hands",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a small sealed lead capsule on a leather cord up beside her face",
+    "a fashion runway under white spotlights — lying on her front",
+    "a roller rink under coloured lights — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "mischievous",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small round red-enamel box rimmed at chest height",
+    "a first-snow outdoor festival stall where she is dressed as a theatrical winter ringmaster; Activity: a sudden fall of powdery snow from the stall awning lands on her empty serving tray; she jerks the tray outward to shake it away while",
+    "a quiet coastal ferry deck beside a broad blue sea; Activity: taking an impatient bite from a very long baguette while a paper picnic bag crinkles in the breeze; Pose: seated upright on a deck bench; left hand grips the picnic bag on her",
+    "a night observatory under an open dome — standing",
+    "a city rooftop party under string lights — holds a small round red-enamel box rimmed at chest height",
+    "a shipyard slipway beside a half-built steel hull — standing",
+    "a stage under a painted night sky of crystal stars — adjusts the height of the stand holding a microphone",
+    "a forest path in her element's kingdom — standing",
+    "a marble quarry of stepped white terraces — twists the cap off a water bottle",
+    "a study or library in her element's kingdom — standing",
+    "a convention photo zone under ring lights — frames a shot on a smartphone held out in both hands",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a small sealed lead capsule on a leather cord up beside her face",
+    "a fashion runway under white spotlights — lying on her front",
+    "a roller rink under coloured lights — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "challenge",
+   "temper": {
+    "base": "mischievous",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
