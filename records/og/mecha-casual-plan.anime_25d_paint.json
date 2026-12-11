@@ -1,0 +1,402 @@
+{
+ "card": "og",
+ "world": "mecha",
+ "seed": 986982197,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:delicious_in_dungeon/cutout_dress · situ:wet · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/dd3fb221a46a/oganesson/usage",
+ "shadeRead": "/workspace/scratch/dd3fb221a46a/oganesson/usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [
+    "../237951999a15",
+    "../5509d8ea2aea",
+    "../b45c1c21936a"
+   ],
+   "cuts": 2349
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "ski_slope",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_teacher_cape_layer",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "midnight_navy",
+   "event": "el_og_bubble",
+   "time": "dawn",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "aloof.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "안 움직임 · 고개만 돌림",
+    "en": "she has not moved at all except to turn her head away, her body still angled aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_room",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_bath_poncho",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "event": "fam_ba_mirror_doodle",
+   "time": "golden",
+   "view": "glass",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "drowsy.ev.prank",
+    "sit": "ev.prank",
+    "lead": "second",
+    "gap": false,
+    "ko": "반쯤 졸며 끼어듦",
+    "en": "she has joined in half-asleep, her eyelids drooping and her head lolling lazily to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "cheek",
+   "left": "hip",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "gc_cutout_dress__club_cutout",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "delicious_in_dungeon",
+    "character": "Marcille Donato",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   },
+   "time": "night",
+   "light": "side",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "drowsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "wrestling_room",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "rs_linen_set",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pop",
+   "shade": "oat_emerald",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "ostyle": {
+    "layer": "shawl",
+    "pattern": "plain"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "specs_peek",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "od_rain_shell",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "tangerine",
+   "situ": "wet",
+   "kind": "raise",
+   "light": "dappled",
+   "depth": "flat",
+   "ostyle": {
+    "material": "corduroy",
+    "pattern": "plain"
+   },
+   "moment": "pencil_ear",
+   "temper": {
+    "base": "aloof",
+    "second": "drowsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_fifties_swing",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "burgundy",
+   "event": "gust_chase.sun_hat",
+   "time": "night",
+   "hair": "down",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "knit",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the cockpit of a small starship of her element's kingdom — holds a palm-sized brass orrery at chest height",
+    "an adult first-snow festival on an orbital habitat observation deck, transparent roof, slowly falling artificial snow and a ring of hanging ice prisms around a warm golden central lamp — as a festival ice-guide she releases the first small",
+    "a silent airport nap pod beside enormous windows at blue hour, a curved upholstered seat, a soft travel blanket and distant aircraft lights — waiting between flights she dozes sitting upright until the sun-shaped reflection on the curved",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a groomed ski slope under a bright winter sky — standing",
+    "her own room in a house of her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a wrestling room — carries a flickering violet-white mote cupped in her palm low at her side",
+    "a hydrogen filling station at dusk — lowers a pair of thin-framed glasses she is wearing slightly with one finger to look over the top",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — reclining on her back"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "aloof",
+    "second": "drowsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "the cockpit of a small starship of her element's kingdom — holds a palm-sized brass orrery at chest height",
+    "an adult first-snow festival on an orbital habitat observation deck, transparent roof, slowly falling artificial snow and a ring of hanging ice prisms around a warm golden central lamp — as a festival ice-guide she releases the first small",
+    "a silent airport nap pod beside enormous windows at blue hour, a curved upholstered seat, a soft travel blanket and distant aircraft lights — waiting between flights she dozes sitting upright until the sun-shaped reflection on the curved",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a groomed ski slope under a bright winter sky — standing",
+    "her own room in a house of her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a wrestling room — carries a flickering violet-white mote cupped in her palm low at her side",
+    "a hydrogen filling station at dusk — lowers a pair of thin-framed glasses she is wearing slightly with one finger to look over the top",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — reclining on her back"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "temper": {
+    "base": "aloof",
+    "second": "drowsy"
+   }
+  }
+ ]
+}
