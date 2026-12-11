@@ -1,0 +1,411 @@
+{
+ "card": "lv",
+ "world": "fantasy",
+ "seed": 975107571,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:rurouni_kenshin/backless · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../livermorium/usage-summary",
+ "shadeRead": "../livermorium/usage-summary",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "../237951999a15/moscovium",
+    "livermorium"
+   ],
+   "cuts": 2295
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "fheart_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_longsleeve",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "sapphire",
+   "event": "hide_behind.bouquet",
+   "time": "noon",
+   "turn": "",
+   "ostyle": {
+    "pattern": "stripe"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "sketch_show",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_flannel_pj",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_purple",
+   "time": "dusk",
+   "light": "dappled",
+   "spot": "left_third",
+   "turn": "left",
+   "ostyle": {
+    "material": "crinkle_silk",
+    "wear": "off_shoulder",
+    "layer": "sheer_shirt",
+    "acc": "hair_ribbon",
+    "pattern": "lace"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "cinema_lobby",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_side_low",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_backless__ruched_halter",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "rurouni_kenshin",
+    "character": "Yumi Komagata",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__ruched_halter",
+     "design": "cosplay.backless.ruched_halter",
+     "ko": "셔링 홀터 미니",
+     "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "el_lv_needle",
+   "time": "lamplight",
+   "light": "low_warm",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "ad_treasure",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "charcoal_mustard",
+   "time": "dawn",
+   "light": "side",
+   "view": "foreground",
+   "ostyle": {
+    "material": "leather",
+    "pattern": "plain"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_mine",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "thumbs_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "thumbs_up",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_knit_set",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "black_white",
+   "denier": "d80",
+   "time": "fluorescent",
+   "spot": "right_third",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "front",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3+cheerful.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝 · 다른 손 활짝 손인사",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out; her left hand is flung out wide in a little wave",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_head",
+   "use": "bouquet_hold",
+   "kind": "hold",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_poet_shirt",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "kelly",
+   "denier": "d60",
+   "situ": "wet",
+   "time": "golden",
+   "weather": "summer",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "wear": "collar_open",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a small indoor shadow theatre with a lit paper screen and rows of empty adult-height chairs — as an off-duty shadow-show performer she kneels at the screen, raising a cutout of a morning-glory vine so its shadow seems to greet the rising",
+    "a small harbour tram terminus just before sunrise, a departing tram beside the platform — she has nearly missed the first tram carrying her morning-glory cuttings to market; she lunges up one step laughing breathlessly, right hand gripping",
+    "overgrown jungle temple ruins",
+    "a maintenance shed with a long workbench",
+    "a photographic darkroom under red safelight",
+    "a stage under a painted night sky of crystal stars",
+    "her own room in a house of her element's kingdom",
+    "a groomed ski slope under a bright winter sky",
+    "a floating sky garden of hanging vines and flowering terraces above the clouds — standing",
+    "a forest path in her element's kingdom — holds a sketchbook and pencil out at arm's length to look over the finished sketch",
+    "a cinema lobby with a popcorn counter — hugs a striped tub of popcorn against her side",
+    "a riverside cycle path with a parked bicycle — carries a small bunch of dark grapes on a vine cutting low at her side",
+    "a mine gallery of rough rock walls — standing",
+    "a sunlit white marble temple — holds a small bouquet at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a small indoor shadow theatre with a lit paper screen and rows of empty adult-height chairs — as an off-duty shadow-show performer she kneels at the screen, raising a cutout of a morning-glory vine so its shadow seems to greet the rising",
+    "a small harbour tram terminus just before sunrise, a departing tram beside the platform — she has nearly missed the first tram carrying her morning-glory cuttings to market; she lunges up one step laughing breathlessly, right hand gripping",
+    "overgrown jungle temple ruins",
+    "a maintenance shed with a long workbench",
+    "a photographic darkroom under red safelight",
+    "a stage under a painted night sky of crystal stars",
+    "her own room in a house of her element's kingdom",
+    "a groomed ski slope under a bright winter sky",
+    "a floating sky garden of hanging vines and flowering terraces above the clouds — standing",
+    "a forest path in her element's kingdom — holds a sketchbook and pencil out at arm's length to look over the finished sketch",
+    "a cinema lobby with a popcorn counter — hugs a striped tub of popcorn against her side",
+    "a riverside cycle path with a parked bicycle — carries a small bunch of dark grapes on a vine cutting low at her side",
+    "a mine gallery of rough rock walls — standing",
+    "a sunlit white marble temple — holds a small bouquet at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "weather",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   }
+  }
+ ]
+}

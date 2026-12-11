@@ -1,0 +1,427 @@
+{
+ "card": "lv",
+ "world": "mecha",
+ "seed": 975181756,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:violet_evergarden/sporty · situ:sleeves_up · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../livermorium/usage-summary",
+ "shadeRead": "../livermorium/usage-summary",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [
+    "../237951999a15/moscovium",
+    "livermorium"
+   ],
+   "cuts": 2295
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "surf_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_chest",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_zip_high",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "espresso",
+   "time": "neon",
+   "hair": "hairband",
+   "turn": "right",
+   "ostyle": {
+    "material": "textured_swim",
+    "pattern": "animal"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hang_line",
+   "use": "",
+   "kind": "both",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_knit_shorts",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "denier": "d60",
+   "event": "qt_cold_cup_cheek",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wave_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sporty__sprint_kit",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "violet_evergarden",
+    "character": "Cattleya Baudelaire",
+    "cut": "sporty",
+    "round": 2,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sporty__sprint_kit",
+     "design": "active.sprint_kit",
+     "ko": "육상 차림",
+     "en": "a sprint crop top and briefs",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sprint_kit"
+     }
+    }
+   },
+   "event": "el_syn_flicker",
+   "time": "night",
+   "view": "foreground",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "cyber_street",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "green_ivory",
+   "time": "noon",
+   "weather": "summer",
+   "light": "dappled",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "sequin",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "airship_deck",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "side_chair_cross",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "camera",
+   "item": "od_convertible",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "denim_white",
+   "situ": "sleeves_up",
+   "time": "overcast",
+   "light": "back",
+   "turn": "right",
+   "ostyle": {
+    "material": "linen",
+    "wear": "sleeves_up",
+    "fit": "relaxed_wide",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_shipyard",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_puffer_mini",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "metallic",
+   "shade": "gunmetal",
+   "event": "wear_pad_zip_nose",
+   "time": "dusk",
+   "light": "side",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a small indoor shadow theatre with a lit paper screen and rows of empty adult-height chairs — as an off-duty shadow-show performer she kneels at the screen, raising a cutout of a morning-glory vine so its shadow seems to greet the rising",
+    "a small harbour tram terminus just before sunrise, a departing tram beside the platform — she has nearly missed the first tram carrying her morning-glory cuttings to market; she lunges up one step laughing breathlessly, right hand gripping",
+    "overgrown jungle temple ruins",
+    "a maintenance shed with a long workbench",
+    "a photographic darkroom under red safelight",
+    "a stage under a painted night sky of crystal stars",
+    "her own room in a house of her element's kingdom",
+    "a groomed ski slope under a bright winter sky",
+    "a surf beach of clean rolling waves under a bright sky — swimming freestyle at an easy pace",
+    "a kitchen or galley in her element's kingdom — lifts a small storage box onto the shelf above her",
+    "a stage under a painted night sky of crystal stars — standing",
+    "the deck of a tall wooden sailing ship at sea — standing",
+    "the open promenade deck of a passenger airship drifting above the clouds — holds a small bunch of dark grapes on a vine cutting at chest height",
+    "a shipyard slipway beside a half-built steel hull — tears a finished page out of a notebook"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a small indoor shadow theatre with a lit paper screen and rows of empty adult-height chairs — as an off-duty shadow-show performer she kneels at the screen, raising a cutout of a morning-glory vine so its shadow seems to greet the rising",
+    "a small harbour tram terminus just before sunrise, a departing tram beside the platform — she has nearly missed the first tram carrying her morning-glory cuttings to market; she lunges up one step laughing breathlessly, right hand gripping",
+    "overgrown jungle temple ruins",
+    "a maintenance shed with a long workbench",
+    "a photographic darkroom under red safelight",
+    "a stage under a painted night sky of crystal stars",
+    "her own room in a house of her element's kingdom",
+    "a groomed ski slope under a bright winter sky",
+    "a surf beach of clean rolling waves under a bright sky — swimming freestyle at an easy pace",
+    "a kitchen or galley in her element's kingdom — lifts a small storage box onto the shelf above her",
+    "a stage under a painted night sky of crystal stars — standing",
+    "the deck of a tall wooden sailing ship at sea — standing",
+    "the open promenade deck of a passenger airship drifting above the clouds — holds a small bunch of dark grapes on a vine cutting at chest height",
+    "a shipyard slipway beside a half-built steel hull — tears a finished page out of a notebook"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "cheerful"
+   }
+  }
+ ]
+}

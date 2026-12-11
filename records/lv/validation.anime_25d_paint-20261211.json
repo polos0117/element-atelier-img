@@ -1,0 +1,25 @@
+{
+  "card": "lv",
+  "style": "anime_25d_paint",
+  "execution": "element-lv-20261211-b45c1c",
+  "selected": {
+    "fantasy": 1,
+    "steampunk": 4,
+    "mecha": 6
+  },
+  "worlds": 3,
+  "casuals": 27,
+  "anatomy_review": "No obvious additional disconnected primary limbs observed; mecha-casual3 has the planned hologram effect.",
+  "qa_limitations": "Reference motifs and world background persist in a number of casual images; all generated originals preserved. Per-image qa.passed=false reflects deviations from prompt, not image rejection.",
+  "plan_validation": {
+    "fantasy": "passed",
+    "steampunk": "passed",
+    "mecha": "passed"
+  },
+  "usage_source": {
+    "source": "data/casual-index.json",
+    "rows": 6907,
+    "supplement": "current moscovium records",
+    "note": "Compact field projection from generated index; Korean labels mapped back to current tree keys. No historical prompts copied."
+  }
+}
