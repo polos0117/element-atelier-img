@@ -1,0 +1,411 @@
+{
+ "card": "pm",
+ "world": "steampunk",
+ "seed": 44490227,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:demon_slayer/swim · situ:sweat · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/c1f983973e19/neodymium/usage-records/..,/workspace/scratch/c1f983973e19/element-atelier-img,element-atelier-img",
+ "shadeRead": "/workspace/scratch/c1f983973e19/neodymium/usage-records/..,/workspace/scratch/c1f983973e19/element-atelier-img,element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_shirtdress",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "el_syn_flicker",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "wide_hat"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_onsen_haori",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "qt_breath_cloud",
+   "hair": "hat",
+   "turn": "",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "waterpark_wave",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_swim__plunge_onepiece",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "demon_slayer",
+    "character": "Zenitsu Agatsuma",
+    "cut": "swim",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_swim__plunge_onepiece",
+     "design": "swimwear.plunge_onepiece",
+     "ko": "딥 플런지 원피스",
+     "en": "a one-piece swimsuit with a deep plunging V and a secure wide waistband",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "plunge_onepiece"
+     },
+     "group": "onepiece"
+    }
+   },
+   "time": "overcast",
+   "turn": "front",
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_control",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "specs_wipe",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "kilt_inspired",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d80",
+   "time": "fluorescent",
+   "hair": "down",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "moment": "cream_nose",
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "mischievous.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 반쯤 돌려 어깨로 숨김",
+    "en": "she has turned half away from the people around her, one shoulder hunched up as if hiding a secret, her head cocked",
+    "expr": "mischievous"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_halter_romper",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "dance_pull",
+   "time": "lamplight",
+   "light": "side",
+   "spot": "right_third",
+   "depth": "deep",
+   "view": "foreground",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "gymnastics_hall",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "sw_print_tee",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_mustard",
+   "situ": "sweat",
+   "time": "fluorescent",
+   "hair": "hairband",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "acc": "belt"
+   },
+   "wdet": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "mischievous.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 들킨 얼굴",
+    "en": "for once she is the one caught out: her shoulders hunched, her eyes wide and guilty",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the cockpit of a small starship of her element's kingdom — holds a palm-sized brass orrery at chest height",
+    "an adult first-snow festival on an orbital habitat observation deck, transparent roof, slowly falling artificial snow and a ring of hanging ice prisms around a warm golden central lamp — as a festival ice-guide she releases the first small",
+    "a silent airport nap pod beside enormous windows at blue hour, a curved upholstered seat, a soft travel blanket and distant aircraft lights — waiting between flights she dozes sitting upright until the sun-shaped reflection on the curved",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a Roman marble bath hall — standing",
+    "an outdoor bath — standing",
+    "a water park wave pool — swimming breaststroke",
+    "a power-plant control room with a curved console of dials — polishes the lenses of a pair of thin-framed glasses with a soft cloth",
+    "a circus tent ring under a striped canopy — seated sideways on a stool or bench",
+    "a gymnastics hall — holds a palm-sized glass lantern holding a single bead that glows a soft blue-green on its own in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the cockpit of a small starship of her element's kingdom — holds a palm-sized brass orrery at chest height",
+    "an adult first-snow festival on an orbital habitat observation deck, transparent roof, slowly falling artificial snow and a ring of hanging ice prisms around a warm golden central lamp — as a festival ice-guide she releases the first small",
+    "a silent airport nap pod beside enormous windows at blue hour, a curved upholstered seat, a soft travel blanket and distant aircraft lights — waiting between flights she dozes sitting upright until the sun-shaped reflection on the curved",
+    "an ice palace hall of carved crystal pillars — standing at a work surface",
+    "an airport lounge — holds a palm-sized brass orrery up beside her face",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "an outdoor bath — hangs a small hand lantern on a hook above her",
+    "a Roman marble bath hall — standing",
+    "an outdoor bath — standing",
+    "a water park wave pool — swimming breaststroke",
+    "a power-plant control room with a curved console of dials — polishes the lenses of a pair of thin-framed glasses with a soft cloth",
+    "a circus tent ring under a striped canopy — seated sideways on a stool or bench",
+    "a gymnastics hall — holds a palm-sized glass lantern holding a single bead that glows a soft blue-green on its own in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   }
+  }
+ ]
+}
