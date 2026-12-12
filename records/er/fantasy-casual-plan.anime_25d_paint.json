@@ -1,0 +1,417 @@
+{
+ "card": "er",
+ "world": "fantasy",
+ "seed": 1122026,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:marvel_endgame/bodysuit · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../erbium/usage",
+ "shadeRead": "../erbium/usage",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "travel_coast",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "wand_dip",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "lg_jewel_chain",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "kind": "both",
+   "time": "dawn",
+   "turn": "right",
+   "ostyle": {
+    "layer": "boyfriend_shirt"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "gentle",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "soft_tank_shorts",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "qt_sunbeam_eyes",
+   "weather": "autumn",
+   "hair": "messy_bun",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "layer": "apron",
+    "acc": "earrings"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bodysuit__lg_min_monochrome_body",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Black Widow",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bodysuit__lg_min_monochrome_body",
+     "design": "lingerie.lg_min_monochrome_body",
+     "ko": "모노크롬 보디수트",
+     "en": "a minimal monochrome bodysuit with a square neckline and no trim",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_min_monochrome_body"
+     }
+    }
+   },
+   "event": "el_er_gum",
+   "time": "night",
+   "light": "side",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "gentle.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "상대에게 작게 끄덕",
+    "en": "she gives the other side a small encouraging nod, her shoulders easy and her head tilted",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_lab",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_rear",
+   "use": "",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "natural",
+   "left": "down",
+   "legs": "stand_relaxed",
+   "gaze": "down",
+   "item": "apron_knit_dress",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d60",
+   "situ": "strap",
+   "time": "forenoon",
+   "depth": "layered",
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "toga_mini",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "indigo",
+   "time": "noon",
+   "turn": "left",
+   "ostyle": {
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "wdet": true,
+   "temper": {
+    "base": "gentle",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_wall",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_black_cat_crop_set",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "wear_ears_slip",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "spot": "right_third",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small glass vial of terbium salt glowing brilliant yellow-green in both hands in front of her",
+    "a rooftop thermal swimming pool beside a small copper overflow sluice and a floating paper-boat race course — the magnetic pump hum makes her paper boat surge toward the open overflow; she lunges across the shallow pool step to catch it",
+    "a tiled public whispering arcade on a quiet morning, with curved ceramic walls and a long stone bench — she discovers that a distant fountain whisper can be heard at one precise spot in the curved wall, pauses her breakfast and leans",
+    "a hilltop observatory with its dome open to a clear night sky — holds a small glass vial of terbium salt glowing brilliant yellow-green in both hands in front of her",
+    "an indoor velodrome — twists the cap off a water bottle",
+    "a misty enchanted garden of moss — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a forest path in her element's kingdom — crouching down low",
+    "a rocky coast path with tide pools — dips a bubble wand with a little bottle of soap into its little bottle of soap",
+    "an outdoor bath — chest-deep in the water",
+    "a stage under a painted night sky of crystal stars — lying on her front",
+    "a chemistry laboratory with a long worktable of glass flasks — standing at a work surface",
+    "a retro-futurist home of rounded chrome appliances and soft panels — holds a small coil of glass optical fibre glowing soft pink at its tip up beside her face",
+    "an indoor climbing wall of coloured holds — kneeling on the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "race",
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small glass vial of terbium salt glowing brilliant yellow-green in both hands in front of her",
+    "a rooftop thermal swimming pool beside a small copper overflow sluice and a floating paper-boat race course — the magnetic pump hum makes her paper boat surge toward the open overflow; she lunges across the shallow pool step to catch it",
+    "a tiled public whispering arcade on a quiet morning, with curved ceramic walls and a long stone bench — she discovers that a distant fountain whisper can be heard at one precise spot in the curved wall, pauses her breakfast and leans",
+    "a hilltop observatory with its dome open to a clear night sky — holds a small glass vial of terbium salt glowing brilliant yellow-green in both hands in front of her",
+    "an indoor velodrome — twists the cap off a water bottle",
+    "a misty enchanted garden of moss — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a forest path in her element's kingdom — crouching down low",
+    "a rocky coast path with tide pools — dips a bubble wand with a little bottle of soap into its little bottle of soap",
+    "an outdoor bath — chest-deep in the water",
+    "a stage under a painted night sky of crystal stars — lying on her front",
+    "a chemistry laboratory with a long worktable of glass flasks — standing at a work surface",
+    "a retro-futurist home of rounded chrome appliances and soft panels — holds a small coil of glass optical fibre glowing soft pink at its tip up beside her face",
+    "an indoor climbing wall of coloured holds — kneeling on the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "race",
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "earnest"
+   }
+  }
+ ]
+}
