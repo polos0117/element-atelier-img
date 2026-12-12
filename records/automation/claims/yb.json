@@ -40,7 +40,7 @@
   {
    "key": "yb",
    "execution": "element-yb-20261213",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-12T19:14:06.029Z",
    "date_kst": "2026-12-13",
    "date_utc": "2026-12-12",
@@ -73,14 +73,31 @@
     "yb_mecha_anime_25d_paint_f_casual7.webp",
     "yb_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "complete",
    "world_candidates": {
     "fantasy": 6,
     "steampunk": 6,
     "mecha": 6
    },
-   "note": "18 built-in image_gen originals retained. Await user numbers in fantasy/steampunk/mecha order. No final images or dex registration until selection.",
-   "checkpoint_library_file_id": "libfile_fde3_f-5278a79d4b4c819186100da074d87dbb_98b1a6e2ce088191ba8bb0642c227ef6"
+   "note": "30 images and all thumbnails verified; registration workflow success. Original generated images preserved.",
+   "checkpoint_library_file_id": "libfile_fde3_f-5278a79d4b4c819186100da074d87dbb_98b1a6e2ce088191ba8bb0642c227ef6",
+   "selection": {
+    "fantasy": 3,
+    "steampunk": 3,
+    "mecha": 3
+   },
+   "done_by": "element-yb-20261213",
+   "done_at": "2026-12-12T20:13:48.668Z",
+   "registered_commit": "c6d9b3fee723a0ed3a520c3c525322adb3f7c339",
+   "images_commit": "830e7f6d23bcaeca6030ef251428497a243f7458",
+   "records_commit": "4e180e3cabda3a34bfe2aebd0a81e67c587f7cf0",
+   "completed": {
+    "world": 3,
+    "casual": 27,
+    "total": 30
+   },
+   "complete_originals_library_file_id": "libfile_fde3_f-62659552641c819188f8c99fcbdf5165_98b1a6e2ce088191ba8bb0642c227ef6",
+   "complete_sheet_library_file_id": "libfile_fde3_f-7d5e36de2b508191999744ebb5b6be33_98b1a6e2ce088191ba8bb0642c227ef6"
   }
  ]
 }
