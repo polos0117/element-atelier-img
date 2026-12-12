@@ -1,0 +1,414 @@
+{
+ "card": "gd",
+ "world": "fantasy",
+ "seed": 69704772,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:rurouni_kenshin/mini_dress · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "spa_lounge",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "down",
+   "item": "asymmetric_swim",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "dusty",
+   "shade": "muted_coral",
+   "time": "lamplight",
+   "light": "side",
+   "turn": "right",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "shy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "shy.gap.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 턱 들고 활짝 자랑",
+    "en": "for once she is bursting with it: her chin up, her shoulders back and a huge proud grin on her face",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "veye_chest",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "robe_morning",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "gift_given.lantern",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "light": "low_warm",
+   "turn": "",
+   "ostyle": {
+    "material": "linen",
+    "wear": "off_shoulder"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_3q_high",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "cheek",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_mini_dress__cocktail_mini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "rurouni_kenshin",
+    "character": "Yumi Komagata",
+    "cut": "mini_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_mini_dress__cocktail_mini",
+     "design": "evening.cocktail_mini",
+     "ko": "칵테일 미니",
+     "en": "a structured cocktail mini dress with heels",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cocktail_mini"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "lamplight",
+   "light": "top",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "left",
+   "temper": {
+    "base": "shy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "shy.face.2+caring.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙여 눈만 들어 봄 · 손수건 내밂",
+    "en": "she peeks out from under her lashes with her head ducked low and a small embarrassed smile, her shoulders drawn in; her left hand holds out a spare handkerchief, offering it",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "ac_cycling_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "event": "el_gd_airguitar",
+   "time": "fluorescent",
+   "hair": "twin_tails",
+   "light": "top",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_scarf"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_sky_pirate",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "event": "wear_explore_compass",
+   "time": "night",
+   "hair": "braid",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_mine",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_lookback",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "salsa_fringe",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "day_indoor",
+   "hair": "hairband",
+   "light": "side",
+   "spot": "right_third",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "shy",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "shy.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머로 렌즈를 살짝",
+    "en": "she peeks at the lens over her own raised shoulder, her chin dipped and her cheeks pink",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a small station or dock platform of her element's kingdom — holds a small silver gadolinium disc beaded at chest height",
+    "a private conservatory breakfast nook with a bright glass roof and orange trees — she gently lifts her knees onto a cushioned window seat to make room for a rolling breakfast cart; the petal-shaped overskirt parts with the motion",
+    "an old-fashioned seaside amusement pier with a hand-powered brass carousel at sunset — she rides a painted wooden swan and laughs softly as its slow motion rocks her forward",
+    "a rooftop drying terrace with laundry lines overhead — holds a small silver gadolinium disc beaded at chest height",
+    "a chemistry laboratory with a long worktable of glass flasks — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a garden with a pond in her element's kingdom — sketches in a sketchbook and pencil",
+    "a desert oasis at golden hour — holds a small bouquet at chest height",
+    "a quiet spa lounge of robes — standing",
+    "a kitchen or galley in her element's kingdom — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — reclining on her back",
+    "a mine gallery of rough rock walls — carries a small silver gadolinium disc beaded low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "shy",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a small station or dock platform of her element's kingdom — holds a small silver gadolinium disc beaded at chest height",
+    "a private conservatory breakfast nook with a bright glass roof and orange trees — she gently lifts her knees onto a cushioned window seat to make room for a rolling breakfast cart; the petal-shaped overskirt parts with the motion",
+    "an old-fashioned seaside amusement pier with a hand-powered brass carousel at sunset — she rides a painted wooden swan and laughs softly as its slow motion rocks her forward",
+    "a rooftop drying terrace with laundry lines overhead — holds a small silver gadolinium disc beaded at chest height",
+    "a chemistry laboratory with a long worktable of glass flasks — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a garden with a pond in her element's kingdom — sketches in a sketchbook and pencil",
+    "a desert oasis at golden hour — holds a small bouquet at chest height",
+    "a quiet spa lounge of robes — standing",
+    "a kitchen or galley in her element's kingdom — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — reclining on her back",
+    "a mine gallery of rough rock walls — carries a small silver gadolinium disc beaded low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "stillness",
+   "temper": {
+    "base": "shy",
+    "second": "caring"
+   }
+  }
+ ]
+}
