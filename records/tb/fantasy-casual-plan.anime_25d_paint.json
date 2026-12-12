@@ -1,0 +1,422 @@
+{
+ "card": "tb",
+ "world": "fantasy",
+ "seed": 6512632,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:spy_x_family/formal · situ:knot · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../terbium/usage",
+ "shadeRead": "../terbium/usage",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_boudoir_knicker",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "jacket_drape",
+   "light": "dappled",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "curious.face.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 갸웃 · 눈 반짝",
+    "en": "her head is cocked sharply to one side, her eyes wide and bright and her brows raised with interest",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_kitchen",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ba_waffle_robe",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "lamplight",
+   "light": "top",
+   "depth": "flat",
+   "moment": "paint_streak",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "curious",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_tummy",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_formal__column_gown",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "spy_x_family",
+    "character": "Loid Forger",
+    "cut": "formal",
+    "round": 2,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_formal__column_gown",
+     "design": "evening.column_gown",
+     "ko": "칼럼 가운",
+     "en": "a backless column gown",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "column_gown"
+     }
+    }
+   },
+   "event": "fam_ev_necklace_clasp",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "curious",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "weight_room",
+   "ofam": "active",
+   "item": "gym_stringer",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "color": "pop",
+   "shade": "grey_pink",
+   "kind": "both",
+   "event": "el_tb_twins",
+   "time": "fluorescent",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "꼿꼿 · 군더더기 없음",
+    "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_corset_skirt",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "day_indoor",
+   "hair": "one_side",
+   "turn": "left",
+   "ostyle": {
+    "material": "vinyl",
+    "wear": "collar_open",
+    "fit": "tailored",
+    "acc": "hair_clip"
+   },
+   "moment": "confetti",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "curious",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "curious.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 속을 들여다보듯",
+    "en": "she peers into the lens with her head cocked and her eyes wide, as if trying to see inside it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_dam",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "up",
+   "item": "od_convertible",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "ink_teal",
+   "denier": "d80",
+   "situ": "knot",
+   "time": "noon",
+   "hair": "braid",
+   "spot": "left_third",
+   "turn": "front",
+   "ostyle": {
+    "material": "corduroy",
+    "wear": "sleeves_up",
+    "acc": "bucket_hat",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "curious",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a long outdoor stairway climbing through a town of her element's kingdom — holds a small velvety black samarskite crystal beside a cobalt-blue disc magnet up beside her face",
+    "a private railway sleeper compartment in early dawn, a narrow bunk, folded linen and a pale frosted window — She has woken one station early, and sits on the bunk checking the last warm tea in her cup before deciding to enjoy the quiet",
+    "a small community shadow-puppet theatre behind the stage, a warm lamp, a pale cloth screen and a low storage chest — She volunteers to move a metal-framed moon across the shadow screen, but her heat-stable magnetic cuff pulls the whole",
+    "the grand staircase of an old castle — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a small velvety black samarskite crystal beside a cobalt-blue disc magnet up beside her face",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "an amusement-park parade street lined with spectators — perched on a ledge or edge",
+    "her own room in a house of her element's kingdom — standing",
+    "a calm lake behind a tow boat — swimming breaststroke",
+    "a kitchen or galley in her element's kingdom — standing close to a high shelf or line",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "a gym weight floor — peels the wrapper off an ice pop on a wooden stick",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a small glass vial of terbium salt glowing brilliant yellow-green up beside her face",
+    "the crest walkway of a hydroelectric dam — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "curious",
+    "second": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a long outdoor stairway climbing through a town of her element's kingdom — holds a small velvety black samarskite crystal beside a cobalt-blue disc magnet up beside her face",
+    "a private railway sleeper compartment in early dawn, a narrow bunk, folded linen and a pale frosted window — She has woken one station early, and sits on the bunk checking the last warm tea in her cup before deciding to enjoy the quiet",
+    "a small community shadow-puppet theatre behind the stage, a warm lamp, a pale cloth screen and a low storage chest — She volunteers to move a metal-framed moon across the shadow screen, but her heat-stable magnetic cuff pulls the whole",
+    "the grand staircase of an old castle — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a small velvety black samarskite crystal beside a cobalt-blue disc magnet up beside her face",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "an amusement-park parade street lined with spectators — perched on a ledge or edge",
+    "her own room in a house of her element's kingdom — standing",
+    "a calm lake behind a tow boat — swimming breaststroke",
+    "a kitchen or galley in her element's kingdom — standing close to a high shelf or line",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "a gym weight floor — peels the wrapper off an ice pop on a wooden stick",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a small glass vial of terbium salt glowing brilliant yellow-green up beside her face",
+    "the crest walkway of a hydroelectric dam — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "curious",
+    "second": "calm"
+   }
+  }
+ ]
+}
