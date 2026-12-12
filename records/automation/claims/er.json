@@ -40,7 +40,7 @@
   {
    "key": "er",
    "execution": "element-er-ec1042397574",
-   "status": "blocked",
+   "status": "released",
    "claimed_at": "2026-12-12T12:41:32.752Z",
    "date_kst": "2026-12-12",
    "date_utc": "2026-12-12",
@@ -74,7 +74,34 @@
     "er_mecha_anime_25d_paint_f_casual8.webp"
    ],
    "blocked_at": "2026-12-12T13:23:50.653409+00:00",
-   "reason": "image_gen usage_limit_reached HTTP429; reset 2026-12-12 22:31:14 KST. Selected worlds 1/1/2 and 15 casual images preserved; 12 slots pending. One fantasy own90 output used an invalid prompt path and is preserved unassigned; correct prompt now restored."
+   "reason": "image_gen usage_limit_reached HTTP429; reset 2026-12-12 22:31:14 KST. Selected worlds 1/1/2 and 15 casual images preserved; 12 slots pending. One fantasy own90 output used an invalid prompt path and is preserved unassigned; correct prompt now restored.",
+   "released_at": "2026-12-12T19:03:27.794407+00:00",
+   "released_by": "element-er-resume-ec1042397574",
+   "approval": "재개해줘"
+  },
+  {
+   "key": "er",
+   "execution": "element-er-resume-ec1042397574",
+   "status": "working",
+   "claimed_at": "2026-12-12T19:03:27.794407+00:00",
+   "date_kst": "2026-12-13",
+   "date_utc": "2026-12-12",
+   "missing": [
+    "er_fantasy_anime_25d_paint_f_casual90.webp",
+    "er_steampunk_anime_25d_paint_f_casual8.webp",
+    "er_steampunk_anime_25d_paint_f_casual90.webp",
+    "er_mecha_anime_25d_paint_f_casual1.webp",
+    "er_mecha_anime_25d_paint_f_casual2.webp",
+    "er_mecha_anime_25d_paint_f_casual3.webp",
+    "er_mecha_anime_25d_paint_f_casual4.webp",
+    "er_mecha_anime_25d_paint_f_casual5.webp",
+    "er_mecha_anime_25d_paint_f_casual6.webp",
+    "er_mecha_anime_25d_paint_f_casual7.webp",
+    "er_mecha_anime_25d_paint_f_casual8.webp",
+    "er_mecha_anime_25d_paint_f_casual90.webp"
+   ],
+   "resumed_from": "element-er-ec1042397574",
+   "approval": "재개해줘"
   }
  ]
 }
