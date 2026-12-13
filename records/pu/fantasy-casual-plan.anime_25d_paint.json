@@ -1,0 +1,413 @@
+{
+ "card": "pu",
+ "world": "fantasy",
+ "seed": 941213,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:overwatch/formal · situ:undone · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/element-usage-cache/element-atelier-img",
+ "shadeRead": "/workspace/shared-git/element-usage-cache/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_out_bustier_skirt",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "glow_water",
+   "depth": "deep",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "aloof",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_room",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "deep_armhole_tank",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "graphite",
+   "event": "book_doze",
+   "time": "noon",
+   "weather": "spring",
+   "turn": "",
+   "ostyle": {
+    "material": "lace_trim",
+    "acc": "pearls",
+    "pattern": "floral"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_formal__halter_evening",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "overwatch",
+    "character": "Pharah",
+    "cut": "formal",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_formal__halter_evening",
+     "design": "cosplay.formal.halter_evening",
+     "ko": "플런지 홀터 가운",
+     "en": "a floor-length halter gown with a plunging neckline and a deeply open back",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "evening",
+      "item": "halter_evening"
+     }
+    }
+   },
+   "time": "fluorescent",
+   "light": "top",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "weight_room",
+   "ofam": "active",
+   "item": "gym_stringer",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lift_squat_full",
+   "use": "",
+   "posture": "lift_squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "event": "el_pu_ghosttrain",
+   "time": "lamplight",
+   "spot": "left_third",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "옆 사람 쪽으로 몸 돌림",
+    "en": "she has turned her whole upper body toward the person beside her, leaning in to check on them first",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rs_linen_set",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "green_ivory",
+   "situ": "undone",
+   "time": "lamplight",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "pattern": "gradient"
+   },
+   "wdet": true,
+   "temper": {
+    "base": "aloof",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_dam",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "od_fishing_vest",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "morning",
+   "weather": "autumn",
+   "hair": "hat",
+   "light": "dappled",
+   "turn": "left",
+   "ostyle": {
+    "acc": "sport_sunglasses"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "aloof",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a Roman marble bath hall — sitting on the ground",
+    "her own room in a house of her element's kingdom — standing",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her front",
+    "a gym weight floor — at the bottom of a barbell back squat in the rack",
+    "a mirrored labyrinth of endless reflections and soft coloured light — standing",
+    "the crest walkway of a hydroelectric dam — holds a small ceramic pellet glowing red-hot by its own heat inside a thick clear capsule at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "confetti"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a Roman marble bath hall — sitting on the ground",
+    "her own room in a house of her element's kingdom — standing",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — lying on her front",
+    "a gym weight floor — at the bottom of a barbell back squat in the rack",
+    "a mirrored labyrinth of endless reflections and soft coloured light — standing",
+    "the crest walkway of a hydroelectric dam — holds a small ceramic pellet glowing red-hot by its own heat inside a thick clear capsule at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "caring"
+   }
+  }
+ ]
+}
