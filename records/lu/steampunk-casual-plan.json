@@ -1,10 +1,10 @@
 {
  "card": "lu",
  "world": "steampunk",
- "seed": 2980765,
+ "seed": 711214,
  "tree": 2,
- "style": "jp_paint_anime",
- "required": "lingerie · nation · cosplay:street_fighter_2/corset · situ:sheer_light · ofree · gfree:roleplay+free",
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:re_zero/lingerie · situ:wet · ofree · gfree:roleplay+free",
  "slots": [
   1,
   2,
@@ -12,78 +12,124 @@
   4,
   5,
   6,
-  7
+  7,
+  8
  ],
  "fresh": false,
- "cosplayRead": "../lu-final/usage",
- "shadeRead": "../lu-final/usage",
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
    "era": "now",
-   "place": "spa_onsen",
+   "place": "spa_jjimjil",
    "ofam": "lingerie",
    "treeV": 2,
    "prop": "",
-   "preset": "wall_hair",
+   "preset": "pin_strap",
    "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
+   "posture": "stand_arch",
+   "support": "none",
    "frame": "waist_up",
    "body": "front_3q",
-   "head": "with_body",
+   "head": "tilt",
    "camera": "eye",
-   "right": "hair_tuck",
-   "left": "out",
+   "right": "strap_slip",
+   "left": "hip",
    "legs": "",
-   "gaze": "screen_left",
-   "item": "longline_bra",
-   "expr": "focused",
+   "gaze": "camera",
+   "item": "velvet_set",
+   "expr": "knowing_smirk",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
+   "aspect": "1:1",
    "unlocked": [],
-   "color": "mono",
-   "shade": "charcoal",
-   "time": "morning",
-   "hair": "down",
-   "light": "back",
-   "depth": "deep",
-   "moment": "foam_shoulder"
+   "time": "day_indoor",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "hair_clip"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "bold.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 살짝 젖히고 거만한 웃음",
+    "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+    "expr": "smug"
+   }
   },
   {
    "n": 2,
    "era": "nation",
-   "place": "nation_bath",
-   "ofam": "homewear",
+   "place": "nation_room",
+   "ofam": "bath",
    "treeV": 2,
    "prop": "",
-   "preset": "light_check",
-   "use": "lantern_hang",
-   "posture": "stand",
-   "support": "none",
+   "preset": "pin_lip",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
    "frame": "chest_up",
-   "body": "side",
+   "body": "front_3q",
    "head": "tilt",
-   "camera": "low",
-   "right": "prop",
-   "left": "out",
+   "camera": "eye",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "at_prop",
-   "item": "sleep_shirt",
-   "expr": "gentle",
+   "gaze": "",
+   "item": "bath_yukata",
+   "expr": "amused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "color": "earth",
-   "shade": "chocolate",
-   "time": "overcast",
-   "light": "dappled"
+   "event": "el_lu_macarons",
+   "time": "morning",
+   "weather": "rain",
+   "light": "two_tone",
+   "turn": "",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "earrings"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
   },
   {
    "n": 3,
@@ -92,20 +138,20 @@
    "ofam": "game_cosplay",
    "treeV": 2,
    "prop": "",
-   "preset": "floor_low_cam",
+   "preset": "kneel_lookback",
    "use": "",
-   "posture": "sit_floor",
+   "posture": "kneel",
    "support": "none",
    "frame": "full_body",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "floor",
-   "right": "floor_brace",
-   "left": "lap",
-   "legs": "knee_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "kneel_sit",
    "gaze": "camera",
-   "item": "gc_corset",
-   "expr": "serious",
+   "item": "gc_lingerie__velvet_set",
+   "expr": "",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
@@ -113,91 +159,255 @@
    "aspect": "2:3",
    "unlocked": [],
    "cosplay": {
-    "game": "street_fighter_2",
-    "character": "Balrog",
-    "cut": "corset",
-    "round": 1
+    "game": "re_zero",
+    "character": "Rem",
+    "cut": "lingerie",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_lingerie__velvet_set",
+     "design": "lingerie.velvet_set",
+     "ko": "벨벳 세트",
+     "en": "a deep-coloured velvet bralette and high-waisted bottoms",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "velvet_set"
+     }
+    }
    },
+   "situ": "wet",
    "time": "lamplight",
-   "spot": "right_third",
-   "depth": "flat"
+   "spot": "left_third",
+   "depth": "flat",
+   "temper": {
+    "base": "bold",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "bold.face.1",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 똑바로",
+    "en": "her chin is up and her eyes are steady and direct, her shoulders squared, not a trace of hesitation",
+    "expr": "confident"
+   }
   },
   {
    "n": 4,
-   "era": "site",
-   "place": "site_dam",
-   "ofam": "workwear",
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "gothic",
    "treeV": 2,
    "prop": "",
-   "preset": "vsign_close",
+   "preset": "hair_close",
    "use": "",
    "posture": "stand",
    "support": "none",
    "frame": "face_close",
-   "body": "front",
-   "head": "tilt",
-   "camera": "low",
-   "right": "v_sign",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
    "left": "out",
    "legs": "",
-   "gaze": "camera",
-   "item": "dungaree_bandeau",
-   "expr": "amused",
+   "gaze": "down",
+   "item": "gt_lace_dress",
+   "expr": "half_smile",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "time": "forenoon",
-   "weather": "spring",
-   "light": "side",
-   "moment": "goggles_up"
+   "time": "night",
+   "hair": "tucked",
+   "light": "low_warm",
+   "turn": "right",
+   "moment": "lipstick_fresh",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 5,
    "era": "now",
    "place": "street_office",
-   "ofam": "active",
+   "ofam": "costume",
    "treeV": 2,
-   "prop": "0",
-   "preset": "walk_lookback",
-   "use": "sig_low",
-   "kind": "hold",
-   "posture": "walk",
+   "prop": "",
+   "preset": "rail_rear",
+   "use": "",
+   "posture": "lean_rail",
    "support": "none",
    "frame": "three_quarter",
-   "body": "rear_3q",
-   "head": "over_shoulder",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cs_hula_bodysuit",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "chambray",
+   "event": "sneak_taste.cotton_candy",
+   "depth": "layered",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "bold.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "대놓고 · 턱 들고 어깨 폄",
+    "en": "she owns it completely, her chin up and her shoulders back, as if daring anyone to object",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_control",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "bench_sit",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
    "camera": "eye",
    "right": "prop",
-   "left": "down",
-   "legs": "walk_pause",
-   "gaze": "camera",
-   "item": "cropped_jersey",
-   "expr": "wistful",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "dungaree_bandeau",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "fluorescent",
+   "hair": "side_tail",
+   "spot": "low_small",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a Korean jjimjilbang hall with heated floors and sleeping mats — standing with her back gently arched and her weight shifted onto one hip",
+    "her own room in a house of her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — kneeling on the ground",
+    "a night observatory under an open dome — standing",
+    "a modern glass-walled office at dusk — standing at a waist-high railing or sill",
+    "a power-plant control room with a curved console of dials — holds a small clear crystal block that flashes blue inside at chest height"
+   ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
    "unlocked": [],
-   "color": "neutral",
-   "shade": "ivory",
-   "situ": "sheer_light",
-   "light": "back",
-   "depth": "layered",
-   "view": "foreground"
+   "evkind": "festival",
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a Korean jjimjilbang hall with heated floors and sleeping mats — standing with her back gently arched and her weight shifted onto one hip",
+    "her own room in a house of her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — kneeling on the ground",
+    "a night observatory under an open dome — standing",
+    "a modern glass-walled office at dusk — standing at a waist-high railing or sill",
+    "a power-plant control room with a curved console of dials — holds a small clear crystal block that flashes blue inside at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "elegant"
+   }
   }
- ],
- "replan": {
-  "slots": [
-   1,
-   2,
-   3,
-   4,
-   5
-  ],
-  "seed": 3283955
- }
+ ]
 }
