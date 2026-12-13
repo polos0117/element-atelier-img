@@ -1,0 +1,397 @@
+{
+ "card": "np",
+ "world": "fantasy",
+ "seed": 167986497,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:jujutsu_kaisen/lingerie · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/element-usage-cache/element-atelier-img",
+ "shadeRead": "/workspace/shared-git/element-usage-cache/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "hair_salon",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_maid_sculpt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "hide_behind.shopping_bag",
+   "time": "dawn",
+   "light": "two_tone",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_hoodie_dress",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "kind": "both",
+   "event": "reunion_run",
+   "time": "noon",
+   "weather": "autumn",
+   "hair": "half_up",
+   "light": "back",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed",
+    "wear": "belted"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "aloof.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸은 그대로 살짝 끄덕",
+    "en": "she gives them a single slight nod without turning her body toward them, her shoulders loose",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wave_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wave",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_lingerie__lg_tri_bralette",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "jujutsu_kaisen",
+    "character": "Shoko Ieiri",
+    "cut": "lingerie",
+    "round": 2,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_lingerie__lg_tri_bralette",
+     "design": "lingerie.lg_tri_bralette",
+     "ko": "삼각 브라렛 세트",
+     "en": "a lingerie set with a soft triangle bralette and matching mid-rise briefs",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_tri_bralette"
+     }
+    }
+   },
+   "time": "day_indoor",
+   "depth": "deep",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈 정면 · 턱 듦 · 활짝",
+    "en": "she meets the lens head-on with her chin up and her shoulders squared, wearing a wide confident grin",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ev_cape_gown",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "lamplight",
+   "turn": "right",
+   "moment": "lipstick_fresh",
+   "wcol": true,
+   "temper": {
+    "base": "aloof",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "aloof.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 너머 무심한 옆눈",
+    "en": "she gives the lens a cool sideways look over her shoulder, her face turned three-quarters away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_dam",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_fishing_vest",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "red_cream",
+   "event": "el_np_knot",
+   "time": "dusk",
+   "light": "dappled",
+   "depth": "flat",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "relaxed_wide",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "wrestling_room",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "wk_shearling",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "fluorescent",
+   "hair": "messy_bun",
+   "view": "foreground",
+   "wcol": true
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a bright hair salon — standing",
+    "a garden with a pond in her element's kingdom — pulls the lens cap off a camera",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "a vast fantasy library of towering shelves — standing",
+    "the crest walkway of a hydroelectric dam — standing with one foot up on a step",
+    "a wrestling room — carries a small stoppered glass vial of seawater that shifts from pale violet to sea-green as it is tilted low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "bold"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a bright hair salon — standing",
+    "a garden with a pond in her element's kingdom — pulls the lens cap off a camera",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "a vast fantasy library of towering shelves — standing",
+    "the crest walkway of a hydroelectric dam — standing with one foot up on a step",
+    "a wrestling room — carries a small stoppered glass vial of seawater that shifts from pale violet to sea-green as it is tilted low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "confetti"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "bold"
+   }
+  }
+ ]
+}
