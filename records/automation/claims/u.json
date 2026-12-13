@@ -450,7 +450,33 @@
    "execution": "element-uranium-20261213-7410",
    "status": "working",
    "claimed_at": "2026-12-13T20:55:00Z",
-   "scope": "anime_25d_paint world selection; six candidates per world"
+   "scope": "anime_25d_paint world selection; six candidates per world",
+   "selection": {
+    "status": "awaiting_user_selection",
+    "style": "anime_25d_paint",
+    "worlds": [
+     "fantasy",
+     "steampunk",
+     "mecha"
+    ],
+    "numbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "sheet_library_file_id": "libfile_fde3_f-1f6b3867461c8191924a899127c0d9c8_98b1a6e2ce088191ba8bb0642c227ef6",
+    "preview_library_file_id": "libfile_fde3_f-97b6656d4f948191a71f8efe8b22d117_98b1a6e2ce088191ba8bb0642c227ef6",
+    "checkpoint_library_file_id": "libfile_fde3_f-0a7279a0c140819199294f89266d1cfa_98b1a6e2ce088191ba8bb0642c227ef6",
+    "sheet_local_path": "/workspace/scratch/7410d1f31a17/uranium/uranium-world-sheet.png",
+    "checkpoint_local_path": "/workspace/scratch/7410d1f31a17/uranium/uranium-world-checkpoint.zip",
+    "pack": "/workspace/scratch/7410d1f31a17/uranium/pack",
+    "manifest": "/workspace/scratch/7410d1f31a17/uranium/candidates.json",
+    "generated": 18,
+    "note": "각 세계 번호 선택 후 고른 세계컷을 등록하고 일상컷 생성. 생성 원본 보존, 임의 재생성 금지."
+   }
   }
  ]
 }
