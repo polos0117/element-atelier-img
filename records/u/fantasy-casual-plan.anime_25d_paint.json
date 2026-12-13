@@ -1,0 +1,430 @@
+{
+ "card": "u",
+ "world": "fantasy",
+ "seed": 20261213,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:fairy_tail/leotard · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/shared-git/element-usage-cache/element-atelier-img",
+ "shadeRead": "/workspace/shared-git/element-usage-cache/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "waterpark_slide",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_strappy_criss",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "el_u_dog",
+   "time": "golden",
+   "weather": "summer",
+   "light": "back",
+   "ostyle": {
+    "material": "glossy_swim",
+    "layer": "sheer_robe",
+    "acc": "sunglasses_on_head"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "bold",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "frugal.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "작게 끄덕 · 담담",
+    "en": "she takes it in her stride with a small contented nod, her shoulders settled",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_hoodie_dress",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neon",
+   "shade": "acid_yellow",
+   "time": "lamplight",
+   "hair": "hairband",
+   "light": "top",
+   "turn": "left",
+   "ostyle": {
+    "material": "knit",
+    "wear": "off_shoulder",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "moment": "paint_streak",
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "bold.camera.4+frugal.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 살짝 젖히고 거만한 웃음 · 맹물 한 잔만",
+    "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back; her right hand holds only a plain glass of water",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_3q_high",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_leotard__dance_leotard",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "fairy_tail",
+    "character": "Cana Alberona",
+    "cut": "leotard",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_leotard__dance_leotard",
+     "design": "active.dance_leotard",
+     "ko": "레오타드 + 랩 스커트",
+     "en": "a leotard with a wrap skirt",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "dance_leotard"
+     }
+    }
+   },
+   "event": "trophy_lift",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "edge_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "gt_corset_skirt",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "wind",
+   "time": "night",
+   "weather": "rain",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "material": "vinyl",
+    "wear": "collar_open",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "moto_layby",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "saddle_sit",
+   "use": "",
+   "posture": "ride_seat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_ruched_mini",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "goldfish_scoop",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "fit": "bodycon",
+    "acc": "sunglasses"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_lab",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "veye_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "v_eye",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_mohair",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "sand",
+   "time": "overcast",
+   "hair": "side_tail",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "material": "tweed",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "moment": "crumb_lip",
+   "temper": {
+    "base": "bold",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "the splash pool at the foot of tall twisting water slides — standing",
+    "a kitchen or galley in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — holds a small sealed lead-glass capsule at chest height",
+    "a lay-by on a winding coastal road — seated on the saddle of the parked bike",
+    "a chemistry laboratory with a long worktable of glass flasks — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "work_moment",
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "the splash pool at the foot of tall twisting water slides — standing",
+    "a kitchen or galley in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — holds a small sealed lead-glass capsule at chest height",
+    "a lay-by on a winding coastal road — seated on the saddle of the parked bike",
+    "a chemistry laboratory with a long worktable of glass flasks — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "frugal"
+   }
+  }
+ ]
+}

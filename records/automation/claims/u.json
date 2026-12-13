@@ -452,7 +452,7 @@
    "claimed_at": "2026-12-13T20:55:00Z",
    "scope": "anime_25d_paint world selection; six candidates per world",
    "selection": {
-    "status": "awaiting_user_selection",
+    "status": "selected",
     "style": "anime_25d_paint",
     "worlds": [
      "fantasy",
@@ -475,7 +475,19 @@
     "pack": "/workspace/scratch/7410d1f31a17/uranium/pack",
     "manifest": "/workspace/scratch/7410d1f31a17/uranium/candidates.json",
     "generated": 18,
-    "note": "각 세계 번호 선택 후 고른 세계컷을 등록하고 일상컷 생성. 생성 원본 보존, 임의 재생성 금지."
+    "note": "각 세계 번호 선택 후 고른 세계컷을 등록하고 일상컷 생성. 생성 원본 보존, 임의 재생성 금지.",
+    "chosen": {
+     "fantasy": 3,
+     "steampunk": 3,
+     "mecha": 6
+    },
+    "user_response": "3 3 6"
+   },
+   "generated": {
+    "world": 3,
+    "casual": 27,
+    "status": "prepared_for_publication",
+    "style": "anime_25d_paint"
    }
   }
  ]
