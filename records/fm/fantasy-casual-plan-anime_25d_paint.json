@@ -1,0 +1,427 @@
+{
+ "card": "fm",
+ "world": "fantasy",
+ "seed": 289719743,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:sword_art_online/swim · situ:splash · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_lookback",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_bodychain",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "yarn_tangle",
+   "time": "day_indoor",
+   "hair": "messy_bun",
+   "light": "low_warm",
+   "depth": "deep",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_satin_long_pj",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "el_fm_stars",
+   "weather": "snow",
+   "hair": "hairband",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "acc": "anklet"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "lie",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 · 어깨 뺌",
+    "en": "she has pulled her head and shoulders back away from it, her body drawn in and turned slightly aside",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "waterpark_wave",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_wave",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_swim__sw_scoopback_onepiece",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "sword_art_online",
+    "character": "Asuna",
+    "cut": "swim",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_swim__sw_scoopback_onepiece",
+     "design": "swimwear.sw_scoopback_onepiece",
+     "ko": "등 깊은 원피스",
+     "en": "a scoop-neck one-piece swimsuit with a deep open back and a clean high-cut leg",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "sw_scoopback_onepiece"
+     },
+     "group": "onepiece"
+    }
+   },
+   "situ": "splash",
+   "time": "neon",
+   "view": "foreground",
+   "turn": "right",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_lab",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_print_tee",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_green",
+   "denier": "d40",
+   "time": "fluorescent",
+   "hair": "half_up",
+   "light": "dappled",
+   "spot": "left_third",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "leather",
+    "placement": "contrast_trim"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_grocery",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "gt_glove_veil",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "lamplight",
+   "light": "side",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "acc": "choker"
+   },
+   "moment": "lipstick_fresh",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "wary.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "팔꿈치 붙이고 곁눈질",
+    "en": "she keeps herself pulled in tight with her chin drawn back, eyeing the crowd from the corner of her eye",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "nineties_windbreaker_track",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "lilac_stripe",
+   "event": "filling_squirt",
+   "time": "dawn",
+   "weather": "fog",
+   "hair": "one_side",
+   "light": "two_tone",
+   "turn": "",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "wide_hat",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a Roman marble bath hall — lying on her left side",
+    "a military camp tent or ready room in her element's kingdom — lying on her front",
+    "a water park wave pool — standing balanced on her board",
+    "a chemistry laboratory with a long worktable of glass flasks — standing two rungs up a short step ladder set against the high shelves",
+    "a neighbourhood grocery or convenience store with bright aisles — holds a small black graphite block up beside her face",
+    "a retro-futurist home of rounded chrome appliances and soft panels — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a harbour or ferry landing in her element's kingdom — holds a small soft bright-silver ytterbium bar up beside her face",
+    "a private apartment balcony overlooking the town first-snow lantern fair at evening — the snow lantern countdown she organized has just released a puff of silver confetti early, and she reaches to catch the falling bell cord while the",
+    "a vintage wooden bowling alley between afternoon sessions — she has released a bowling ball precisely on the pendulum beat and watches its unusually straight path with earnest concentration",
+    "an outdoor theatre of tiered seats facing a stage — holds a small soft bright-silver ytterbium bar up beside her face",
+    "the rail of a harbour ferry deck in the wind — standing",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a Roman marble bath hall — lying on her left side",
+    "a military camp tent or ready room in her element's kingdom — lying on her front",
+    "a water park wave pool — standing balanced on her board",
+    "a chemistry laboratory with a long worktable of glass flasks — standing two rungs up a short step ladder set against the high shelves",
+    "a neighbourhood grocery or convenience store with bright aisles — holds a small black graphite block up beside her face",
+    "a retro-futurist home of rounded chrome appliances and soft panels — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "encounter",
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "wary"
+   }
+  }
+ ]
+}
