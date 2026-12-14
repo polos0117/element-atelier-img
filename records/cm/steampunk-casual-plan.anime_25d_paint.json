@@ -1,0 +1,426 @@
+{
+ "card": "cm",
+ "world": "steampunk",
+ "seed": 9614515,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:demon_slayer/festival · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../curium-usage",
+ "shadeRead": "../curium-usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    "curium-pack"
+   ],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback_full",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_nurse_cape_layer",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "el_cm_twotrophies",
+   "time": "fluorescent",
+   "hair": "braid",
+   "light": "low_warm",
+   "spot": "left_third",
+   "depth": "flat",
+   "view": "foreground",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cable_lounge",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d40",
+   "event": "bucket_ambush",
+   "time": "forenoon",
+   "spot": "right_third",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "hair_ribbon"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "태연한 얼굴",
+    "en": "she keeps a perfectly straight face with her shoulders level, as if nothing at all is going on",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_festival__yukata_daily",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "demon_slayer",
+    "character": "Nakime",
+    "cut": "festival",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_festival__yukata_daily",
+     "design": "cosplay.festival.yukata_daily",
+     "ko": "짧은 유카타",
+     "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "traditional",
+      "item": "yukata_daily"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "day_indoor",
+   "light": "top",
+   "depth": "flat",
+   "turn": "left",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_slit_maxi",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "lamplight",
+   "hair": "pinned_up",
+   "light": "side",
+   "depth": "flat",
+   "turn": "right",
+   "moment": "confetti",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "hair_salon",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_yoke_sweater",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "graphite",
+   "denier": "d60",
+   "event": "magic_trick",
+   "time": "dusk",
+   "hair": "twin_tails",
+   "spot": "left_third",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "layer": "cardigan",
+    "acc": "earrings"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_dam",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "horizon",
+   "item": "od_sun_hoodie",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "golden",
+   "hair": "hairband",
+   "light": "dappled",
+   "turn": "right",
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "sport_sunglasses"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small round white smoke detector at chest height",
+    "a small neighborhood planetarium lobby just before the evening show — she catches her breath after running up the long stairs with a tray of ticket envelopes",
+    "a vintage photo booth at a quiet railway concourse in the afternoon — she is sneaking one final pose after the photo booth curtain has begun closing, nudging the curtain open with her shoulder while concealing a tiny paper moustache behind",
+    "a chemistry laboratory with a long worktable of glass flasks — standing",
+    "a long riverside lane under arching cherry blossom trees — holds a small round white smoke detector at chest height",
+    "a sunlit white marble temple — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "a forest path in her element's kingdom — crouching down low",
+    "a kendo hall — standing with her back gently arched and her weight shifted onto one hip",
+    "a garden with a pond in her element's kingdom — reclining on her back",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a small rust-red stone sample in a clear specimen case up beside her face",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "the crest walkway of a hydroelectric dam — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small round white smoke detector at chest height",
+    "a small neighborhood planetarium lobby just before the evening show — she catches her breath after running up the long stairs with a tray of ticket envelopes",
+    "a vintage photo booth at a quiet railway concourse in the afternoon — she is sneaking one final pose after the photo booth curtain has begun closing, nudging the curtain open with her shoulder while concealing a tiny paper moustache behind",
+    "a chemistry laboratory with a long worktable of glass flasks — standing",
+    "a long riverside lane under arching cherry blossom trees — holds a small round white smoke detector at chest height",
+    "a sunlit white marble temple — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "a forest path in her element's kingdom — crouching down low",
+    "a kendo hall — standing with her back gently arched and her weight shifted onto one hip",
+    "a garden with a pond in her element's kingdom — reclining on her back",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a small rust-red stone sample in a clear specimen case up beside her face",
+    "a bright hair salon — standing at a waist-high railing or sill",
+    "the crest walkway of a hydroelectric dam — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   }
+  }
+ ]
+}
