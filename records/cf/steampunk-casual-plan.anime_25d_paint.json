@@ -1,0 +1,397 @@
+{
+ "card": "cf",
+ "world": "steampunk",
+ "seed": 254193764,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:marvel_endgame/faithful · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": true,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "pool_party",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_squareneck_onepiece",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "el_cf_detector",
+   "time": "neon",
+   "light": "side",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "kneel",
+   "temper": {
+    "base": "bold",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_low",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "camisole_wrap",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d60",
+   "event": "qt_first_sip",
+   "time": "golden",
+   "weather": "summer",
+   "light": "back",
+   "spot": "right_third",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "layer": "boyfriend_shirt",
+    "acc": "anklet"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "fiery.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "확 쏠림 · 어깨 내지름",
+    "en": "she has jolted forward toward it, her shoulders thrust ahead and her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "close_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_faithful",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Doctor Doom",
+    "cut": "faithful",
+    "round": 1,
+    "source": "anime"
+   },
+   "situ": "wet",
+   "time": "night",
+   "weather": "night_snow",
+   "light": "side",
+   "depth": "deep",
+   "temper": {
+    "base": "bold",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "balloon_basket",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "nineties_windbreaker_track",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "hair": "braid",
+   "turn": "right",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "tailored"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_eye",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_sideboob_halter",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "leaf",
+   "event": "wet_paint",
+   "time": "night",
+   "hair": "half_up",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "bold",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_control",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dungaree_bandeau",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "qt_cold_cup_cheek",
+   "hair": "one_side",
+   "light": "top",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_scarf",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "bold.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 움츠리고 수줍음",
+    "en": "for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a tiny sealed silver capsule no bigger than a fingertip up beside her face",
+    "A quiet coastal railway excursion car decorated for a museum night — She pauses on the step to let a slow-rolling parade lantern pass outside",
+    "A box seat at an open-air silent-film screening, above a garden courtyard lit by a hand-cranked projector — She holds a folded paper fan near her collar while watching the film throw its flickering light across the terrace",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a tiny sealed silver capsule no bigger than a fingertip up beside her face",
+    "a riverside seating area waiting for festival fireworks — standing at a waist-high railing or sill",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "a rooftop or terrace above the town of her element's kingdom — perched on a ledge or edge",
+    "a rooftop drying terrace with laundry lines overhead — standing",
+    "a rooftop pool party at golden hour — swimming freestyle at an easy pace",
+    "a garden with a pond in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "the wicker basket of a hot-air balloon drifting at sunrise — holds a tiny sealed silver capsule no bigger than a fingertip up beside her face",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — lying on her left side",
+    "a power-plant control room with a curved console of dials — brings a cup to her lips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "bold",
+    "second": "fiery"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a tiny sealed silver capsule no bigger than a fingertip up beside her face",
+    "A quiet coastal railway excursion car decorated for a museum night — She pauses on the step to let a slow-rolling parade lantern pass outside",
+    "A box seat at an open-air silent-film screening, above a garden courtyard lit by a hand-cranked projector — She holds a folded paper fan near her collar while watching the film throw its flickering light across the terrace",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a tiny sealed silver capsule no bigger than a fingertip up beside her face",
+    "a riverside seating area waiting for festival fireworks — standing at a waist-high railing or sill",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "a rooftop or terrace above the town of her element's kingdom — perched on a ledge or edge",
+    "a rooftop drying terrace with laundry lines overhead — standing",
+    "a rooftop pool party at golden hour — swimming freestyle at an easy pace",
+    "a garden with a pond in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "the wicker basket of a hot-air balloon drifting at sunrise — holds a tiny sealed silver capsule no bigger than a fingertip up beside her face",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — lying on her left side",
+    "a power-plant control room with a curved console of dials — brings a cup to her lips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "bold",
+    "second": "fiery"
+   }
+  }
+ ]
+}
