@@ -1,0 +1,402 @@
+{
+ "card": "no",
+ "world": "fantasy",
+ "seed": 20261215363,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:xxxholic/cutout_dress · situ:knot · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9d9c61fda6a8/nobelium/usage",
+ "shadeRead": "/workspace/scratch/9d9c61fda6a8/nobelium/usage",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "street_bike_path",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_ceremonial_instructor_cape_layer",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "el_no_deer",
+   "time": "forenoon",
+   "weather": "autumn",
+   "spot": "right_third",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "다 계획이었다는 듯 가슴 폄",
+    "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "lantern_low",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "hw_gingham_pj",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "dawn",
+   "light": "side",
+   "depth": "deep",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "acc": "anklet"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lookback_raise",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__club_cutout",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "xxxholic",
+    "character": "Ame-Warashi",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   },
+   "event": "hide_peek",
+   "time": "lamplight",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "gymnastics_hall",
+   "ofam": "active",
+   "item": "gym_leotard",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gym_beam_full",
+   "use": "",
+   "posture": "gym_beam",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "sport": true,
+   "event": "sp_gym_wobble",
+   "time": "day_indoor",
+   "hair": "one_side",
+   "light": "top",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "material": "matte_tech",
+    "layer": "waist_tied",
+    "acc": "hair_scarf"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "thumbs_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "thumbs_up",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_tube_cargo",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "knot",
+   "time": "night",
+   "hair": "hat",
+   "light": "side",
+   "spot": "left_third",
+   "turn": "front",
+   "ostyle": {
+    "layer": "shoulders_draped"
+   },
+   "moment": "lipstick_fresh",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_dam",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "bench_fix",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "od_camp_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "dusk",
+   "hair": "twin_tails",
+   "spot": "left_third",
+   "turn": "left",
+   "ostyle": {
+    "material": "w_stitched_suede",
+    "wear": "cuffed",
+    "layer": "vest",
+    "acc": "belt"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a club powder room with a lit mirror and neon on the tiles",
+    "overgrown jungle temple ruins",
+    "a power-plant control room with a curved console of dials",
+    "an editorial photo studio with a seamless backdrop and dramatic lights",
+    "her own room in a house of her element's kingdom",
+    "a hotel suite with a city view and an open suitcase",
+    "the crest walkway of a hydroelectric dam",
+    "a sunny riverside cycle path",
+    "a riverside cycle path with a parked bicycle — standing",
+    "an outdoor bath — holds a small hand lantern low at her side",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — loops the strap of a camera over her head",
+    "a gymnastics hall — balanced on the balance beam in an arabesque",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — standing",
+    "the crest walkway of a hydroelectric dam — holds a small gold medal on a laurel-green ribbon in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "stillness",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a club powder room with a lit mirror and neon on the tiles",
+    "overgrown jungle temple ruins",
+    "a power-plant control room with a curved console of dials",
+    "an editorial photo studio with a seamless backdrop and dramatic lights",
+    "her own room in a house of her element's kingdom",
+    "a hotel suite with a city view and an open suitcase",
+    "the crest walkway of a hydroelectric dam",
+    "a sunny riverside cycle path",
+    "a riverside cycle path with a parked bicycle — standing",
+    "an outdoor bath — holds a small hand lantern low at her side",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — loops the strap of a camera over her head",
+    "a gymnastics hall — balanced on the balance beam in an arabesque",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — standing",
+    "the crest walkway of a hydroelectric dam — holds a small gold medal on a laurel-green ribbon in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  }
+ ]
+}

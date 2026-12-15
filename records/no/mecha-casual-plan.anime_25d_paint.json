@@ -1,0 +1,413 @@
+{
+ "card": "no",
+ "world": "mecha",
+ "seed": 20261215365,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:dragon_ball/sheer_robe · situ:wet · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9d9c61fda6a8/nobelium/usage",
+ "shadeRead": "/workspace/scratch/9d9c61fda6a8/nobelium/usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "ryokan_room",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_raise_3q",
+   "use": "fan_raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_police_leotard",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d40",
+   "time": "golden",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "placement": "piping"
+   },
+   "moment": "bubbles_float",
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_work",
+   "use": "",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_slouch_sweater_dress",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d60",
+   "event": "qt_first_sip",
+   "time": "night",
+   "light": "side",
+   "spot": "left_third",
+   "turn": "",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bravado.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "다 계획이었다는 듯 가슴 폄",
+    "en": "she puffs up her chest and lifts her chin as if it were all part of the plan, her smile a touch too wide",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "dragon_ball",
+    "character": "Goku (gi)",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "event": "el_no_speech",
+   "time": "night",
+   "depth": "deep",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "cycling_skinsuit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "event": "sp_cycle_chain",
+   "time": "fluorescent",
+   "spot": "low_small",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed",
+    "layer": "waist_tied",
+    "acc": "hair_scarf"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 들고 똑바로",
+    "en": "her chin is up and her eyes are steady and direct, her shoulders squared, not a trace of hesitation",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_cloudpavilion",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "stealth_monochrome",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "wet",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "ostyle": {
+    "material": "brocade",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_control",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "wrap_close",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_peplum",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d80",
+   "time": "lamplight",
+   "hair": "tucked",
+   "turn": "front",
+   "ostyle": {
+    "material": "knit",
+    "wear": "collar_open",
+    "layer": "vest"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   },
+   "reaction": {
+    "id": "bold.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 살짝 젖히고 거만한 웃음",
+    "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a club powder room with a lit mirror and neon on the tiles",
+    "overgrown jungle temple ruins",
+    "a power-plant control room with a curved console of dials",
+    "an editorial photo studio with a seamless backdrop and dramatic lights",
+    "her own room in a house of her element's kingdom",
+    "a hotel suite with a city view and an open suitcase",
+    "the crest walkway of a hydroelectric dam",
+    "a sunny riverside cycle path",
+    "a ryokan guest room — lifts a folding fan open to just below her eyes",
+    "a military camp tent or ready room in her element's kingdom — eats from a bowl of hot food set on the table in front of her",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an open pavilion floating above a sea of clouds at sunrise — running mid-stride",
+    "a power-plant control room with a curved console of dials — holds a small gold medal on a laurel-green ribbon in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "challenge",
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "a club powder room with a lit mirror and neon on the tiles",
+    "overgrown jungle temple ruins",
+    "a power-plant control room with a curved console of dials",
+    "an editorial photo studio with a seamless backdrop and dramatic lights",
+    "her own room in a house of her element's kingdom",
+    "a hotel suite with a city view and an open suitcase",
+    "the crest walkway of a hydroelectric dam",
+    "a sunny riverside cycle path",
+    "a ryokan guest room — lifts a folding fan open to just below her eyes",
+    "a military camp tent or ready room in her element's kingdom — eats from a bowl of hot food set on the table in front of her",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "an open pavilion floating above a sea of clouds at sunrise — running mid-stride",
+    "a power-plant control room with a curved console of dials — holds a small gold medal on a laurel-green ribbon in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "bold",
+    "second": "bravado"
+   }
+  }
+ ]
+}
