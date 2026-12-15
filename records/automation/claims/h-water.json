@@ -74,12 +74,12 @@
   {
    "key": "h-water",
    "execution": "element-h-water-8a98",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-15T11:10:00Z",
    "date_kst": "2026-12-15",
    "date_utc": "2026-12-15",
    "style": "anime_25d_paint",
-   "phase": "uploaded_awaiting_registration",
+   "phase": "complete",
    "missing": [
     "h-water_fantasy_anime_25d_paint_f.webp",
     "h-water_steampunk_anime_25d_paint_f.webp",
@@ -87,14 +87,30 @@
    ],
    "world_candidates": 18,
    "library_checkpoint": "libfile_fde3_f-c771713587d481918bdb43565cb3c78c_98b1a6e2ce088191ba8bb0642c227ef6",
-   "note": "Worlds selected; 24 casual and 3 own images plus 3 worlds uploaded. Await automatic registration.",
+   "note": "Selection 5/5/2 complete. Originals retained without exposure-based regeneration; all 30 images and 27 index rows registered.",
    "selection": {
     "fantasy": 5,
     "steampunk": 5,
     "mecha": 2
    },
    "image_commit": "181937a934d54998499f9cb147e6e366aae07c6b",
-   "generated_images": 30
+   "generated_images": 30,
+   "done_at": "2026-12-15T12:34:47.423Z",
+   "done_by": "element-h-water-8a98",
+   "record_commit": "7a01d064a1122ccaf01ca8db18f1b9fc60679411",
+   "code_index_commit": "2d392dd6118df5a9b85fdfdc027c48b7148b0b1d",
+   "registration_commit": "86b0215",
+   "validation": {
+    "worlds": 3,
+    "casual": 24,
+    "own": 3,
+    "index_rows": 27,
+    "remote_images_verified": 30,
+    "thumbnails_verified": 30,
+    "thumbnail_workflow": "success",
+    "registration_workflow": "success",
+    "missing_slots": 0
+   }
   }
  ]
 }
