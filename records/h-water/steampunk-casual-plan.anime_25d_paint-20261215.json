@@ -1,0 +1,411 @@
+{
+ "card": "h-water",
+ "world": "steampunk",
+ "seed": 551216,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:marvel_endgame/crop_set · situ:wind · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/150c2317c3b8/usage-cache",
+ "shadeRead": "/workspace/scratch/150c2317c3b8/usage-cache",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 3186
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "night_rooftop",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_low",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_drape_wrap_long",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "plaid",
+   "event": "lantern_release",
+   "time": "night",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "layer": "sheer_shirt",
+    "acc": "wide_hat",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_eye",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cable_lounge",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "dig_find",
+   "time": "morning",
+   "spot": "right_third",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "kneel",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_crop_set__crop_wrap_skirt",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Venom",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_crop_set__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "situ": "wind",
+   "time": "night",
+   "weather": "rain",
+   "turn": "left",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "drowsy.camera.4+gentle.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "졸린 반웃음 · 고개 어깨에 · 가슴에 손",
+    "en": "she gives the lens a slow, sleepy half-smile, her head resting against her own shoulder; her right hand rests open over her heart",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "pocket_look",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "pocket",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "od_flannel_vest",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "dawn",
+   "light": "back",
+   "spot": "left_third",
+   "turn": "left",
+   "ostyle": {
+    "acc": "bucket_hat"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "drowsy.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖히고 크게 하품",
+    "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her",
+    "expr": "exhausted"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "cycling_skinsuit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "event": "el_h_cloud",
+   "time": "lamplight",
+   "hair": "pinned_up",
+   "light": "low_warm",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 풀림",
+    "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+    "expr": "nostalgic"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "br_boho",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "sunflower",
+   "time": "forenoon",
+   "light": "dappled",
+   "depth": "flat",
+   "ostyle": {
+    "material": "brocade",
+    "placement": "piping"
+   },
+   "wdet": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a small theatre cloakroom after an evening performance, polished wooden turnstile and rows of adult guests coats — while playing the elegant cloakroom concierge for a costume evening she walks through the turnstile, but her decorative",
+    "an autumn harvest fair weighing booth, baskets of walnuts and a small brass balance under striped canvas — one single walnut rolls into the empty balance pan and unexpectedly rings the prize bell; she stops the applauding queue with an",
+    "a club powder room with a lit mirror and neon on the tiles",
+    "overgrown jungle temple ruins",
+    "a power-plant control room with a curved console of dials",
+    "an editorial photo studio with a seamless backdrop and dramatic lights",
+    "her own room in a house of her element's kingdom",
+    "a hotel suite with a city view and an open suitcase",
+    "a city rooftop party under string lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — lying on her left side",
+    "a stage under a painted night sky of crystal stars — standing and leaning her upper body forward toward the camera from the hips",
+    "a hillside wind farm — holds a clear glass of water catching the light at chest height",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "overgrown jungle temple ruins — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a small theatre cloakroom after an evening performance, polished wooden turnstile and rows of adult guests coats — while playing the elegant cloakroom concierge for a costume evening she walks through the turnstile, but her decorative",
+    "an autumn harvest fair weighing booth, baskets of walnuts and a small brass balance under striped canvas — one single walnut rolls into the empty balance pan and unexpectedly rings the prize bell; she stops the applauding queue with an",
+    "a club powder room with a lit mirror and neon on the tiles",
+    "overgrown jungle temple ruins",
+    "a power-plant control room with a curved console of dials",
+    "an editorial photo studio with a seamless backdrop and dramatic lights",
+    "her own room in a house of her element's kingdom",
+    "a hotel suite with a city view and an open suitcase",
+    "a city rooftop party under string lights — standing and leaning her upper body forward toward the camera from the hips",
+    "a forest path in her element's kingdom — lying on her left side",
+    "a stage under a painted night sky of crystal stars — standing and leaning her upper body forward toward the camera from the hips",
+    "a hillside wind farm — holds a clear glass of water catching the light at chest height",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "overgrown jungle temple ruins — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   }
+  }
+ ]
+}

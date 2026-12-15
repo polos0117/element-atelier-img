@@ -1,0 +1,411 @@
+{
+ "card": "h-water",
+ "world": "fantasy",
+ "seed": 551215,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:one_piece/sporty · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/150c2317c3b8/usage-cache",
+ "shadeRead": "/workspace/scratch/150c2317c3b8/usage-cache",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 3186
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "water_infinity",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lounger_drink",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_drape_knot_bikini",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "el_nm_balloons",
+   "time": "night",
+   "hair": "tied",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "sheer_shirt"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_lookback",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_gingham_pj",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "qt_sunbeam_eyes",
+   "light": "back",
+   "depth": "flat",
+   "ostyle": {
+    "placement": "piping"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "camera_shoot",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sporty__sports_bra_leggings",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "one_piece",
+    "character": "Shakuyaku",
+    "cut": "sporty",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sporty__sports_bra_leggings",
+     "design": "active.sports_bra_leggings",
+     "ko": "스포츠 브라 + 레깅스",
+     "en": "a sports bra and high-waisted leggings",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sports_bra_leggings"
+     }
+    }
+   },
+   "time": "lamplight",
+   "light": "low_warm",
+   "depth": "deep",
+   "turn": "right",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "hw2_spider_tailored",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "dawn",
+   "light": "dappled",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "drowsy.face.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "하품 참기 · 눈 질끈",
+    "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_dance",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_clasp",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "knees_together",
+   "gaze": "camera",
+   "item": "cutout_mini",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "fluorescent",
+   "light": "low_warm",
+   "turn": "front",
+   "ostyle": {
+    "material": "lace_trim",
+    "wear": "off_shoulder"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "drowsy.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "반쯤 감긴 눈으로 렌즈",
+    "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_brewery",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_trouser_suit",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d60",
+   "time": "day_indoor",
+   "turn": "front",
+   "ostyle": {
+    "fit": "bodycon",
+    "acc": "pearls"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a small theatre cloakroom after an evening performance, polished wooden turnstile and rows of adult guests coats — while playing the elegant cloakroom concierge for a costume evening she walks through the turnstile, but her decorative",
+    "an autumn harvest fair weighing booth, baskets of walnuts and a small brass balance under striped canvas — one single walnut rolls into the empty balance pan and unexpectedly rings the prize bell; she stops the applauding queue with an",
+    "a club powder room with a lit mirror and neon on the tiles",
+    "overgrown jungle temple ruins",
+    "a power-plant control room with a curved console of dials",
+    "an editorial photo studio with a seamless backdrop and dramatic lights",
+    "her own room in a house of her element's kingdom",
+    "a hotel suite with a city view and an open suitcase",
+    "a rooftop infinity pool with the city skyline behind it — holds a wedge of watermelon out toward the camera",
+    "a military camp tent or ready room in her element's kingdom — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo",
+    "the deck of a tall wooden sailing ship at sea — carries a clear glass of water catching the light low at her side",
+    "a lit dance stage or milonga floor — kneeling on the ground",
+    "a brewery hall of copper kettles — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a small theatre cloakroom after an evening performance, polished wooden turnstile and rows of adult guests coats — while playing the elegant cloakroom concierge for a costume evening she walks through the turnstile, but her decorative",
+    "an autumn harvest fair weighing booth, baskets of walnuts and a small brass balance under striped canvas — one single walnut rolls into the empty balance pan and unexpectedly rings the prize bell; she stops the applauding queue with an",
+    "a club powder room with a lit mirror and neon on the tiles",
+    "overgrown jungle temple ruins",
+    "a power-plant control room with a curved console of dials",
+    "an editorial photo studio with a seamless backdrop and dramatic lights",
+    "her own room in a house of her element's kingdom",
+    "a hotel suite with a city view and an open suitcase",
+    "a rooftop infinity pool with the city skyline behind it — holds a wedge of watermelon out toward the camera",
+    "a military camp tent or ready room in her element's kingdom — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — raises a camera to her eye to take a photo",
+    "the deck of a tall wooden sailing ship at sea — carries a clear glass of water catching the light low at her side",
+    "a lit dance stage or milonga floor — kneeling on the ground",
+    "a brewery hall of copper kettles — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "temper": {
+    "base": "drowsy",
+    "second": "gentle"
+   }
+  }
+ ]
+}
