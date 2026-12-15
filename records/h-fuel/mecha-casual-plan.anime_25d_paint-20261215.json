@@ -1,0 +1,415 @@
+{
+ "card": "h-fuel",
+ "world": "mecha",
+ "seed": 338648018,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:detective_conan/sheer_robe · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/89cffb8008cb/usage-cache",
+ "shadeRead": "/workspace/scratch/89cffb8008cb/usage-cache",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "behind_head_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_couture_cupsculpt",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "qt_breath_cloud",
+   "time": "night",
+   "hair": "one_side",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "choker"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "fiery.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "확 쏠림 · 어깨 내지름",
+    "en": "she has jolted forward toward it, her shoulders thrust ahead and her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_study",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_short_waffle_robe",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "el_h_dew",
+   "time": "noon",
+   "hair": "tied",
+   "light": "low_warm",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "anklet"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "stage_dance",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_lookback",
+   "use": "",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "detective_conan",
+    "character": "Yumi Miyamoto",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "time": "lamplight",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "violin_play",
+   "kind": "both",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_snake_leather_mini",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d80",
+   "situ": "wet",
+   "time": "day_indoor",
+   "hair": "twin_tails",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "water_waterfall",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "pocket_look",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "pocket",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "od_fleece_shorts",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "morning",
+   "hair": "braid",
+   "light": "dappled",
+   "spot": "left_third",
+   "turn": "left",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "fiery.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "돌아서서 손가락으로 따짐",
+    "en": "she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_techwear_shell",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "event": "qt_whisper",
+   "time": "forenoon",
+   "weather": "autumn",
+   "depth": "deep",
+   "view": "glass",
+   "ostyle": {
+    "material": "w_bonded",
+    "fit": "cropped",
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a sheltered rock pool on a quiet northern coast at noon, a warm sunlit rock ledge and clear blue water — She sits grandly on the warm rock ledge after a swim and tilts a tiny brass kaleidoscope toward the sun. Folding one knee draws the",
+    "a cobbled spring flower-parade bridge, a few distant adult spectators, garlands and a small tethered balloon shaped like a laurel wreath — While volunteering to lead the seasonal parade, she gives a huge confident flourish. Her tethered",
+    "an ice palace hall of carved crystal pillars",
+    "a misty enchanted garden of moss",
+    "a kendo hall",
+    "a board-game café",
+    "a kitchen or galley in her element's kingdom",
+    "a hilltop observatory with its dome open to a clear night sky",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — standing",
+    "a study or library in her element's kingdom — holds a cup in both hands",
+    "a lit dance stage or milonga floor — kneeling on one knee",
+    "a circus tent ring under a striped canopy — plays a violin and its bow",
+    "a rocky waterfall pool under green trees — holds a frost-white fuel canister the size of a thermos at chest height",
+    "a perfumer's desk with tiers of small glass bottles — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "work_moment",
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a sheltered rock pool on a quiet northern coast at noon, a warm sunlit rock ledge and clear blue water — She sits grandly on the warm rock ledge after a swim and tilts a tiny brass kaleidoscope toward the sun. Folding one knee draws the",
+    "a cobbled spring flower-parade bridge, a few distant adult spectators, garlands and a small tethered balloon shaped like a laurel wreath — While volunteering to lead the seasonal parade, she gives a huge confident flourish. Her tethered",
+    "an ice palace hall of carved crystal pillars",
+    "a misty enchanted garden of moss",
+    "a kendo hall",
+    "a board-game café",
+    "a kitchen or galley in her element's kingdom",
+    "a hilltop observatory with its dome open to a clear night sky",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — standing",
+    "a study or library in her element's kingdom — holds a cup in both hands",
+    "a lit dance stage or milonga floor — kneeling on one knee",
+    "a circus tent ring under a striped canopy — plays a violin and its bow",
+    "a rocky waterfall pool under green trees — holds a frost-white fuel canister the size of a thermos at chest height",
+    "a perfumer's desk with tiers of small glass bottles — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "fiery",
+    "second": "earnest"
+   }
+  }
+ ]
+}
