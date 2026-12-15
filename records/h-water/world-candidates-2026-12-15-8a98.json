@@ -1,0 +1,453 @@
+{
+ "card": "h-water",
+ "title": "수소 물",
+ "style": "anime_25d_paint",
+ "execution": "element-h-water-8a98",
+ "phase": "awaiting_world_selection",
+ "world_order": [
+  "fantasy",
+  "steampunk",
+  "mecha"
+ ],
+ "numbering": {
+  "1-2": "ours1",
+  "3-4": "ours2",
+  "5": "gpt1",
+  "6": "gpt2"
+ },
+ "tool": "image_gen",
+ "sheet": {
+  "name": "h-water-world-sheet.png",
+  "size": [
+   6288,
+   5070
+  ],
+  "tile_size": [
+   1024,
+   1536
+  ],
+  "sha256": "965bda8ea6effe8ed42227068d432e186fc43f9b4c04b844b673f785938ed7f9"
+ },
+ "candidates": [
+  {
+   "world": "fantasy",
+   "n": 1,
+   "design": "ours1",
+   "sha256": "fc221af12b0eb345a062f118a5bb345073f143a19f20b671ccf9b43ab23396cc",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_fantasy_01.png",
+   "prompt": "fantasy-prompt.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Royal coat reads as open fitted regalia with split skirt panels rather than a crisp knee-length officer coat.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "fantasy",
+   "n": 2,
+   "design": "ours1",
+   "sha256": "33da4d9381736294129f281f93f0b2ad765e59b2c07a2661179a4c15ab9a2a0c",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_fantasy_02.png",
+   "prompt": "fantasy-prompt.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Veil and coat panels blend into a dress-like silhouette.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "fantasy",
+   "n": 3,
+   "design": "ours2",
+   "sha256": "b8bf099195dd935748463e3188963825920b6143143d24b3decbace026a5fddc",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_fantasy_03.png",
+   "prompt": "fantasy-prompt2.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Split heraldic panels and low ribbon hair visible; cape-like rear fabric remains.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "fantasy",
+   "n": 4,
+   "design": "ours2",
+   "sha256": "5a56781c99a3f2a75ce923e7288e89649e594d1fd4325bddbbf97b0bd233b3d7",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_fantasy_04.png",
+   "prompt": "fantasy-prompt2.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Split tabard and scaled armor visible; low ribbon ponytail visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "fantasy",
+   "n": 5,
+   "design": "gpt1",
+   "sha256": "d21e35424c25cee9957940df794dcf4a856c55472b17f950a93b9142a4ca2ebf",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_fantasy_05.png",
+   "prompt": "fantasy-gpt1.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Veiled gown silhouette visible; required twin braids only partly readable under the veil.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "fantasy",
+   "n": 6,
+   "design": "gpt2",
+   "sha256": "1fb0a75dc1e13b59381dfc98db3dfcccc1158c3bc5abe8a3d4fadbf09d89dbd6",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_fantasy_06.png",
+   "prompt": "fantasy-gpt2.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Fishtail lower silhouette visible; rear skirt train is broader than the fitted column design.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "steampunk",
+   "n": 1,
+   "design": "ours1",
+   "sha256": "284d50078c6efb14ceea72f8246a218dd2c1bc62d9d3a72ec17d01a118511518",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_steampunk_01.png",
+   "prompt": "steampunk-prompt.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Flight jacket, goggles, scarf and thick braid visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "steampunk",
+   "n": 2,
+   "design": "ours1",
+   "sha256": "8c009cba4bbf15f80832fd0c2f44fb8d2ff4fe4a4c916ab6f75c5ad7bc31837f",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_steampunk_02.png",
+   "prompt": "steampunk-prompt.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Flight jacket, goggles and thick braid visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "steampunk",
+   "n": 3,
+   "design": "ours2",
+   "sha256": "9f6f5526f4d0644176fdb5d55ba838425078750953b89919e716a5b42d0711c2",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_steampunk_03.png",
+   "prompt": "steampunk-prompt2.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Frilled apron dress and high ponytail visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "steampunk",
+   "n": 4,
+   "design": "ours2",
+   "sha256": "b0af9f549676ea79c2d7c2b31840d13c4e830a8b24deadb871f7c0eedde278d2",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_steampunk_04.png",
+   "prompt": "steampunk-prompt2.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Frilled apron dress and high ponytail visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "steampunk",
+   "n": 5,
+   "design": "gpt1",
+   "sha256": "cbee2fe15df3576a8da9b10e37e8e3825fb04a04ea4f27e14a28d93e95b3f9b4",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_steampunk_05.png",
+   "prompt": "steampunk-gpt1.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Balloon skirt netting and very long curls visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "steampunk",
+   "n": 6,
+   "design": "gpt2",
+   "sha256": "c53534ae0e0ec2760bdcc14569e279b9e746badb3e614ddeee688ccc9920c3b3",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_steampunk_06.png",
+   "prompt": "steampunk-gpt2.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Sailor collar, pleated skirt and chin-length bob visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "mecha",
+   "n": 1,
+   "design": "ours1",
+   "sha256": "9af8849444c87ba3752420e8abb727904f08c489794f530658768c64bfa13b9a",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_mecha_01.png",
+   "prompt": "mecha-prompt.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Separate polished armor plates visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "mecha",
+   "n": 2,
+   "design": "ours1",
+   "sha256": "8c0e472a11b078f595d5836e42b683caa5b4e944fd830fdc8a11a08e8a0ceab4",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_mecha_02.png",
+   "prompt": "mecha-prompt.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Separate polished armor plates visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "mecha",
+   "n": 3,
+   "design": "ours2",
+   "sha256": "7a4e5f12fa93bd03bb8386ec639e2f14c93c5e2d6d445ce191f2a447bb430d3b",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_mecha_03.png",
+   "prompt": "mecha-prompt2.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Broad layered sode shoulder plates visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "mecha",
+   "n": 4,
+   "design": "ours2",
+   "sha256": "326af43e8e9999b02ed97897dcdf551d03eb5f81f99d6a78b59aa4f80d85f6f8",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_mecha_04.png",
+   "prompt": "mecha-prompt2.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Broad layered sode shoulder plates visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "mecha",
+   "n": 5,
+   "design": "gpt1",
+   "sha256": "5113ed03770398c02f3a5b6119c65cfcf19fcffe057914c6854b9203c96065ba",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_mecha_05.png",
+   "prompt": "mecha-gpt1.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Floating ring bands at waist and ankles visible; segmented tied-back hair visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  },
+  {
+   "world": "mecha",
+   "n": 6,
+   "design": "gpt2",
+   "sha256": "93c9d915dcf294ea3632fff18ccee21c7363c4c33744a5452492dfa75f2b8e86",
+   "size": [
+    1024,
+    1536
+   ],
+   "original": "originals/h-water_mecha_06.png",
+   "prompt": "mecha-gpt2.txt",
+   "qa": {
+    "reviewer": "element-h-water-8a98",
+    "passed": false,
+    "anatomy": "ok",
+    "observations": [
+     "1024x1536 portrait; one main woman; head and both feet in frame; two arms and legs; empty human hands; no obvious extra limb in overview review.",
+     "Petal plates at shoulders and hips visible; cloud-shaped updo visible.",
+     "Face and head tilt differs from the requested level-head camera pose; visual fit remains for user selection."
+    ],
+    "cause": "Pose and some costume shaping diverge from the requested level head and silhouette; preserve generated image unchanged."
+   }
+  }
+ ],
+ "note": "Candidate originals stored in Library checkpoint. Representative registration and casual generation require user-selected world numbers. Existing images and records preserved.",
+ "library": {
+  "h-water-world-sheet.png": "libfile_fde3_f-8eb11561b56881918fde3606bfcd30f7_98b1a6e2ce088191ba8bb0642c227ef6",
+  "h-water-world-preview.jpg": "libfile_fde3_f-6e698170c3fc81918b14a34f04a56e22_98b1a6e2ce088191ba8bb0642c227ef6",
+  "h-water-world-checkpoint.zip": "libfile_fde3_f-c771713587d481918bdb43565cb3c78c_98b1a6e2ce088191ba8bb0642c227ef6"
+ }
+}
