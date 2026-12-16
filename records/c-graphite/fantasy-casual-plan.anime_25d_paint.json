@@ -1,0 +1,397 @@
+{
+ "card": "c-graphite",
+ "world": "fantasy",
+ "seed": 955,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:marvel_endgame/idol · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "usage",
+ "shadeRead": "usage",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 8,
+   "mecha": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "evening_hotel",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "down",
+   "item": "lg_leopard_satin_set",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "fluorescent",
+   "hair": "one_side",
+   "light": "side",
+   "depth": "layered",
+   "turn": "right",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "clumsy.face.1",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈 동그랗게 · 입 오",
+    "en": "she has frozen with her eyes wide and her mouth in a startled little 'o', her brows shot up",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_jersey_wrap_lounge",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "qt_sunbeam_eyes",
+   "light": "dappled",
+   "turn": "",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "acc": "hair_ribbon"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_idol__sailor_stage",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Star-Lord",
+    "cut": "idol",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_idol__sailor_stage",
+     "design": "cosplay.idol.sailor_stage",
+     "ko": "크롭 재킷 + 플리츠 미니",
+     "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "collar",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "sailor_stage"
+     }
+    }
+   },
+   "event": "el_c_soot",
+   "time": "day_indoor",
+   "light": "top",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_corset_jeans",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "break_doze",
+   "light": "back",
+   "ostyle": {
+    "acc": "square_glasses"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "drowsy.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "하품 참기 · 눈 질끈",
+    "en": "she is stifling a big yawn, her eyes squeezed shut and watering, her head lolling",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "football_stands",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_pause",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_bow_blouse",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "pattern",
+   "shade": "plaid",
+   "event": "qt_raindrop_nose",
+   "time": "night",
+   "weather": "rain",
+   "light": "side",
+   "spot": "right_third",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "material": "knit",
+    "wear": "collar_open",
+    "pattern": "houndstooth"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "edge_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_desert",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "wind",
+   "time": "night",
+   "spot": "left_third",
+   "turn": "front",
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "belt"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "drowsy.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖히고 크게 하품",
+    "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her",
+    "expr": "exhausted"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a hotel suite with a city view and an open suitcase — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a hydrogen filling station at dusk — standing",
+    "the stands of a football stadium — standing with one foot up on a step",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — holds a graphite pencil and a sketch scrap in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a hotel suite with a city view and an open suitcase — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a hydrogen filling station at dusk — standing",
+    "the stands of a football stadium — standing with one foot up on a step",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — holds a graphite pencil and a sketch scrap in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   }
+  }
+ ]
+}

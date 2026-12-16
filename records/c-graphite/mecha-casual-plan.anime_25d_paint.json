@@ -1,0 +1,387 @@
+{
+ "card": "c-graphite",
+ "world": "mecha",
+ "seed": 957,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:konosuba/crop_set · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "usage",
+ "shadeRead": "usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "bouquet_both",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_jewel_bodychain",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "night",
+   "light": "side",
+   "turn": "left",
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "drowsy.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖히고 크게 하품",
+    "en": "she slouches with her head tipped back and her mouth open in a wide yawn while the bustle goes on around her",
+    "expr": "exhausted"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_room",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_satin_long_pj",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "cobalt_lemon",
+   "event": "fam_hw_window_heart",
+   "time": "lamplight",
+   "light": "low_warm",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "clumsy.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "휘청 · 어깨 기울어짐",
+    "en": "she has lurched off balance, her shoulders tipped sharply to one side",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "cinema_lobby",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_crop_set__pt_sparkle_two",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "konosuba",
+    "character": "Wiz",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_crop_set__pt_sparkle_two",
+     "design": "party.pt_sparkle_two",
+     "ko": "반짝이 크롭 투피스",
+     "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+     "features": [
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_sparkle_two"
+     }
+    }
+   },
+   "event": "el_c_portrait",
+   "time": "fluorescent",
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_refinery",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "dt_wrap_crop",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "fit": "tailored"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "drowsy.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈꺼풀 무겁게 · 고개 기울어짐",
+    "en": "her eyelids hang heavy and half closed, her head tipped lazily to one side and her shoulders loose",
+    "expr": "heavy_lidded"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_station",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "cup_hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "gt_tailcoat",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "situ": "strap",
+   "time": "day_indoor",
+   "light": "top",
+   "spot": "low_small",
+   "turn": "left",
+   "ostyle": {
+    "material": "lace_trim"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "clumsy.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "돌다가 손에서 미끄러짐",
+    "en": "something small is slipping out of her left hand as she turns, her eyes going wide",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_skygarden",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_mountain",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "amethyst",
+   "event": "qt_firefly",
+   "light": "back",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "layer": "vest",
+    "acc": "earrings",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a night river covered with floating paper lanterns — holds a small bouquet in both hands at her waist",
+    "her own room in a house of her element's kingdom — spinning on the spot mid-turn",
+    "a cinema lobby with a popcorn counter — standing",
+    "a refinery yard of silver storage tanks — holds a graphite pencil and a sketch scrap at chest height",
+    "a city station platform or the inside of a commuter train — holds a cup at chest height",
+    "a floating sky garden of hanging vines and flowering terraces above the clouds — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a night river covered with floating paper lanterns — holds a small bouquet in both hands at her waist",
+    "her own room in a house of her element's kingdom — spinning on the spot mid-turn",
+    "a cinema lobby with a popcorn counter — standing",
+    "a refinery yard of silver storage tanks — holds a graphite pencil and a sketch scrap at chest height",
+    "a city station platform or the inside of a commuter train — holds a cup at chest height",
+    "a floating sky garden of hanging vines and flowering terraces above the clouds — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "drowsy",
+    "second": "clumsy"
+   }
+  }
+ ]
+}
