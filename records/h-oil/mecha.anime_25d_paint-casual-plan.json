@@ -1,0 +1,393 @@
+{
+ "card": "h-oil",
+ "world": "mecha",
+ "seed": 379625459,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:marvel_endgame/bunny · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "usage",
+ "shadeRead": "usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [
+    "../9e5996f65116/h-star-work",
+    "."
+   ],
+   "cuts": 2205
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "spa_cedar",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "satin_teddy",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "cobalt",
+   "event": "el_h_cloud",
+   "time": "overcast",
+   "depth": "flat",
+   "view": "glass",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sip_close",
+   "use": "sunhat_peek",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_house_kaftan",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "weather": "rain",
+   "turn": "right",
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bunny__bunny",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Dazzler",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__bunny",
+     "design": "roleplay.bunny",
+     "ko": "바니 코스튬",
+     "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_ears",
+      "act_stage",
+      "act_tail",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "roleplay",
+      "item": "bunny"
+     }
+    }
+   },
+   "event": "wear_stage_inear",
+   "time": "day_indoor",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "gentle.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "상대에게 작게 끄덕",
+    "en": "she gives the other side a small encouraging nod, her shoulders easy and her head tilted",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_side_low",
+   "use": "compass_hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "sw_harness_shirt",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "situ": "wind",
+   "kind": "hold",
+   "time": "noon",
+   "hair": "half_up",
+   "light": "side",
+   "spot": "left_third",
+   "turn": "left",
+   "ostyle": {
+    "material": "w_ripstop",
+    "fit": "cropped",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "stage_wedding",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "table_lean_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "hw2_wolf_sculpt",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "morning",
+   "weather": "spring",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "shy"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_mountain",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d60",
+   "event": "wear_camp_boot_stone",
+   "time": "night",
+   "light": "top",
+   "depth": "layered",
+   "turn": "",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "gentle",
+    "second": "shy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a cedar-wood tub by the window of a mountain inn — standing",
+    "a military camp tent or ready room in her element's kingdom — tips up the front brim of a wide-brimmed straw sun hat on her head with one fingertip to look out from under it",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "a hillside wind farm — holds a brass compass flat in her palm at chest height",
+    "a bridal room — holds a small glass gas burner in both hands in front of her",
+    "a night observatory under an open dome — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "temper": {
+    "base": "gentle",
+    "second": "shy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a cedar-wood tub by the window of a mountain inn — standing",
+    "a military camp tent or ready room in her element's kingdom — tips up the front brim of a wide-brimmed straw sun hat on her head with one fingertip to look out from under it",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "a hillside wind farm — holds a brass compass flat in her palm at chest height",
+    "a bridal room — holds a small glass gas burner in both hands in front of her",
+    "a night observatory under an open dome — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "gentle",
+    "second": "shy"
+   }
+  }
+ ]
+}
