@@ -1,0 +1,421 @@
+{
+ "card": "c-steel",
+ "world": "mecha",
+ "seed": 20261216514,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:one_piece/sheer_robe · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "usage",
+ "shadeRead": "usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cabin_crew_retro",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "el_c_squeeze",
+   "time": "day_indoor",
+   "light": "top",
+   "depth": "deep",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_gingham_pj",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "leaf_jump",
+   "time": "forenoon",
+   "light": "dappled",
+   "spot": "left_third",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "pc_bang",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "handheld_play",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_feather_robe",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "one_piece",
+    "character": "Buggy",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "lamplight",
+   "light": "side",
+   "spot": "right_third",
+   "turn": "right",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "소란에 등 반쯤 · 고개 돌림",
+    "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "chair_cross_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "at_prop",
+   "item": "floating_panel",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "day_indoor",
+   "light": "low_warm",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "material": "w_bonded",
+    "acc": "hair_ribbon"
+   },
+   "moment": "confetti",
+   "wcol": true,
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "턱 꽉 · 어깨 버팀",
+    "en": "her jaw is set and her shoulders braced, holding her place in the crowd",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "football_stands",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_skate_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "wear_board_kick",
+   "time": "dusk",
+   "hair": "half_up",
+   "spot": "low_small",
+   "depth": "deep",
+   "view": "foreground",
+   "ostyle": {
+    "fit": "relaxed_wide"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sorceress_robe",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "graphite",
+   "event": "site_gauges_green",
+   "light": "back",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a futuristic spa of white curves and soft light — perched on a ledge or edge",
+    "a rooftop or terrace above the town of her element's kingdom — standing on one leg",
+    "a PC-bang gaming booth — plays on a handheld game console",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a lump of glowing charcoal held in iron tongs at chest height",
+    "the stands of a football stadium — standing",
+    "a hydrogen filling station at dusk — tears a finished page out of a notebook"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a futuristic spa of white curves and soft light — perched on a ledge or edge",
+    "a rooftop or terrace above the town of her element's kingdom — standing on one leg",
+    "a PC-bang gaming booth — plays on a handheld game console",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a lump of glowing charcoal held in iron tongs at chest height",
+    "the stands of a football stadium — standing",
+    "a hydrogen filling station at dusk — tears a finished page out of a notebook"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
