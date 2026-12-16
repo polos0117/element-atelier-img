@@ -1,23 +1,301 @@
 {
  "card": "h-water-rain",
  "world": "mecha",
- "seed": 468715800,
+ "seed": 20261219,
  "tree": 2,
- "style": "game_keyart",
- "required": "nation",
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:marvel_endgame/backless · situ:sheer_light · ofree · gfree:lingerie+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a034912b070c/usage",
+ "shadeRead": "/workspace/scratch/a034912b070c/usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_one_sleeve_surf",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "dance_pull",
+   "time": "day_indoor",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
    "era": "nation",
-   "place": "nation_room",
-   "ofam": "bath",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cable_lounge",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d80",
+   "event": "el_h_dew",
+   "time": "noon",
+   "weather": "autumn",
+   "ostyle": {
+    "fit": "oversized"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "sulky.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 입 삐죽",
+    "en": "her cheeks are puffed and her lower lip pushed out in a pout, even in the middle of it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_carousel",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_backless__satin_bodycon",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Professor X",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__satin_bodycon",
+     "design": "cosplay.backless.satin_bodycon",
+     "ko": "등 파인 새틴 홀터 미니",
+     "en": "a fitted satin halter mini dress open at the back down to the waist",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "situ": "sheer_light",
+   "time": "dawn",
+   "light": "back",
+   "depth": "flat",
+   "turn": "left",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "aloof.camera.4+sulky.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번 · 소매 꾹 당김 · 볼 부풂",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored; her left hand tugs her sleeve down hard over her knuckles, her cheeks puffed out",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "basketball_jersey",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "denier": "d40",
+   "event": "wear_ball_foot_stop",
+   "hair": "tied",
+   "light": "dappled",
+   "spot": "right_third",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "layer": "waist_tied",
+    "acc": "sport_sunglasses",
+    "pattern": "gradient"
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "aloof.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 비낀 채 고개만 반쯤",
+    "en": "her body stays turned three-quarters away, shoulders loose, only her head half turned",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "evening_gala",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "table_lean_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "br_tea_length",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "lamplight",
+   "turn": "left",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_jungle_ruins",
+   "ofam": "retro",
    "treeV": 2,
    "prop": "",
    "preset": "hair_close",
@@ -28,131 +306,115 @@
    "body": "side",
    "head": "with_body",
    "camera": "eye",
-   "right": "hair_tuck",
-   "left": "out",
-   "legs": "",
-   "gaze": "down",
-   "item": "towel_wrap",
-   "expr": "cold_smile",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 2,
-   "era": "now",
-   "place": "home_balcony",
-   "ofam": "traditional",
-   "treeV": 2,
-   "prop": "",
-   "preset": "crossed_wall",
-   "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
-   "frame": "chest_up",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "arms_crossed",
-   "left": "arms_crossed",
-   "legs": "",
-   "gaze": "camera",
-   "item": "hanbok_formal",
-   "expr": "confident",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 3,
-   "era": "site",
-   "place": "site_furnace",
-   "ofam": "evening",
-   "treeV": 2,
-   "prop": "",
-   "preset": "rail_lookback",
-   "use": "",
-   "posture": "lean_rail",
-   "support": "none",
-   "frame": "environmental",
-   "body": "rear_3q",
-   "head": "over_shoulder",
-   "camera": "eye",
-   "right": "rail",
-   "left": "hair_tuck",
-   "legs": "contrapposto",
-   "gaze": "camera",
-   "item": "high_slit_gown",
-   "expr": "mischievous",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 4,
-   "era": "fantasy",
-   "place": "fx_ballroom",
-   "ofam": "retro",
-   "treeV": 2,
-   "prop": "0",
-   "preset": "counter_work",
-   "use": "sig_both",
-   "kind": "both",
-   "posture": "lean_counter",
-   "support": "none",
-   "frame": "waist_up",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "prop",
+   "right": "",
+   "left": "",
    "legs": "",
    "gaze": "",
-   "item": "nineties_windbreaker_track",
-   "expr": "nostalgic",
+   "item": "deco_gown",
+   "expr": "soft_smile",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "green_ivory",
+   "event": "fx_moth_finger",
+   "time": "forenoon",
+   "turn": "",
+   "ostyle": {
+    "fit": "tailored",
+    "pattern": "dot"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "sulky.face.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "볼 부풂 · 입 삐죽",
+    "en": "her cheeks are puffed out and her lower lip pushed into a pout, her eyes sliding away",
+    "expr": "unimpressed"
+   }
   },
   {
-   "n": 5,
-   "era": "site",
-   "place": "site_refinery",
-   "ofam": "homewear",
+   "n": 7,
    "treeV": 2,
-   "prop": "",
-   "preset": "squat_prop",
-   "use": "bottle_hold",
-   "posture": "squat",
-   "support": "none",
-   "frame": "full_body",
-   "body": "front",
-   "head": "tilt",
-   "camera": "high",
-   "right": "prop",
-   "left": "lap",
-   "legs": "squat_heels",
-   "gaze": "at_prop",
-   "item": "light_slip",
-   "expr": "sleepy",
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a fashion runway under white spotlights — spinning on the spot mid-turn",
+    "a military camp tent or ready room in her element's kingdom — running mid-stride",
+    "an amusement-park carousel at rest — standing at a waist-high railing or sill",
+    "a hydrogen filling station at dusk — caught at the top of a joyful jump",
+    "a candlelit gala dinner hall — holds rain itself in both hands in front of her",
+    "overgrown jungle temple ruins — standing"
+   ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a fashion runway under white spotlights — spinning on the spot mid-turn",
+    "a military camp tent or ready room in her element's kingdom — running mid-stride",
+    "an amusement-park carousel at rest — standing at a waist-high railing or sill",
+    "a hydrogen filling station at dusk — caught at the top of a joyful jump",
+    "a candlelit gala dinner hall — holds rain itself in both hands in front of her",
+    "overgrown jungle temple ruins — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   }
   }
  ]
 }

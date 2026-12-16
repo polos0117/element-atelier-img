@@ -1,158 +1,421 @@
 {
  "card": "h-water-rain",
  "world": "steampunk",
- "seed": 468715347,
+ "seed": 20261218,
  "tree": 2,
- "style": "game_keyart",
- "required": "nation",
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:dc_justice_league/bunny · situ:wet · ofree · gfree:roleplay+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a034912b070c/usage",
+ "shadeRead": "/workspace/scratch/a034912b070c/usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
-   "era": "nation",
-   "place": "nation_room",
-   "ofam": "bath",
-   "treeV": 2,
-   "prop": "",
-   "preset": "hip_contra",
-   "use": "",
-   "posture": "stand",
-   "support": "none",
-   "frame": "three_quarter",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "hip",
-   "left": "hair_tuck",
-   "legs": "contrapposto",
-   "gaze": "camera",
-   "item": "robe_over_swim",
-   "expr": "cold_smile",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 2,
-   "era": "site",
-   "place": "site_hydrogen",
+   "era": "now",
+   "place": "travel_trail",
    "ofam": "swimwear",
    "treeV": 2,
-   "prop": "0",
-   "preset": "counter_work",
-   "use": "sig_both",
-   "kind": "both",
-   "posture": "lean_counter",
-   "support": "none",
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
    "frame": "waist_up",
    "body": "front_3q",
-   "head": "with_body",
+   "head": "tilt",
    "camera": "eye",
-   "right": "prop",
-   "left": "prop",
+   "right": "",
+   "left": "",
    "legs": "",
    "gaze": "",
-   "item": "highleg_onepiece",
-   "expr": "determined",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 3,
-   "era": "fantasy",
-   "place": "fx_starstage",
-   "ofam": "subculture",
-   "treeV": 2,
-   "prop": "",
-   "preset": "hair_close",
-   "use": "",
-   "posture": "stand",
-   "support": "none",
-   "frame": "face_close",
-   "body": "side",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "hair_tuck",
-   "left": "out",
-   "legs": "",
-   "gaze": "down",
-   "item": "visual_kei",
-   "expr": "provocative",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 4,
-   "era": "now",
-   "place": "library_reading",
-   "ofam": "traditional",
-   "treeV": 2,
-   "prop": "",
-   "preset": "lookback_raise",
-   "use": "cup_sip",
-   "posture": "stand",
-   "support": "none",
-   "frame": "chest_up",
-   "body": "side",
-   "head": "over_shoulder",
-   "camera": "eye",
-   "right": "prop",
-   "left": "out",
-   "legs": "",
-   "gaze": "camera",
-   "item": "qipao_daily",
+   "item": "sw_hw_buckle",
    "expr": "calm",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "blossom_branch",
+   "time": "golden",
+   "hair": "pinned_up",
+   "light": "back",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "fit": "high_waist",
+    "acc": "sunglasses_on_head"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "sulky.ev.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 입 삐죽",
+    "en": "her cheeks are puffed and her lower lip pushed out in a pout, even in the middle of it",
+    "expr": "unimpressed"
+   }
   },
   {
-   "n": 5,
-   "era": "now",
-   "place": "spa_jjimjil",
-   "ofam": "lingerie",
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "lie_side_full",
+   "preset": "edge_rear",
    "use": "",
-   "posture": "lie_side",
-   "support": "side_floor",
-   "frame": "full_body",
-   "body": "front",
-   "head": "tilt",
-   "camera": "high",
-   "right": "behind_head",
-   "left": "floor_brace",
-   "legs": "legs_bent_side",
-   "gaze": "camera",
-   "item": "open_shirt_lingerie",
-   "expr": "wistful",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "dangle_far",
+   "gaze": "horizon",
+   "item": "hw_jersey_wrap_lounge",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "earth",
+   "shade": "burgundy",
+   "denier": "d60",
+   "time": "overcast",
+   "weather": "fog",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "ostyle": {
+    "wear": "wrap_side",
+    "layer": "sheer_shirt",
+    "acc": "bangles",
+    "pattern": "floral"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "sulky.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "소매 꾹 · 볼 부풂 · 눈 돌림",
+    "en": "she tugs her sleeve down hard over her knuckles with her right hand, her cheeks puffed and her eyes sliding away from the crowd",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bunny__backless_bunny",
+   "expr": "amused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Huntress (Helena Bertinelli)",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__backless_bunny",
+     "design": "cosplay.bunny.backless_bunny",
+     "ko": "오픈백 바니",
+     "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "legwear",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "el_h_cloud",
+   "time": "day_indoor",
+   "light": "top",
+   "spot": "left_third",
+   "view": "foreground",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "aloof.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆눈질 한 번 · 입 그대로",
+    "en": "she gives it one flat sideways glance from the corner of her eye, her chin level and her mouth unmoved",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "evening_penthouse",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "",
+   "item": "dr_spiral",
+   "expr": "pout_kiss",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "time": "night",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "bench_sit",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "prop",
+   "left": "lap",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "painter_dungaree",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "forenoon",
+   "spot": "low_small",
+   "turn": "left",
+   "ostyle": {
+    "material": "washed_denim",
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "reach_shelf",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_desert",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "wear_explore_goggles",
+   "time": "lamplight",
+   "hair": "tucked",
+   "spot": "right_third",
+   "turn": "",
+   "ostyle": {
+    "wear": "half_tuck",
+    "acc": "belt"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a forest trail junction with a wooden marker — perched on a ledge or edge",
+    "an outdoor bath — perched on a ledge or edge",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "a penthouse window wall over the city at night — standing",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a forest trail junction with a wooden marker — perched on a ledge or edge",
+    "an outdoor bath — perched on a ledge or edge",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "a penthouse window wall over the city at night — standing",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   }
   }
  ]
 }

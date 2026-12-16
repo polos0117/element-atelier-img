@@ -1,158 +1,401 @@
 {
  "card": "h-water-rain",
  "world": "fantasy",
- "seed": 468713732,
+ "seed": 20261217,
  "tree": 2,
- "style": "game_keyart",
- "required": "nation",
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:demon_slayer/bodysuit · situ:strap · ofree · gfree:lingerie+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a034912b070c/usage",
+ "shadeRead": "/workspace/scratch/a034912b070c/usage",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
-   "era": "nation",
-   "place": "nation_inn",
-   "ofam": "homewear",
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "swimwear",
    "treeV": 2,
    "prop": "",
-   "preset": "wall_hair",
+   "preset": "pin_strap",
    "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
+   "posture": "stand_arch",
+   "support": "none",
    "frame": "waist_up",
    "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "hair_tuck",
-   "left": "out",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "screen_left",
-   "item": "bralette_cardigan",
-   "expr": "confident",
+   "gaze": "",
+   "item": "oring_bikini",
+   "expr": "soft_smile",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "surprise_party",
+   "time": "golden",
+   "weather": "autumn",
+   "light": "two_tone",
+   "turn": "",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 2,
-   "era": "now",
-   "place": "night_bar",
-   "ofam": "costume",
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "hip_contra",
+   "preset": "stand_use",
    "use": "",
    "posture": "stand",
    "support": "none",
-   "frame": "three_quarter",
-   "body": "front_3q",
+   "frame": "environmental",
+   "body": "side",
    "head": "with_body",
    "camera": "eye",
-   "right": "hip",
-   "left": "hair_tuck",
-   "legs": "contrapposto",
-   "gaze": "camera",
-   "item": "flamenco",
-   "expr": "wistful",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_gingham_pj",
+   "expr": "surprised",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "3:2",
+   "unlocked": [],
+   "kind": "both",
+   "event": "el_obj_rain_circle",
+   "time": "overcast",
+   "weather": "rain",
+   "turn": "",
+   "ostyle": {
+    "material": "w_handspun",
+    "fit": "oversized",
+    "layer": "sheer_shirt",
+    "acc": "anklet"
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "aloof.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개만 돌림 · 몸은 비낀 채",
+    "en": "she turns only her head toward it, her body still angled away and her shoulders loose",
+    "expr": "pensive"
+   }
   },
   {
    "n": 3,
    "era": "fantasy",
-   "place": "fx_castle",
-   "ofam": "editorial",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
    "treeV": 2,
    "prop": "",
-   "preset": "rail_lookback",
+   "preset": "curtsy_full",
    "use": "",
-   "posture": "lean_rail",
+   "posture": "curtsy",
    "support": "none",
-   "frame": "environmental",
-   "body": "rear_3q",
-   "head": "over_shoulder",
-   "camera": "eye",
-   "right": "rail",
-   "left": "hair_tuck",
-   "legs": "contrapposto",
-   "gaze": "camera",
-   "item": "kinetic_layer",
-   "expr": "confident",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 4,
-   "era": "site",
-   "place": "site_saltpan",
-   "ofam": "active",
-   "treeV": 2,
-   "prop": "0",
-   "preset": "wrap_close",
-   "use": "sig_both",
-   "kind": "both",
-   "posture": "stand",
-   "support": "none",
-   "frame": "chest_up",
+   "frame": "full_body",
    "body": "front",
    "head": "tilt",
    "camera": "eye",
-   "right": "prop",
-   "left": "prop",
+   "right": "skirt_spread",
+   "left": "skirt_spread",
    "legs": "",
    "gaze": "camera",
-   "item": "archery_top",
-   "expr": "gentle",
+   "item": "gc_bodysuit__lg_harness_body",
+   "expr": "heavy_lidded",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "cosplay": {
+    "game": "demon_slayer",
+    "character": "Gyomei Himejima",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bodysuit__lg_harness_body",
+     "design": "lingerie.lg_harness_body",
+     "ko": "하네스 보디수트",
+     "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_harness_body"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "night",
+   "weather": "night_snow",
+   "light": "side",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "front",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "aloof.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 겨우 한 번",
+    "en": "she barely glances at the lens, her chin level and her face carefully bored",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "sup_cove",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "paddle_kneel_full",
+   "use": "",
+   "posture": "board_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ranch_vest",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "neutral",
+   "shade": "oatmeal",
+   "event": "wear_lasso_coil",
+   "time": "noon",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "straw_hat"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   },
+   "reaction": {
+    "id": "aloof.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 비낀 채 고개만 반쯤",
+    "en": "her body stays turned three-quarters away, shoulders loose, only her head half turned",
+    "expr": "unimpressed"
+   }
   },
   {
    "n": 5,
-   "era": "now",
-   "place": "water_resort",
-   "ofam": "lingerie",
+   "era": "fantasy",
+   "place": "fx_observatory",
+   "ofam": "resort",
    "treeV": 2,
    "prop": "",
-   "preset": "tiptoe_wave",
+   "preset": "rail_rear",
    "use": "",
-   "posture": "stand",
+   "posture": "lean_rail",
    "support": "none",
-   "frame": "full_body",
-   "body": "side",
+   "frame": "three_quarter",
+   "body": "back",
    "head": "with_body",
-   "camera": "low",
-   "right": "wave",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "rs_tiered_maxi",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "lamplight",
+   "light": "top",
+   "depth": "flat",
+   "ostyle": {
+    "fit": "high_waist"
+   },
+   "wcol": true,
+   "wdet": true
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_refinery",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
    "left": "down",
-   "legs": "tiptoe",
-   "gaze": "camera",
-   "item": "sari_blouse_set",
-   "expr": "curious",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "cybergoth",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "hair": "one_side",
+   "light": "dappled",
+   "spot": "low_small",
+   "ostyle": {
+    "material": "washed_denim",
+    "acc": "bucket_hat"
+   },
+   "wcol": true,
+   "wdet": true
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a cosy attic bedroom under a sloped ceiling — standing with her back gently arched and her weight shifted onto one hip",
+    "a garden with a pond in her element's kingdom — reels in a fishing rod",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a glassy turquoise cove in the morning — kneeling on her paddleboard on calm water",
+    "a night observatory under an open dome — standing at a waist-high railing or sill",
+    "a refinery yard of silver storage tanks — carries rain itself low at her side"
+   ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "evkind": "seasonal",
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a cosy attic bedroom under a sloped ceiling — standing with her back gently arched and her weight shifted onto one hip",
+    "a garden with a pond in her element's kingdom — reels in a fishing rod",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a glassy turquoise cove in the morning — kneeling on her paddleboard on calm water",
+    "a night observatory under an open dome — standing at a waist-high railing or sill",
+    "a refinery yard of silver storage tanks — carries rain itself low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "sulky"
+   }
   }
  ]
 }
