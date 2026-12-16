@@ -1,0 +1,420 @@
+{
+ "card": "h-water-bottle",
+ "world": "mecha",
+ "seed": 423239924,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:claymore/crop_set · situ:wet · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a034912b070c/usage",
+ "shadeRead": "/workspace/scratch/a034912b070c/usage",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "race_model",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "event": "snowball_ambush",
+   "time": "dawn",
+   "light": "dappled",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "calm.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "태연한 얼굴",
+    "en": "she keeps a perfectly straight face with her shoulders level, as if nothing at all is going on",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_study",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "towel_wrap",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "overcast",
+   "weather": "snow",
+   "hair": "messy_bun",
+   "light": "two_tone",
+   "depth": "flat",
+   "turn": "right",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "hair_ribbon"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "photo_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_crop_set__pt_sparkle_two",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "claymore",
+    "character": "Teresa",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_crop_set__pt_sparkle_two",
+     "design": "party.pt_sparkle_two",
+     "ko": "반짝이 크롭 투피스",
+     "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+     "features": [
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_sparkle_two"
+     }
+    }
+   },
+   "event": "stopped_working.camera",
+   "time": "day_indoor",
+   "light": "top",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_lookback",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
+   "gaze": "camera",
+   "item": "ad_jungle",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "lamplight",
+   "light": "low_warm",
+   "depth": "deep",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_window",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "window",
+   "item": "rs_linen_set",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "kelly",
+   "time": "night",
+   "weather": "night_snow",
+   "light": "side",
+   "spot": "left_third",
+   "turn": "right",
+   "ostyle": {
+    "acc": "shell_necklace",
+    "pattern": "gradient"
+   },
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "calm.stranger.2+tidy.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개만 돌려 소란을 봄 · 옷 주름 펴기",
+    "en": "she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried; her left hand smooths a crease out of her clothes",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "car_wash_home",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vehicle_lean_far",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_bat_bodysuit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d80",
+   "event": "el_h_bus",
+   "time": "forenoon",
+   "hair": "tucked",
+   "light": "back",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a hillside wind farm — standing",
+    "a study or library in her element's kingdom — kneeling upright on a soft surface",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — standing and leaning her upper body forward toward the camera from the hips",
+    "an ice palace hall of carved crystal pillars — carries a clear glass bottle of pure drinking water",
+    "an old stone chapel lit by candles — standing",
+    "a sunny driveway outside a house — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a hillside wind farm — standing",
+    "a study or library in her element's kingdom — kneeling upright on a soft surface",
+    "a photo studio with a seamless paper backdrop sweeping onto the floor — standing and leaning her upper body forward toward the camera from the hips",
+    "an ice palace hall of carved crystal pillars — carries a clear glass bottle of pure drinking water",
+    "an old stone chapel lit by candles — standing",
+    "a sunny driveway outside a house — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "tidy"
+   }
+  }
+ ]
+}
