@@ -70,7 +70,7 @@
   {
    "key": "c-steel",
    "execution": "c-steel-a03491",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-16T06:57:38.467Z",
    "date_kst": "2026-12-16",
    "date_utc": "2026-12-16",
@@ -79,7 +79,7 @@
     "c-steel_steampunk_anime_25d_paint_f.webp",
     "c-steel_mecha_anime_25d_paint_f.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "complete",
    "world_candidates": 18,
    "world_order": [
     "fantasy",
@@ -87,7 +87,34 @@
     "mecha"
    ],
    "sheet_library_file_id": "libfile_fde3_f-bf1dcbf3bce4819194ec2298c0ac6beb_98b1a6e2ce088191ba8bb0642c227ef6",
-   "checkpoint_library_file_id": "libfile_fde3_f-bf32c36cc1e0819185caedc38314e3d2_98b1a6e2ce088191ba8bb0642c227ef6"
+   "checkpoint_library_file_id": "libfile_fde3_f-bf32c36cc1e0819185caedc38314e3d2_98b1a6e2ce088191ba8bb0642c227ef6",
+   "done_at": "2026-12-16T11:23:53.359Z",
+   "done_by": "c-steel-a03491",
+   "selection": {
+    "fantasy": 5,
+    "steampunk": 1,
+    "mecha": 2
+   },
+   "generated": {
+    "world": 3,
+    "casual": 27,
+    "total": 30
+   },
+   "commits": {
+    "images": "9beff9650963ac8d3c678be9110a8eb8b08e4a16",
+    "records": "f455c08912e69dec3027821cd4e983d1ad3c7e4b",
+    "registration": "6d496f3841740e263ab56194cb0feed29505a466",
+    "completion_log": "0c9f248d2e10cb772018b7edadd7130f9e0e7780"
+   },
+   "validation": {
+    "registry_images": 30,
+    "casual_index_rows": 27,
+    "thumbnails": 30,
+    "thumbnail_workflow": "success",
+    "registration_workflow": "success"
+   },
+   "complete_sheet_library_file_id": "libfile_fde3_f-12f2b324cb548191bef91b83af0e6d99_98b1a6e2ce088191ba8bb0642c227ef6",
+   "complete_originals_library_file_id": "libfile_fde3_f-00bae242179c8191abc7b80142676914_98b1a6e2ce088191ba8bb0642c227ef6"
   }
  ]
 }
