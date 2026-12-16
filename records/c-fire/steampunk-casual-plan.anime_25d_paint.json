@@ -1,0 +1,406 @@
+{
+ "card": "c-fire",
+ "world": "steampunk",
+ "seed": 456730160,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:marvel_endgame/backless · situ:wet · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "home_entry",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "corset_lingerie",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "el_c_fizz",
+   "time": "day_indoor",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.prank",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_satin_long_pj",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "gift_wrap.lantern",
+   "time": "lamplight",
+   "hair": "pinned_up",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "hair_ribbon"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_backless__ruched_halter",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Moon Knight",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__ruched_halter",
+     "design": "cosplay.backless.ruched_halter",
+     "ko": "셔링 홀터 미니",
+     "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "time": "day_indoor",
+   "depth": "flat",
+   "turn": "front",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "오랜 벗 보듯 렌즈를",
+    "en": "she gives the lens a soft, fond look with her head inclined, as if greeting an old friend",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_pharmacy",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "squat_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "at_prop",
+   "item": "ac_dance_set",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "block",
+   "shade": "block_fuchsia",
+   "denier": "d40",
+   "time": "forenoon",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "둘레 사람 살피는 고개",
+    "en": "her head is turned to check on the people around her, her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "kaftan_open",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "mint",
+   "event": "armful_slide.tambourine",
+   "time": "lamplight",
+   "light": "side",
+   "spot": "low_small",
+   "turn": "",
+   "ostyle": {
+    "material": "linen"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "night_powder",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "nineties_windbreaker_track",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "lamplight",
+   "hair": "tied",
+   "ostyle": {
+    "material": "knit",
+    "fit": "high_waist",
+    "layer": "cardigan"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage planetarium after a children's astronomy show, rows of empty seats and a star dome — she lifts a celestial globe down from a wall shelf before leaving work",
+    "a covered botanical ferry landing among giant water lilies on a bright morning — she tosses a tiny bread crumb toward the water while waiting for the ferry",
+    "a pharmacy dispensing room with a long wooden counter — standing",
+    "a wooden river dock above calm water — holds a burning ember cupped in a small iron brazier at chest height",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — crouches low with a camera raised to her eye",
+    "her own room in a house of her element's kingdom — lying on her front",
+    "a water park wave pool — dips a bubble wand with a little bottle of soap into its little bottle of soap",
+    "the entryway of her home with a shoe bench — standing",
+    "a kitchen or galley in her element's kingdom — holds a cup in both hands just below her lips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "a pharmacy dispensing room with a long wooden counter — holds a burning ember cupped in a small iron brazier at chest height",
+    "a fashion runway under white spotlights — sitting on the ground",
+    "a club powder room with a lit mirror and neon on the tiles — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage planetarium after a children's astronomy show, rows of empty seats and a star dome — she lifts a celestial globe down from a wall shelf before leaving work",
+    "a covered botanical ferry landing among giant water lilies on a bright morning — she tosses a tiny bread crumb toward the water while waiting for the ferry",
+    "a pharmacy dispensing room with a long wooden counter — standing",
+    "a wooden river dock above calm water — holds a burning ember cupped in a small iron brazier at chest height",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — crouches low with a camera raised to her eye",
+    "her own room in a house of her element's kingdom — lying on her front",
+    "a water park wave pool — dips a bubble wand with a little bottle of soap into its little bottle of soap",
+    "the entryway of her home with a shoe bench — standing",
+    "a kitchen or galley in her element's kingdom — holds a cup in both hands just below her lips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — lying on her front",
+    "a pharmacy dispensing room with a long wooden counter — holds a burning ember cupped in a small iron brazier at chest height",
+    "a fashion runway under white spotlights — sitting on the ground",
+    "a club powder room with a lit mirror and neon on the tiles — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  }
+ ]
+}
