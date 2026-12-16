@@ -1,158 +1,423 @@
 {
  "card": "h-water-well",
  "world": "steampunk",
- "seed": 458463596,
+ "seed": 427723356,
  "tree": 2,
- "style": "game_keyart",
- "required": "roleplay",
+ "style": "anime_25d_paint",
+ "required": "lingerie · nation · cosplay:black_lagoon/sheer_robe · situ:wet · ofree · gfree:roleplay+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a034912b070c/usage,/workspace/scratch/aa5849181c81/element-atelier-img",
+ "shadeRead": "/workspace/scratch/a034912b070c/usage,/workspace/scratch/aa5849181c81/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
    "era": "now",
-   "place": "night_club",
-   "ofam": "roleplay",
-   "treeV": 2,
-   "prop": "",
-   "preset": "shush_close",
-   "use": "",
-   "posture": "stand",
-   "support": "none",
-   "frame": "face_close",
-   "body": "front",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "shush",
-   "left": "out",
-   "legs": "",
-   "gaze": "camera",
-   "item": "cabin_crew_retro",
-   "expr": "mildly_annoyed",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 2,
-   "era": "nation",
-   "place": "nation_inn",
+   "place": "home_balcony",
    "ofam": "lingerie",
    "treeV": 2,
-   "prop": "0",
-   "preset": "raise_chest",
-   "use": "sig_raise",
-   "kind": "raise",
+   "prop": "",
+   "preset": "strap_chest",
+   "use": "",
    "posture": "stand",
    "support": "none",
    "frame": "chest_up",
    "body": "front_3q",
    "head": "tilt",
    "camera": "eye",
-   "right": "prop",
-   "left": "out",
+   "right": "",
+   "left": "",
    "legs": "",
    "gaze": "",
-   "item": "bustier_inspired",
-   "expr": "candid",
+   "item": "cage_back",
+   "expr": "surprised",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "event": "gift_surprise",
+   "time": "golden",
+   "light": "back",
+   "turn": "",
+   "ostyle": {
+    "layer": "sheer_robe"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "bralette_cardigan",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "dawn",
+   "light": "dappled",
+   "spot": "right_third",
+   "turn": "front",
+   "ostyle": {
+    "acc": "anklet"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.camera.3+caring.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음 · 손수건 내밂",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed; her left hand holds out a spare handkerchief, offering it",
+    "expr": "gentle"
+   }
   },
   {
    "n": 3,
-   "era": "site",
-   "place": "site_refinery",
-   "ofam": "traditional",
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
    "treeV": 2,
    "prop": "",
-   "preset": "floor_knee",
+   "preset": "curtsy_full",
    "use": "",
-   "posture": "sit_floor",
+   "posture": "curtsy",
    "support": "none",
-   "frame": "three_quarter",
-   "body": "front_3q",
+   "frame": "full_body",
+   "body": "front",
    "head": "tilt",
    "camera": "high",
-   "right": "chin_knee",
-   "left": "floor_brace",
-   "legs": "knee_up",
-   "gaze": "camera",
-   "item": "barong_inspired",
-   "expr": "half_smile",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_feather_robe",
+   "expr": "soft_smile",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "cosplay": {
+    "game": "black_lagoon",
+    "character": "Eda",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   },
+   "event": "el_obj_well_wish",
+   "time": "night",
+   "view": "foreground",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.gap.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈살 · 볼 부풂",
+    "en": "for once she is cross: her brows knitted, her cheeks puffed and her chin set",
+    "expr": "mildly_annoyed"
+   }
   },
   {
    "n": 4,
-   "era": "fantasy",
-   "place": "fx_spa",
-   "ofam": "costume",
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "dongtan",
    "treeV": 2,
    "prop": "",
-   "preset": "thumbs_waist",
+   "preset": "stand_use",
    "use": "",
    "posture": "stand",
    "support": "none",
-   "frame": "waist_up",
-   "body": "front",
+   "frame": "environmental",
+   "body": "side",
    "head": "with_body",
-   "camera": "eye",
-   "right": "thumbs_up",
-   "left": "hip",
+   "camera": "worm",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "camera",
-   "item": "salsa_fringe",
-   "expr": "laughing_open",
+   "gaze": "",
+   "item": "dongtan_turtleneck_pencil",
+   "expr": "flustered",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "jewel",
+   "shade": "wine",
+   "denier": "d40",
+   "kind": "both",
+   "event": "block_tower",
+   "time": "forenoon",
+   "light": "two_tone",
+   "turn": "",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "cropped",
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
   },
   {
    "n": 5,
    "era": "now",
-   "place": "site_kiln",
-   "ofam": "everyday",
+   "place": "street_cafe",
+   "ofam": "halloween",
    "treeV": 2,
    "prop": "",
-   "preset": "side_chair_cross",
-   "use": "tube_hold",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_skeleton",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "morning",
+   "weather": "rain",
+   "hair": "half_up",
+   "light": "top",
+   "depth": "flat",
+   "ostyle": {
+    "acc": "bangles",
+    "placement": "contrast_trim"
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "chair_cross_prop",
+   "use": "sig_hold",
+   "kind": "hold",
    "posture": "sit_chair",
    "support": "back_seat",
-   "frame": "full_body",
+   "frame": "three_quarter",
    "body": "side",
    "head": "with_body",
-   "camera": "eye",
+   "camera": "top",
    "right": "prop",
    "left": "lap",
    "legs": "cross_legs",
-   "gaze": "camera",
-   "item": "sundress_cardigan",
-   "expr": "mildly_annoyed",
+   "gaze": "at_prop",
+   "item": "linen_shirt_shorts",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "lamplight",
+   "light": "side",
+   "spot": "left_third",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "wear": "front_knot",
+    "acc": "wide_hat"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a small balcony with potted plants — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a perfumer's desk with tiers of small glass bottles — holds a cup in both hands just below her lips",
+    "a neighbourhood café with a counter and window seats — seated sideways on a stool or bench",
+    "a chandelier ballroom at a masquerade — holds a stone well at chest height"
+   ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a modern retro radio-drama recording booth, with a padded acoustic wall, a standing vintage microphone and a glass window into an empty control room — She is playing an adult late-night radio heroine for a costume recording; a headphone",
+    "the outdoor marble steps of a botanical conservatory, beside a red brick archway and an open café terrace — A single sudden cold downdraft condenses the warm pale mist trailing a small lantern on the steps into a narrow shower right over",
+    "overgrown jungle temple ruins — holds a small hand lantern low at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — spinning on the spot mid-turn",
+    "a bus shelter on a quiet street — carries a small glass sphere of fusion-white light low at her side",
+    "a stage under a painted night sky of crystal stars — coils the cable of a microphone loosely around her hand",
+    "an outdoor bath — standing",
+    "a small balcony with potted plants — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a perfumer's desk with tiers of small glass bottles — holds a cup in both hands just below her lips",
+    "a neighbourhood café with a counter and window seats — seated sideways on a stool or bench",
+    "a chandelier ballroom at a masquerade — holds a stone well at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
   }
  ]
 }
