@@ -1,158 +1,454 @@
 {
  "card": "c-diamond-ring",
  "world": "fantasy",
- "seed": 625113131,
+ "seed": 549399669,
  "tree": 2,
- "style": "game_keyart",
- "required": "roleplay",
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:goddess_of_victory_nikke/lingerie · situ:waist_tied · ofree · gfree:roleplay+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8278
+  },
+  "cosplay": {
+   "rows": 690
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
    "era": "fantasy",
-   "place": "fx_observatory",
-   "ofam": "roleplay",
+   "place": "fx_marble_bath",
+   "ofam": "swimwear",
    "treeV": 2,
    "prop": "",
-   "preset": "crossed_wall",
+   "preset": "leg_kick_back_full",
    "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
-   "frame": "chest_up",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "arms_crossed",
-   "left": "arms_crossed",
-   "legs": "",
-   "gaze": "camera",
-   "item": "flight_attendant",
-   "expr": "relieved",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 2,
-   "era": "nation",
-   "place": "nation_field",
-   "ofam": "everyday",
-   "treeV": 2,
-   "prop": "",
-   "preset": "wall_foot",
-   "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
+   "posture": "leg_kick_back",
+   "support": "none",
    "frame": "full_body",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "pocket",
-   "left": "hair_tuck",
-   "legs": "foot_on_wall",
-   "gaze": "camera",
-   "item": "raincoat_boots",
+   "body": "rear_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_leopard_bikini",
    "expr": "gentle",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "sheer_shirt",
+    "acc": "wide_hat"
+   },
+   "staging": "free",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "foam_shoulder",
+   "wdet": true,
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_jersey_wrap_lounge",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "kind": "hold",
+   "event": "el_fam_diamond_cut",
+   "time": "overcast",
+   "hair": "side_tail",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "layout": "inside a command tent",
+    "details": [
+     "folding stools"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 3,
    "era": "now",
-   "place": "sports_rink",
-   "ofam": "everyday",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
    "treeV": 2,
    "prop": "",
-   "preset": "kneel_clasp",
-   "use": "",
-   "posture": "kneel",
-   "support": "none",
-   "frame": "three_quarter",
-   "body": "front",
-   "head": "with_body",
-   "camera": "high",
-   "right": "clasp_both",
-   "left": "clasp_both",
-   "legs": "knees_together",
-   "gaze": "camera",
-   "item": "work_shirt_jeans",
-   "expr": "proud",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 4,
-   "era": "site",
-   "place": "site_hydrogen",
-   "ofam": "costume",
-   "treeV": 2,
-   "prop": "",
-   "preset": "clasp_low",
+   "preset": "curtain_open_waist",
    "use": "",
    "posture": "stand",
    "support": "none",
    "frame": "waist_up",
-   "body": "front",
-   "head": "tilt",
-   "camera": "low",
-   "right": "clasp_both",
-   "left": "clasp_both",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "camera",
-   "item": "vampire_gala",
-   "expr": "unimpressed",
+   "gaze": "",
+   "item": "gc_lingerie__velvet_set",
+   "expr": "curious",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "goddess_of_victory_nikke",
+    "character": "Sin",
+    "cut": "lingerie",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_lingerie__velvet_set",
+     "design": "lingerie.velvet_set",
+     "ko": "벨벳 세트",
+     "en": "a deep-coloured velvet bralette and high-waisted bottoms",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "velvet_set"
+     }
+    }
+   },
+   "event": "note_slide",
+   "time": "dusk",
+   "weather": "snow",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_pharmacy",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "half_kneel_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_peplum",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "time": "noon",
+   "hair": "hairband",
+   "turn": "left",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "shoulders_draped",
+    "acc": "round_glasses"
+   },
+   "weather": "autumn",
+   "light": "top",
+   "depth": "layered",
+   "spot": "right_third",
+   "moment": "pencil_ear",
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
   },
   {
    "n": 5,
    "era": "now",
-   "place": "home_entry",
-   "ofam": "bath",
+   "place": "ride_teacup",
+   "ofam": "outdoor",
    "treeV": 2,
-   "prop": "0",
-   "preset": "walk_away",
-   "use": "sig_hold",
-   "kind": "hold",
-   "posture": "walk",
-   "support": "none",
-   "frame": "environmental",
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
    "body": "back",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "down",
-   "legs": "walk_stride",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
    "gaze": "horizon",
-   "item": "peshtemal",
+   "item": "od_shacket",
    "expr": "",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "burgundy_blush",
+   "situ": "waist_tied",
+   "time": "morning",
+   "ostyle": {
+    "material": "washed_denim",
+    "acc": "hair_ribbon",
+    "placement": "tonal_layers"
+   },
+   "staging": "free",
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_sideboob_halter",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "stuck_high.sun_hat",
+   "time": "forenoon",
+   "weather": "summer",
+   "turn": "",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "fit": "bodycon"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a misty enchanted garden",
+    "details": [
+     "soft moss",
+     "a crumbling wall"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a quiet tiled swimming-pool changing vestibule with a wooden towel-wringer and a small stack of dry towels under warm afternoon skylight — she has stopped after a swim to wring out a long towel; leaning into the crank stretches the",
+    "a narrow old-city tram at an uphill stop, an ornate iron bench and an open ticket hatch, the snapped wooden parasol rib caught in the doorway beside her — her folding parasol has jammed open against the tram door as the departure bell",
+    "a boudoir photo set — reclining on her back",
+    "a pharmacy dispensing room with a long wooden counter — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a Roman marble bath hall — lying on her front",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — standing",
+    "a Roman marble bath hall — standing on one leg",
+    "a military camp tent or ready room in her element's kingdom — holds a bowl of hot food at chest height",
+    "a themed concept café of pastel booths — standing",
+    "a pharmacy dispensing room with a long wooden counter — holds a solitaire diamond ring on a plain band in both hands in front of her",
+    "a giant spinning teacup ride — seated on a chair",
+    "a misty enchanted garden of moss — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a quiet tiled swimming-pool changing vestibule with a wooden towel-wringer and a small stack of dry towels under warm afternoon skylight — she has stopped after a swim to wring out a long towel; leaning into the crank stretches the",
+    "a narrow old-city tram at an uphill stop, an ornate iron bench and an open ticket hatch, the snapped wooden parasol rib caught in the doorway beside her — her folding parasol has jammed open against the tram door as the departure bell",
+    "a boudoir photo set — reclining on her back",
+    "a pharmacy dispensing room with a long wooden counter — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a Roman marble bath hall — lying on her front",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — standing",
+    "a Roman marble bath hall — standing on one leg",
+    "a military camp tent or ready room in her element's kingdom — holds a bowl of hot food at chest height",
+    "a themed concept café of pastel booths — standing",
+    "a pharmacy dispensing room with a long wooden counter — holds a solitaire diamond ring on a plain band in both hands in front of her",
+    "a giant spinning teacup ride — seated on a chair",
+    "a misty enchanted garden of moss — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "elegant"
+   }
   }
  ]
 }
