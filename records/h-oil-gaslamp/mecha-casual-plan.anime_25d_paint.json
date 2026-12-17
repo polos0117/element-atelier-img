@@ -1,0 +1,426 @@
+{
+ "card": "h-oil-gaslamp",
+ "world": "mecha",
+ "seed": 512618,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "roleplay · nation · cosplay:zenless_zone_zero/slit_gown · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../cosplay-usage",
+ "shadeRead": "../usage",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_secretary_gown",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "kind": "hold",
+   "event": "el_h_cloud",
+   "time": "day_indoor",
+   "depth": "flat",
+   "ostyle": {
+    "layer": "stockings_garter"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "fheart_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_jersey_wrap_lounge",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "denier": "d60",
+   "event": "qt_strand_tuck",
+   "time": "noon",
+   "hair": "down",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "calm.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "작게 끄덕 · 어깨 수평",
+    "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "gc_slit_gown__gt_slit_maxi",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "zenless_zone_zero",
+    "character": "Vivian Banshee",
+    "cut": "slit_gown",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_slit_gown__gt_slit_maxi",
+     "design": "cosplay.slit_gown.gt_slit_maxi",
+     "ko": "홀터 슬릿 맥시",
+     "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_slit_maxi"
+     }
+    }
+   },
+   "time": "dusk",
+   "light": "two_tone",
+   "depth": "deep",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "recline_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "ev_corset_gown",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "hair": "tucked",
+   "light": "back",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "front",
+   "ostyle": {
+    "acc": "brooch"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "airship_deck",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "sw_varsity",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d40",
+   "situ": "strap",
+   "time": "overcast",
+   "weather": "snow",
+   "depth": "flat",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "bucket_hat",
+    "pattern": "plain"
+   },
+   "moment": "snow_lashes",
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_fisherman_knit",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "pastel",
+   "shade": "mint",
+   "denier": "d80",
+   "event": "wear_camp_boot_stone",
+   "time": "dawn",
+   "weather": "fog",
+   "hair": "hat",
+   "light": "dappled",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "layer": "waist_tied",
+    "acc": "hair_ribbon",
+    "pattern": "check"
+   },
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — carries rain itself low at her side",
+    "an old covered ferry landing with a boarding plank, a whistle about to sound, distant adult passengers already aboard — Playing a river-post courier for a local costume day, she races toward the departing ferry with a sealed parcel; the",
+    "a spacious old train dining carriage at breakfast, a sunlit window and a plain folded linen napkin on the table — She balances a hard-boiled egg on its rounded end for a personal game, pausing as it almost stands upright; her left arm",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a penthouse window wall over the city at night — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a violin and its bow loosely at her side",
+    "an outdoor bath — standing",
+    "a board-game café — standing",
+    "a desert oasis at golden hour — holds a Victorian street gas lamp",
+    "the open promenade deck of a passenger airship drifting above the clouds — standing at a waist-high railing or sill",
+    "a hillside wind farm — polishes the lenses of a pair of thin-framed glasses with a soft cloth"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — carries rain itself low at her side",
+    "an old covered ferry landing with a boarding plank, a whistle about to sound, distant adult passengers already aboard — Playing a river-post courier for a local costume day, she races toward the departing ferry with a sealed parcel; the",
+    "a spacious old train dining carriage at breakfast, a sunlit window and a plain folded linen napkin on the table — She balances a hard-boiled egg on its rounded end for a personal game, pausing as it almost stands upright; her left arm",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a penthouse window wall over the city at night — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a violin and its bow loosely at her side",
+    "an outdoor bath — standing",
+    "a board-game café — standing",
+    "a desert oasis at golden hour — holds a Victorian street gas lamp",
+    "the open promenade deck of a passenger airship drifting above the clouds — standing at a waist-high railing or sill",
+    "a hillside wind farm — polishes the lenses of a pair of thin-framed glasses with a soft cloth"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   }
+  }
+ ]
+}
