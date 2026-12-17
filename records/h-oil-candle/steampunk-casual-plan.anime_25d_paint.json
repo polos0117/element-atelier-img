@@ -1,0 +1,415 @@
+{
+ "card": "h-oil-candle",
+ "world": "steampunk",
+ "seed": 171243,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:the_king_of_fighters_2002/street · situ:undone · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/fd0ea088d010/cosplay-usage",
+ "shadeRead": "/workspace/scratch/885598745b55/planning-usage",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "surf_beach",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_wave",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_dive_zip_high",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "dawn",
+   "weather": "fog",
+   "spot": "right_third",
+   "depth": "deep",
+   "view": "foreground",
+   "turn": "left",
+   "ostyle": {
+    "material": "textured_swim"
+   },
+   "moment": "sand_legs",
+   "wcol": true,
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_slouch_sweater_dress",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "denier": "d80",
+   "event": "gust_chase.towel",
+   "time": "dusk",
+   "weather": "rain",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "wear": "belted",
+    "fit": "maxi",
+    "acc": "anklet"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_street__crop_wrap_skirt",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "the_king_of_fighters_2002",
+    "character": "Mature",
+    "cut": "street",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_street__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "event": "first_try.tambourine",
+   "time": "lamplight",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "turn": "",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "event": "el_h_cloud",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "depth": "flat",
+   "ostyle": {
+    "material": "ribbed",
+    "fit": "oversized",
+    "pattern": "plain"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "shy.gap.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 턱 들고 활짝 자랑",
+    "en": "for once she is bursting with it: her chin up, her shoulders back and a huge proud grin on her face",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_leopard_fur_parka",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "denier": "d40",
+   "situ": "undone",
+   "time": "golden",
+   "hair": "hairband",
+   "depth": "flat",
+   "turn": "front",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "hair_ribbon"
+   },
+   "moment": "goggles_up",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈를 반듯이 · 고요",
+    "en": "she faces the lens squarely with her shoulders level and her head perfectly straight, utterly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_lookback",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
+   "gaze": "camera",
+   "item": "pt_lace_mini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "day_indoor",
+   "spot": "left_third",
+   "ostyle": {
+    "fit": "bodycon",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "shy.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨로 얼굴 반 가리고 눈만",
+    "en": "she hides the lower half of her face behind her raised shoulder, only her shy eyes meeting the lens",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a training yard or simulator room in her element's kingdom — holds a stone well at chest height",
+    "a village harvest fair at a communal stone well, wheat garlands and a wooden waterwheel behind the stall — Playing the harvest fair water steward, she catches a rolling apple in a shallow wooden scoop as the long side panel of her",
+    "an empty early-morning mountain railway platform beside a stone drinking spring — She takes a quiet breakfast break, cooling a steaming metal travel cup by suspending its base in a small basin of cold spring water; she settles her",
+    "a chandelier ballroom at a masquerade — holds a stone well at chest height",
+    "a neighbourhood café with a counter and window seats — seated sideways on a stool or bench",
+    "a perfumer's desk with tiers of small glass bottles — standing",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a surf beach of clean rolling waves under a bright sky — standing balanced on her board",
+    "an outdoor bath — caught at the top of a joyful jump",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a kendo hall — standing",
+    "a hillside wind farm — lying on her front",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a tall white paraffin pillar candle low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a training yard or simulator room in her element's kingdom — holds a stone well at chest height",
+    "a village harvest fair at a communal stone well, wheat garlands and a wooden waterwheel behind the stall — Playing the harvest fair water steward, she catches a rolling apple in a shallow wooden scoop as the long side panel of her",
+    "an empty early-morning mountain railway platform beside a stone drinking spring — She takes a quiet breakfast break, cooling a steaming metal travel cup by suspending its base in a small basin of cold spring water; she settles her",
+    "a chandelier ballroom at a masquerade — holds a stone well at chest height",
+    "a neighbourhood café with a counter and window seats — seated sideways on a stool or bench",
+    "a perfumer's desk with tiers of small glass bottles — standing",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a surf beach of clean rolling waves under a bright sky — standing balanced on her board",
+    "an outdoor bath — caught at the top of a joyful jump",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a kendo hall — standing",
+    "a hillside wind farm — lying on her front",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a tall white paraffin pillar candle low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "temper": {
+    "base": "shy",
+    "second": "calm"
+   }
+  }
+ ]
+}
