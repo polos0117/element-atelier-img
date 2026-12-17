@@ -1,159 +1,456 @@
 {
  "card": "c-oil",
  "world": "fantasy",
- "seed": 545837917,
+ "seed": 612173,
  "tree": 2,
- "style": "game_keyart",
- "required": "swimwear",
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:dc_justice_league/bodysuit · situ:wind · ofree · gfree:roleplay+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8200
+  },
+  "cosplay": {
+   "rows": 690
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
    "era": "now",
-   "place": "water_river",
-   "ofam": "swimwear",
+   "place": "wake_lake",
+   "ofam": "lingerie",
    "treeV": 2,
    "prop": "",
-   "preset": "edge_brace",
+   "preset": "paddle_kneel_full",
    "use": "",
-   "posture": "sit_edge",
-   "support": "hip_edge",
-   "frame": "three_quarter",
-   "body": "front",
+   "posture": "board_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
    "head": "with_body",
-   "camera": "eye",
-   "right": "edge_brace_both",
-   "left": "edge_brace_both",
-   "legs": "knees_together",
-   "gaze": "camera",
-   "item": "boyshort_swim",
-   "expr": "pensive",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_couture_cupsculpt",
+   "expr": "focused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "event": "big_bite",
+   "time": "neon",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "haughty.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 턱 높이",
+    "en": "she tosses her head back, chin high and shoulders back, as if the result were obvious",
+    "expr": "proud"
+   }
   },
   {
    "n": 2,
    "era": "nation",
-   "place": "nation_room",
+   "place": "nation_camp",
    "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "wall_hair",
-   "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
-   "frame": "waist_up",
-   "body": "front_3q",
+   "preset": "kneel_work",
+   "use": "rod_reel",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
    "head": "with_body",
-   "camera": "eye",
-   "right": "hair_tuck",
-   "left": "out",
-   "legs": "",
-   "gaze": "screen_left",
-   "item": "soft_tank_shorts",
-   "expr": "candid",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 3,
-   "era": "site",
-   "place": "site_mine",
-   "ofam": "evening",
-   "treeV": 2,
-   "prop": "0",
-   "preset": "walk_away",
-   "use": "sig_hold",
-   "kind": "hold",
-   "posture": "walk",
-   "support": "none",
-   "frame": "environmental",
-   "body": "back",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "down",
-   "legs": "walk_stride",
-   "gaze": "horizon",
-   "item": "cutout_mini",
-   "expr": "",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 4,
-   "era": "fantasy",
-   "place": "fx_starstage",
-   "ofam": "traditional",
-   "treeV": 2,
-   "prop": "",
-   "preset": "cheek_close",
-   "use": "",
-   "posture": "stand",
-   "support": "none",
-   "frame": "face_close",
-   "body": "front_3q",
-   "head": "tilt",
-   "camera": "eye",
-   "right": "cheek",
-   "left": "out",
-   "legs": "",
-   "gaze": "camera",
-   "item": "kimono_formal",
-   "expr": "confident",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 5,
-   "era": "site",
-   "place": "site_saltpan",
-   "ofam": "active",
-   "treeV": 2,
-   "prop": "",
-   "preset": "wrap_close",
-   "use": "towel_dry",
-   "kind": "both",
-   "posture": "stand",
-   "support": "none",
-   "frame": "chest_up",
-   "body": "front",
-   "head": "tilt",
    "camera": "eye",
    "right": "prop",
    "left": "prop",
    "legs": "",
-   "gaze": "camera",
-   "item": "archery_top",
-   "expr": "bored",
+   "gaze": "",
+   "item": "hw_slouch_sweater_dress",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "time": "morning",
+   "hair": "tucked",
+   "turn": "left",
+   "ostyle": {
+    "acc": "pearls"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "bubbles_float",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a brazier",
+     "a blank map board"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "haughty",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "haughty.gap.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 경계 풀린 환한 웃음",
+    "en": "for once her nose comes down: her whole face softens into an unguarded, delighted smile",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bodysuit__lg_harness_body",
+   "expr": "half_smile",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Death of the Endless",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bodysuit__lg_harness_body",
+     "design": "lingerie.lg_harness_body",
+     "ko": "하네스 보디수트",
+     "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_harness_body"
+     }
+    }
+   },
+   "event": "el_c_fizz",
+   "time": "night",
+   "weather": "night_snow",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "on the front steps",
+    "details": [
+     "velvet curtains"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev.2",
+    "sit": "ev.prank",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 먹을 것 쪽으로 고개 · 코",
+    "en": "her head has turned toward the nearest food even in the middle of it, her nose lifted to the smell and her eyes lit up",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_low",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "xinzhongshi_crop_mamian",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_robe_fan_petal",
+   "time": "dusk",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "waterski_bay",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "st_croc_trench",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wind",
+   "time": "dawn",
+   "ostyle": {
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "spring",
+   "light": "dappled",
+   "moment": "petals_hair",
+   "temper": {
+    "base": "haughty",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "down",
+   "item": "ed_mink_leather",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a mirrored labyrinth",
+    "layout": "at a bend in the corridors",
+    "details": [
+     "a brass handrail"
+    ]
+   },
+   "temper": {
+    "base": "haughty",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an outdoor bath — perched on a ledge or edge",
+    "a quiet lakeside diving pontoon beside neatly coiled ropes in the late afternoon — after climbing out from a practice dive she peels the upper half of a clingy wetsuit down to her waist, revealing the opaque swim top beneath; she plants",
+    "a tiny bathhouse snack kiosk at closing time, warm shelves and an open steaming bamboo tray behind the counter — she is serving a tray of warm eggs when one shell suddenly bursts into a little white steam plume; she recoils with a sharp",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a perfumer's desk with tiers of small glass bottles — standing close to a high shelf or line",
+    "a forest trail junction with a wooden marker — carries a steam boiler low at her side",
+    "a stage under a painted night sky of crystal stars — lying on her left side",
+    "a military camp tent or ready room in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a calm lake behind a tow boat — kneeling on her paddleboard on calm water",
+    "a military camp tent or ready room in her element's kingdom — reels in a fishing rod",
+    "a stage under a painted night sky of crystal stars — caught at the top of a joyful jump",
+    "a hillside wind farm — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny bay behind a speedboat — swimming breaststroke",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a small glass flask of crude oil at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "haughty",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "an outdoor bath — perched on a ledge or edge",
+    "a quiet lakeside diving pontoon beside neatly coiled ropes in the late afternoon — after climbing out from a practice dive she peels the upper half of a clingy wetsuit down to her waist, revealing the opaque swim top beneath; she plants",
+    "a tiny bathhouse snack kiosk at closing time, warm shelves and an open steaming bamboo tray behind the counter — she is serving a tray of warm eggs when one shell suddenly bursts into a little white steam plume; she recoils with a sharp",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a perfumer's desk with tiers of small glass bottles — standing close to a high shelf or line",
+    "a forest trail junction with a wooden marker — carries a steam boiler low at her side",
+    "a stage under a painted night sky of crystal stars — lying on her left side",
+    "a military camp tent or ready room in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a calm lake behind a tow boat — kneeling on her paddleboard on calm water",
+    "a military camp tent or ready room in her element's kingdom — reels in a fishing rod",
+    "a stage under a painted night sky of crystal stars — caught at the top of a joyful jump",
+    "a hillside wind farm — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny bay behind a speedboat — swimming breaststroke",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a small glass flask of crude oil at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "haughty",
+    "second": "glutton"
+   }
   }
  ]
 }
