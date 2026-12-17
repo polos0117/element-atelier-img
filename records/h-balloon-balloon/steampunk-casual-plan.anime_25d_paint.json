@@ -1,0 +1,409 @@
+{
+ "card": "h-balloon-balloon",
+ "world": "steampunk",
+ "seed": 617612,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:marvel_endgame/bodysuit · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-cache/element-atelier-img",
+ "shadeRead": "../usage-cache/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 45
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "sw_dive_longsleeve",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "dusk",
+   "hair": "twin_tails",
+   "turn": "right",
+   "ostyle": {
+    "material": "glossy_swim"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_high",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_short_waffle_robe",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "el_fam_balloon_return",
+   "time": "morning",
+   "weather": "autumn",
+   "spot": "right_third",
+   "view": "foreground",
+   "turn": "",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "bangles"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "dangle_far",
+   "gaze": "horizon",
+   "item": "gc_bodysuit__bodysuit",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Agatha Harkness",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bodysuit__bodysuit",
+     "design": "lingerie.bodysuit",
+     "ko": "보디수트",
+     "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "bodysuit"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "night",
+   "light": "side",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "pt_white_fox_shrug",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "time": "noon",
+   "weather": "summer",
+   "hair": "braid",
+   "light": "two_tone",
+   "spot": "low_small",
+   "ostyle": {
+    "fit": "bodycon",
+    "placement": "accent_repeat"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "kendo_hall",
+   "ofam": "active",
+   "item": "kendo_gi",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "kind": "both",
+   "event": "sp_kendo_men_off",
+   "time": "day_indoor",
+   "hair": "side_tail",
+   "spot": "left_third",
+   "depth": "deep",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed",
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_rain_poncho",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "work_praise",
+   "time": "overcast",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "acc": "sport_sunglasses"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — carries rain itself low at her side",
+    "an old covered ferry landing with a boarding plank, a whistle about to sound, distant adult passengers already aboard — Playing a river-post courier for a local costume day, she races toward the departing ferry with a sealed parcel; the",
+    "a spacious old train dining carriage at breakfast, a sunlit window and a plain folded linen napkin on the table — She balances a hard-boiled egg on its rounded end for a personal game, pausing as it almost stands upright; her left arm",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a penthouse window wall over the city at night — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "a cosy attic bedroom under a sloped ceiling — kneeling upright on a soft surface",
+    "a rooftop or terrace above the town of her element's kingdom — walking",
+    "a stage under a painted night sky of crystal stars — perched on a ledge or edge",
+    "an old stone chapel lit by candles — carries a bunch of pale hydrogen balloons on strings low at her side",
+    "a kendo hall — twists the cap off a water bottle",
+    "a hillside wind farm — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — carries rain itself low at her side",
+    "an old covered ferry landing with a boarding plank, a whistle about to sound, distant adult passengers already aboard — Playing a river-post courier for a local costume day, she races toward the departing ferry with a sealed parcel; the",
+    "a spacious old train dining carriage at breakfast, a sunlit window and a plain folded linen napkin on the table — She balances a hard-boiled egg on its rounded end for a personal game, pausing as it almost stands upright; her left arm",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a penthouse window wall over the city at night — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "a cosy attic bedroom under a sloped ceiling — kneeling upright on a soft surface",
+    "a rooftop or terrace above the town of her element's kingdom — walking",
+    "a stage under a painted night sky of crystal stars — perched on a ledge or edge",
+    "an old stone chapel lit by candles — carries a bunch of pale hydrogen balloons on strings low at her side",
+    "a kendo hall — twists the cap off a water bottle",
+    "a hillside wind farm — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  }
+ ]
+}

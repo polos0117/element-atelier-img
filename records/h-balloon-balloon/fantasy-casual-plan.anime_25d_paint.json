@@ -1,0 +1,416 @@
+{
+ "card": "h-balloon-balloon",
+ "world": "fantasy",
+ "seed": 617611,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:one_piece/mini_dress · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-cache/element-atelier-img",
+ "shadeRead": "../usage-cache/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 45
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "fitting_room",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_pareo_set",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "event": "surprise_party",
+   "time": "day_indoor",
+   "light": "low_warm",
+   "turn": "",
+   "ostyle": {
+    "material": "glossy_swim"
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 조용히 생각에",
+    "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_waffle_set",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "deep",
+   "shade": "ink_teal",
+   "event": "el_obj_balloon_wrist",
+   "time": "morning",
+   "ostyle": {
+    "fit": "oversized",
+    "pattern": "stripe"
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_full",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "skirt_spread",
+   "left": "skirt_spread",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_mini_dress__pt_ruched_mini",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "one_piece",
+    "character": "Charlotte Smoothie",
+    "cut": "mini_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_mini_dress__pt_ruched_mini",
+     "design": "party.pt_ruched_mini",
+     "ko": "셔링 원숄더 미니",
+     "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_ruched_mini"
+     }
+    }
+   },
+   "time": "lamplight",
+   "light": "side",
+   "spot": "right_third",
+   "turn": "front",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_wool_coat",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "situ": "wet",
+   "time": "forenoon",
+   "turn": "left",
+   "moment": "paint_streak",
+   "wcol": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_velvet_suit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "color": "denim",
+   "shade": "mid_wash",
+   "denier": "d60",
+   "event": "pl_hammam_foam",
+   "time": "day_indoor",
+   "depth": "deep",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "eventPose": "lie",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sup_cove",
+   "ofam": "active",
+   "item": "ac_kneeskin_race",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "event": "big_bite",
+   "time": "dawn",
+   "weather": "fog",
+   "spot": "low_small",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — carries rain itself low at her side",
+    "an old covered ferry landing with a boarding plank, a whistle about to sound, distant adult passengers already aboard — Playing a river-post courier for a local costume day, she races toward the departing ferry with a sealed parcel; the",
+    "a spacious old train dining carriage at breakfast, a sunlit window and a plain folded linen napkin on the table — She balances a hard-boiled egg on its rounded end for a personal game, pausing as it almost stands upright; her left arm",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a penthouse window wall over the city at night — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "a boutique fitting room — perched on a ledge or edge",
+    "a forest path in her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a perfumer's desk with tiers of small glass bottles — holds a bunch of pale hydrogen balloons on strings in both hands in front of her",
+    "a Roman marble bath hall — standing with one foot up on a step",
+    "a glassy turquoise cove in the morning — swimming freestyle at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — carries rain itself low at her side",
+    "an old covered ferry landing with a boarding plank, a whistle about to sound, distant adult passengers already aboard — Playing a river-post courier for a local costume day, she races toward the departing ferry with a sealed parcel; the",
+    "a spacious old train dining carriage at breakfast, a sunlit window and a plain folded linen napkin on the table — She balances a hard-boiled egg on its rounded end for a personal game, pausing as it almost stands upright; her left arm",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a penthouse window wall over the city at night — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "a boutique fitting room — perched on a ledge or edge",
+    "a forest path in her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a perfumer's desk with tiers of small glass bottles — holds a bunch of pale hydrogen balloons on strings in both hands in front of her",
+    "a Roman marble bath hall — standing with one foot up on a step",
+    "a glassy turquoise cove in the morning — swimming freestyle at an easy pace"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  }
+ ]
+}

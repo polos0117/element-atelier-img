@@ -1,0 +1,101 @@
+{
+ "atelier": "element",
+ "card": "h-balloon-balloon",
+ "tier": "citizen",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "h-balloon-balloon_fantasy_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "fit": "oversized",
+   "pattern": "stripe"
+  },
+  "era": "nation",
+  "place": "nation_forest",
+  "ofam": "homewear",
+  "item": "hw_waffle_set",
+  "posture": "squat",
+  "support": "none",
+  "frame": "environmental",
+  "body": "back",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "time": "morning",
+  "event": "el_obj_balloon_wrist",
+  "color": "deep",
+  "shade": "ink_teal",
+  "expr": "soft_smile",
+  "preset": "stand_rear_env",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "cheerful",
+   "second": "clumsy"
+  },
+  "reaction": {
+   "id": "cheerful.face.1",
+   "sit": "ev.encounter",
+   "lead": "base",
+   "gap": false,
+   "ko": "환한 웃음 · 눈이 반달",
+   "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+   "expr": "soft_smile"
+  },
+  "poseBy": "event",
+  "eventPose": "crouch",
+  "wdet": true
+ },
+ "file": "h-balloon-balloon_fantasy_anime_25d_paint_f_casual2.webp",
+ "prompt": "Use the attached image as the reference: the same woman — a citizen of the Hydrogen Nation, a personification of a bunch of pale hydrogen balloons on strings — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a forest path in her element's kingdom\nCoverage: her outfit stays fully non-revealing here — covered and relaxed, nothing low-cut, cropped, sheer or tight-fitting.\nEVENT — the picture is about this instant, caught mid-way: she is crouched in front of a small child, looping the string of a red balloon round their wrist into a knot so it cannot float away.\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nOutfit: a waffle-knit lounge top with matching wide lounge trousers — in deep ink teal with a crisp narrow stripe in a lighter tone; the outfit colour reads clearly at first glance; styled with a relaxed oversized fit, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries over into this everyday outfit — as a print, a trim, embroidery or a small panel. Only that motif carries over, never the costume, armour, headpiece or regalia itself.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; only the one motif World detail names carries over, as a pattern on the everyday outfit. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — airy, pale and luminous, always rising: translucent layers, upward-drifting hair and hems, a faint pale-blue flame (hydrogen burns almost invisibly), star-light and fusion white, water droplets and mist; it is the lightest element, the fuel of stars and half of every drop of water — always shows in one small detail: a motif, print or trim on the outfit, or one small accessory.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-16",
+ "refDesign": "gpt_free",
+ "record": "records/h-balloon-balloon/fantasy-casual2.anime_25d_paint-ui.json",
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "e9c6e7c169a26040c5ec0f3c176daceba09b4010fabc69d949678c6ef9d5e6d6",
+  "png_sha256": "2a169190b00d666e1acdd5ae7df75304aa212959f22fe2e248ef760f9dc2234f",
+  "size": [
+   1536,
+   1024
+  ],
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same woman — a citizen of the Hydrogen Nation, a personification of a bunch of pale hydrogen balloons on strings — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a forest path in her element's kingdom\nCoverage: her outfit stays fully non-revealing here — covered and relaxed, nothing low-cut, cropped, sheer or tight-fitting.\nEVENT — the picture is about this instant, caught mid-way: she is crouched in front of a small child, looping the string of a red balloon round their wrist into a knot so it cannot float away.\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nOutfit: a waffle-knit lounge top with matching wide lounge trousers — in deep ink teal with a crisp narrow stripe in a lighter tone; the outfit colour reads clearly at first glance; styled with a relaxed oversized fit, mostly covered, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld detail: one signature pattern, trim or motif from her outfit in the attached image carries over into this everyday outfit — as a print, a trim, embroidery or a small panel. Only that motif carries over, never the costume, armour, headpiece or regalia itself.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; camera at her eye level; she takes up no more than about a third of the frame, so the event and the place read first.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind every piece she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; only the one motif World detail names carries over, as a pattern on the everyday outfit. Her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — airy, pale and luminous, always rising: translucent layers, upward-drifting hair and hems, a faint pale-blue flame (hydrogen burns almost invisibly), star-light and fusion white, water droplets and mist; it is the lightest element, the fuel of stars and half of every drop of water — always shows in one small detail: a motif, print or trim on the outfit, or one small accessory.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body."
+ },
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "2a169190b00d666e1acdd5ae7df75304aa212959f22fe2e248ef760f9dc2234f",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "主인물 두 팔·두 손, 추가 팔다리 없음; 얼굴과 머리색을 참고 이미지와 대조",
+   "쪼그려 아이 손목에 풍선 끈을 묶는 동작 표현",
+   "뒤쪽 구도 대신 앞쪽 3/4로 표현"
+  ],
+  "cause": "일부 컷에서 세계컷의 의상·장식이 평상복으로 이어지거나 계획 재단·방향과 차이가 있음. 원본은 재생성하지 않음"
+ },
+ "execution": "element-balloon-deed12fc1be9",
+ "imported": "2026-12-17",
+ "acceptance": "user selection 6 1 1; ordinary main push authorized; preserve generated images"
+}

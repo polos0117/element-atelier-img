@@ -1,0 +1,424 @@
+{
+ "card": "h-balloon-balloon",
+ "world": "mecha",
+ "seed": 617613,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:record_of_ragnarok/idol · situ:sleeves_up · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-cache/element-atelier-img",
+ "shadeRead": "../usage-cache/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 45
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_one_sleeve_surf",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "lamplight",
+   "hair": "pinned_up",
+   "depth": "flat",
+   "turn": "left",
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "shell_necklace"
+   },
+   "wcol": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cat_paws_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_house_kaftan",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "secret_letter",
+   "time": "overcast",
+   "weather": "snow",
+   "hair": "tucked",
+   "depth": "flat",
+   "turn": "",
+   "ostyle": {
+    "wear": "wrap_side",
+    "fit": "oversized"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_idol__dance_crew",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "record_of_ragnarok",
+    "character": "Hades",
+    "cut": "idol",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_idol__dance_crew",
+     "design": "cosplay.idol.dance_crew",
+     "ko": "댄스 크롭 + 카고 미니",
+     "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+     "features": [
+      "act_stage",
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "dance_crew"
+     }
+    }
+   },
+   "event": "el_h_bus",
+   "time": "noon",
+   "weather": "summer",
+   "light": "dappled",
+   "spot": "left_third",
+   "turn": "",
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "br_tea_length",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "event": "shelf_avalanche",
+   "time": "day_indoor",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "hair_salon",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "backrest_both",
+   "left": "backrest_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_mesh_duster",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "color": "vivid",
+   "shade": "sunflower",
+   "denier": "d60",
+   "situ": "sleeves_up",
+   "time": "dusk",
+   "weather": "rain",
+   "view": "foreground",
+   "turn": "right",
+   "ostyle": {
+    "acc": "earrings",
+    "placement": "tonal_layers"
+   },
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 보며 깔깔",
+    "en": "she laughs straight at the lens with her eyes squeezed into crescents and her shoulders shaking",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_refinery",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "od_flannel_vest",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "color": "mono",
+   "shade": "black_white",
+   "light": "back",
+   "depth": "deep",
+   "turn": "left",
+   "ostyle": {
+    "acc": "baseball_cap"
+   },
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "clumsy.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "돌다가 손에서 미끄러짐",
+    "en": "something small is slipping out of her left hand as she turns, her eyes going wide",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — carries rain itself low at her side",
+    "an old covered ferry landing with a boarding plank, a whistle about to sound, distant adult passengers already aboard — Playing a river-post courier for a local costume day, she races toward the departing ferry with a sealed parcel; the",
+    "a spacious old train dining carriage at breakfast, a sunlit window and a plain folded linen napkin on the table — She balances a hard-boiled egg on its rounded end for a personal game, pausing as it almost stands upright; her left arm",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a penthouse window wall over the city at night — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "an ice palace hall of carved crystal pillars — standing with her back gently arched and her weight shifted onto one hip",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an amusement-park parade street lined with spectators — caught at the top of a joyful jump",
+    "a vast fantasy library of towering shelves — standing",
+    "a bright hair salon — sitting astride a chair turned backwards",
+    "a refinery yard of silver storage tanks — holds a bunch of pale hydrogen balloons on strings at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — carries rain itself low at her side",
+    "an old covered ferry landing with a boarding plank, a whistle about to sound, distant adult passengers already aboard — Playing a river-post courier for a local costume day, she races toward the departing ferry with a sealed parcel; the",
+    "a spacious old train dining carriage at breakfast, a sunlit window and a plain folded linen napkin on the table — She balances a hard-boiled egg on its rounded end for a personal game, pausing as it almost stands upright; her left arm",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "a perfumer's desk with tiers of small glass bottles — holds rain itself at chest height",
+    "a penthouse window wall over the city at night — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — perched on a ledge or edge",
+    "an ice palace hall of carved crystal pillars — standing with her back gently arched and her weight shifted onto one hip",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an amusement-park parade street lined with spectators — caught at the top of a joyful jump",
+    "a vast fantasy library of towering shelves — standing",
+    "a bright hair salon — sitting astride a chair turned backwards",
+    "a refinery yard of silver storage tanks — holds a bunch of pale hydrogen balloons on strings at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "confetti",
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  }
+ ]
+}
