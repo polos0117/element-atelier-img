@@ -1,0 +1,414 @@
+{
+ "card": "h-fuel-fuelcell",
+ "world": "steampunk",
+ "seed": 468263008,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "required": "swimwear · nation · cosplay:overlord/street · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "mecha": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_tilt",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_one_sleeve_surf",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "event": "float_pop",
+   "time": "day_indoor",
+   "hair": "one_side",
+   "light": "side",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "top",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_satin_long_pj",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "overcast",
+   "light": "back",
+   "spot": "right_third",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "oversized"
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "home_bedroom",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_street__halter_shorts",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "cosplay": {
+    "game": "overlord",
+    "character": "Demiurge",
+    "cut": "street",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_street__halter_shorts",
+     "design": "everyday.halter_shorts",
+     "ko": "홀터 탑 + 짧은 반바지",
+     "en": "a halter top and short shorts",
+     "features": [
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "halter_shorts"
+     }
+    }
+   },
+   "event": "window_rush",
+   "time": "dusk",
+   "light": "top",
+   "depth": "layered",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wave_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "wave",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "aloha_knot",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "time": "noon",
+   "light": "two_tone",
+   "spot": "left_third",
+   "turn": "front",
+   "ostyle": {
+    "fit": "high_waist",
+    "placement": "piping"
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "earnest.camera.3+frugal.accent",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈를 바로 · 예의 바른 웃음 · 맹물 한 잔만",
+    "en": "she looks straight into the lens with her chin level and a small polite smile, her shoulders square; her left hand holds only a plain glass of water",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "gymnastics_hall",
+   "ofam": "active",
+   "item": "unitard",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "sport": true,
+   "color": "twotone",
+   "shade": "choc_pink",
+   "event": "el_h_cloud",
+   "time": "fluorescent",
+   "light": "low_warm",
+   "depth": "flat",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "everyday",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "dy_hooded_rain",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "denier": "d40",
+   "situ": "wind",
+   "time": "dawn",
+   "weather": "spring",
+   "hair": "twin_tails",
+   "spot": "right_third",
+   "depth": "deep",
+   "turn": "right",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "bucket_hat"
+   },
+   "moment": "pencil_ear",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a compartment of a steam train in her element's kingdom — seated on a chair",
+    "a private sunlit balcony with an old pedal-powered gramophone and hanging linen screens — she turns slowly to the first notes of a record; the overlapping backless dance-lounge panels separate at her waist as she raises an arm",
+    "a hillside funicular station at closing time, warm windows and a misty valley beyond — she waves goodbye to the descending carriage while holding a small paper ticket at her waist",
+    "a self-service car wash bay — holds a hydrogen fuel-cell stack",
+    "a hydrogen filling station at dusk — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a dim jazz bar with a grand piano — takes a bite from a cloud of pink cotton candy on a stick",
+    "a Roman marble bath hall — standing",
+    "an outdoor bath — seated sideways on a stool or bench",
+    "her bedroom — sitting on the ground",
+    "an old stone chapel lit by candles — standing",
+    "a gymnastics hall — standing",
+    "a hillside wind farm — holds a hydrogen fuel-cell stack"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a compartment of a steam train in her element's kingdom — seated on a chair",
+    "a private sunlit balcony with an old pedal-powered gramophone and hanging linen screens — she turns slowly to the first notes of a record; the overlapping backless dance-lounge panels separate at her waist as she raises an arm",
+    "a hillside funicular station at closing time, warm windows and a misty valley beyond — she waves goodbye to the descending carriage while holding a small paper ticket at her waist",
+    "a self-service car wash bay — holds a hydrogen fuel-cell stack",
+    "a hydrogen filling station at dusk — standing at a waist-high railing or sill",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a dim jazz bar with a grand piano — takes a bite from a cloud of pink cotton candy on a stick",
+    "a Roman marble bath hall — standing",
+    "an outdoor bath — seated sideways on a stool or bench",
+    "her bedroom — sitting on the ground",
+    "an old stone chapel lit by candles — standing",
+    "a gymnastics hall — standing",
+    "a hillside wind farm — holds a hydrogen fuel-cell stack"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   }
+  }
+ ]
+}
