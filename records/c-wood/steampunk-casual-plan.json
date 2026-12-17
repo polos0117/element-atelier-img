@@ -1,159 +1,451 @@
 {
  "card": "c-wood",
  "world": "steampunk",
- "seed": 557022515,
+ "seed": 542650427,
  "tree": 2,
- "style": "game_keyart",
- "required": "lingerie",
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:overlord/bunny · situ:wet · ofree · gfree:swimwear+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8227
+  },
+  "cosplay": {
+   "rows": 687
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
    "era": "now",
-   "place": "street_laundromat",
+   "place": "glamping_tent",
    "ofam": "lingerie",
    "treeV": 2,
-   "prop": "0",
-   "preset": "sip_close",
-   "use": "sig_raise",
-   "kind": "raise",
-   "posture": "sit_chair",
-   "support": "back_seat",
-   "frame": "face_close",
+   "prop": "",
+   "preset": "pin_doorway",
+   "use": "",
+   "posture": "doorway_lean",
+   "support": "none",
+   "frame": "three_quarter",
    "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "out",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "wall_overhead",
+   "left": "hip",
    "legs": "",
    "gaze": "camera",
-   "item": "night_robe",
-   "expr": "wink",
+   "item": "lg_out_bustier_skirt",
+   "expr": "",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "fluorescent",
+   "hair": "messy_bun",
+   "ostyle": {
+    "material": "embroidery",
+    "wear": "off_shoulder",
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "light": "side",
+   "depth": "layered",
+   "spot": "right_third",
+   "moment": "bubbles_float",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
   },
   {
    "n": 2,
-   "era": "fantasy",
-   "place": "fx_chapel",
-   "ofam": "roleplay",
-   "treeV": 2,
-   "prop": "",
-   "preset": "lookback_raise",
-   "use": "bouquet_smell",
-   "kind": "raise",
-   "posture": "stand",
-   "support": "none",
-   "frame": "chest_up",
-   "body": "side",
-   "head": "over_shoulder",
-   "camera": "eye",
-   "right": "prop",
-   "left": "out",
-   "legs": "",
-   "gaze": "camera",
-   "item": "lab_roleplay",
-   "expr": "wink",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 3,
    "era": "nation",
-   "place": "nation_inn",
-   "ofam": "bath",
+   "place": "nation_bath",
+   "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "side_chair_cross",
-   "use": "salt_hold",
-   "posture": "sit_chair",
-   "support": "back_seat",
-   "frame": "full_body",
-   "body": "side",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "lap",
-   "legs": "cross_legs",
-   "gaze": "camera",
-   "item": "robe_over_swim",
-   "expr": "calm",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 4,
-   "era": "now",
-   "place": "street_park",
-   "ofam": "traditional",
-   "treeV": 2,
-   "prop": "",
-   "preset": "thumbs_waist",
+   "preset": "hair_hip_waist",
    "use": "",
    "posture": "stand",
    "support": "none",
    "frame": "waist_up",
-   "body": "front",
+   "body": "side",
    "head": "with_body",
    "camera": "eye",
-   "right": "thumbs_up",
-   "left": "hip",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "camera",
-   "item": "huipil_modern",
+   "gaze": "",
+   "item": "hw_short_waffle_robe",
    "expr": "calm",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "event": "lantern_release",
+   "turn": "",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "pearls"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "lanterns on posts",
+     "a wooden bucket"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bunny__sweetheart_bunny",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "overlord",
+    "character": "Yuri Alpha",
+    "cut": "bunny",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bunny__sweetheart_bunny",
+     "design": "cosplay.bunny.sweetheart_bunny",
+     "ko": "스위트하트 바니",
+     "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "legwear"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "el_c_fizz",
+   "time": "night",
+   "weather": "rain",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "cotton clouds",
+     "a silver ladder"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "진지한 얼굴로 장난",
+    "en": "she goes about it with a dead-serious face, her shoulders squared and her brows set",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_face",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "ad_jungle",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "lilac_stripe",
+   "time": "day_indoor",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "moment": "lashes_drops",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 5,
    "era": "site",
-   "place": "site_mint",
-   "ofam": "costume",
+   "place": "site_pharmacy",
+   "ofam": "streetwear",
    "treeV": 2,
-   "prop": "",
-   "preset": "camera_shot",
-   "use": "notebook_write",
+   "prop": "0",
+   "preset": "stand_use",
+   "use": "sig_both",
+   "kind": "both",
    "posture": "stand",
    "support": "none",
-   "frame": "three_quarter",
-   "body": "front_3q",
+   "frame": "environmental",
+   "body": "side",
    "head": "with_body",
-   "camera": "eye",
+   "camera": "low",
    "right": "prop",
    "left": "prop",
    "legs": "stand_relaxed",
    "gaze": "",
-   "item": "jazz_leotard",
-   "expr": "calm",
+   "item": "st_croc_trench",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wet",
+   "time": "noon",
+   "turn": "left",
+   "ostyle": {
+    "acc": "square_glasses",
+    "pattern": "plain"
+   },
+   "weather": "summer",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "low_small",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "boudoir_set",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_top",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_trouser_suit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "fam_of_sheet_slide",
+   "time": "forenoon",
+   "weather": "spring",
+   "hair": "pinned_up",
+   "turn": "",
+   "ostyle": {
+    "acc": "fedora"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an outdoor bath — perched on a ledge or edge",
+    "a quiet lakeside diving pontoon beside neatly coiled ropes in the late afternoon — after climbing out from a practice dive she peels the upper half of a clingy wetsuit down to her waist, revealing the opaque swim top beneath; she plants",
+    "a tiny bathhouse snack kiosk at closing time, warm shelves and an open steaming bamboo tray behind the counter — she is serving a tray of warm eggs when one shell suddenly bursts into a little white steam plume; she recoils with a sharp",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a perfumer's desk with tiers of small glass bottles — standing close to a high shelf or line",
+    "a forest trail junction with a wooden marker — carries a steam boiler low at her side",
+    "a stage under a painted night sky of crystal stars — lying on her left side",
+    "a military camp tent or ready room in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "inside a canvas bell tent at a glamping site — standing in a doorway",
+    "an outdoor bath — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a Roman marble bath hall — lying on her front",
+    "a pharmacy dispensing room with a long wooden counter — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a boudoir photo set — reclining on her back"
+   ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "evkind": "breakdown",
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "an outdoor bath — perched on a ledge or edge",
+    "a quiet lakeside diving pontoon beside neatly coiled ropes in the late afternoon — after climbing out from a practice dive she peels the upper half of a clingy wetsuit down to her waist, revealing the opaque swim top beneath; she plants",
+    "a tiny bathhouse snack kiosk at closing time, warm shelves and an open steaming bamboo tray behind the counter — she is serving a tray of warm eggs when one shell suddenly bursts into a little white steam plume; she recoils with a sharp",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a perfumer's desk with tiers of small glass bottles — standing close to a high shelf or line",
+    "a forest trail junction with a wooden marker — carries a steam boiler low at her side",
+    "a stage under a painted night sky of crystal stars — lying on her left side",
+    "a military camp tent or ready room in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "inside a canvas bell tent at a glamping site — standing in a doorway",
+    "an outdoor bath — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a Roman marble bath hall — lying on her front",
+    "a pharmacy dispensing room with a long wooden counter — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a boudoir photo set — reclining on her back"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "earnest",
+    "second": "nimble"
+   }
   }
  ]
 }
