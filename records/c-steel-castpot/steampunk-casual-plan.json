@@ -1,0 +1,457 @@
+{
+ "card": "c-steel-castpot",
+ "world": "steampunk",
+ "seed": 704957927,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:overwatch/festival · situ:slit · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 3779
+  },
+  "cosplay": {
+   "rows": 420
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "glamping_deck",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_puff_balconette",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_obj_castpot_scorched",
+   "time": "dusk",
+   "weather": "rain",
+   "hair": "one_side",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "wide_hat"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "cheerful.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 조용히 생각에",
+    "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_satin_long_pj",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "hide_behind.sketchbook",
+   "time": "forenoon",
+   "weather": "summer",
+   "hair": "down",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "light": "side",
+   "depth": "flat",
+   "placeParts": {
+    "core": "a garden in her element's kingdom",
+    "layout": "under a pergola",
+    "details": [
+     "a mossy wall"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_brace",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "knees_together",
+   "gaze": "camera",
+   "item": "gc_festival__yukata_slit",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "overwatch",
+    "character": "Ana",
+    "cut": "festival",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_festival__yukata_slit",
+     "design": "cosplay.festival.yukata_slit",
+     "ko": "트임 유카타",
+     "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "situ": "slit",
+   "time": "lamplight",
+   "turn": "front",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an editorial photo studio",
+    "layout": "out on the white sweep",
+    "details": [
+     "a few low steps"
+    ]
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "opera_coat",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_train_stepped",
+   "time": "day_indoor",
+   "ostyle": {
+    "acc": "belt"
+   },
+   "light": "top",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a masquerade ballroom",
+    "layout": "by the balustrade",
+    "details": [
+     "musicians"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev.2",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 먹을 것 쪽으로 고개 · 코",
+    "en": "her head has turned toward the nearest food even in the middle of it, her nose lifted to the smell and her eyes lit up",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "half_kneel_use",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "prop",
+   "left": "floor_brace",
+   "legs": "",
+   "gaze": "window",
+   "item": "lab_coat_crop",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "time": "night",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "night_snow",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "음식 냄새 쪽으로 고개",
+    "en": "her nose has lifted toward the smell of food nearby, her head turning to follow it and her eyes bright",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_court",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "racket_strings",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "yami_kawaii",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "hair": "twin_tails",
+   "turn": "right",
+   "ostyle": {
+    "material": "velvet",
+    "pattern": "animal"
+   },
+   "weather": "spring",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "petals_hair",
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "cheerful.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 기울여 말 걸기 · 어깨 들썩",
+    "en": "she has turned to chat with someone just out of frame, her whole upper body leaning toward them and her shoulders bouncing",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a quiet tiled swimming-pool changing vestibule with a wooden towel-wringer and a small stack of dry towels under warm afternoon skylight — she has stopped after a swim to wring out a long towel; leaning into the crank stretches the",
+    "a narrow old-city tram at an uphill stop, an ornate iron bench and an open ticket hatch, the snapped wooden parasol rib caught in the doorway beside her — her folding parasol has jammed open against the tram door as the departure bell",
+    "a boudoir photo set — reclining on her back",
+    "a pharmacy dispensing room with a long wooden counter — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a Roman marble bath hall — lying on her front",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — standing",
+    "a glamping deck beside a lake — swimming freestyle at an easy pace",
+    "a garden with a pond in her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a chandelier ballroom at a masquerade — standing",
+    "a perfumer's desk with tiers of small glass bottles — holds a heavy black cast-iron cauldron pot at chest height",
+    "an outdoor court for tennis or basketball — straightens the strings of a tennis racket with her fingertips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a quiet tiled swimming-pool changing vestibule with a wooden towel-wringer and a small stack of dry towels under warm afternoon skylight — she has stopped after a swim to wring out a long towel; leaning into the crank stretches the",
+    "a narrow old-city tram at an uphill stop, an ornate iron bench and an open ticket hatch, the snapped wooden parasol rib caught in the doorway beside her — her folding parasol has jammed open against the tram door as the departure bell",
+    "a boudoir photo set — reclining on her back",
+    "a pharmacy dispensing room with a long wooden counter — holds a block of planed oak showing its growth rings in both hands in front of her",
+    "a Roman marble bath hall — lying on her front",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — standing",
+    "a glamping deck beside a lake — swimming freestyle at an easy pace",
+    "a garden with a pond in her element's kingdom — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a chandelier ballroom at a masquerade — standing",
+    "a perfumer's desk with tiers of small glass bottles — holds a heavy black cast-iron cauldron pot at chest height",
+    "an outdoor court for tennis or basketball — straightens the strings of a tennis racket with her fingertips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   }
+  }
+ ]
+}
