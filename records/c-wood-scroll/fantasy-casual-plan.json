@@ -1,0 +1,463 @@
+{
+ "card": "c-wood-scroll",
+ "world": "fantasy",
+ "seed": 769960470,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:dc_justice_league/corset · situ:knot · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8481
+  },
+  "cosplay": {
+   "rows": 711
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_puff_balconette",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "first_try.violin",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "shell_necklace"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "layout": "by the curtain",
+    "details": [
+     "hoops"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_satin_long_pj",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "vivid",
+   "shade": "kelly",
+   "kind": "hold",
+   "event": "el_obj_scroll_unroll",
+   "time": "dawn",
+   "turn": "",
+   "ostyle": {
+    "layer": "cardigan",
+    "pattern": "stripe"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a field table",
+     "folding stools"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_raise_3q",
+   "use": "phone_call",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "gc_corset__gt_tulle_corset",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Harley Quinn",
+    "cut": "corset",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_corset__gt_tulle_corset",
+     "design": "gothic.gt_tulle_corset",
+     "ko": "튤 미니 + 코르셋 톱",
+     "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+     "features": [
+      "allure",
+      "legwear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_tulle_corset"
+     }
+    }
+   },
+   "time": "lamplight",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "edge_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_coverall",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "situ": "knot",
+   "time": "forenoon",
+   "turn": "front",
+   "ostyle": {
+    "material": "w_stitched_suede",
+    "fit": "cropped"
+   },
+   "weather": "summer",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "goggles_up",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "waterski_bay",
+   "ofam": "active",
+   "item": "ac_kneeskin_race",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "event": "kite_tug",
+   "time": "neon",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_lookback",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_velvet_gown",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neutral",
+   "shade": "soft_grey",
+   "event": "wear_train_billow",
+   "time": "overcast",
+   "ostyle": {
+    "layer": "shawl",
+    "placement": "contrast_trim"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.gap.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈 휘둥그레 · 어깨 튐",
+    "en": "for once her composure cracks: her eyes fly wide and her shoulders jerk up",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a study or library in her element's kingdom — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "an adults-only open-air kinetic art festival in a graphene city plaza, where a floor sculpture throws broad rippling bands of white light across the paving — a sudden programmed ripple of light has swept under her feet during the public",
+    "a quiet futuristic passenger capsule with a broad curved diamond-glass window, a recessed seat and the city far below — on the way home she balances a shallow takeaway soup bowl on her knees and tilts it just enough to watch a single",
+    "a glamping deck beside a lake — standing",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "a night river covered with floating paper lanterns — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an outdoor bath — standing",
+    "a circus tent ring under a striped canopy — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — holds a bowl of hot food at chest height",
+    "an esports arena — holds a smartphone to her ear",
+    "a hillside wind farm — holds a long paper scroll on carved wooden rollers in both hands in front of her",
+    "a sunny bay behind a speedboat — swimming freestyle at an easy pace",
+    "a sunlit white marble temple — lying on her left side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a study or library in her element's kingdom — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "an adults-only open-air kinetic art festival in a graphene city plaza, where a floor sculpture throws broad rippling bands of white light across the paving — a sudden programmed ripple of light has swept under her feet during the public",
+    "a quiet futuristic passenger capsule with a broad curved diamond-glass window, a recessed seat and the city far below — on the way home she balances a shallow takeaway soup bowl on her knees and tilts it just enough to watch a single",
+    "a glamping deck beside a lake — standing",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "a night river covered with floating paper lanterns — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an outdoor bath — standing",
+    "a circus tent ring under a striped canopy — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — holds a bowl of hot food at chest height",
+    "an esports arena — holds a smartphone to her ear",
+    "a hillside wind farm — holds a long paper scroll on carved wooden rollers in both hands in front of her",
+    "a sunny bay behind a speedboat — swimming freestyle at an easy pace",
+    "a sunlit white marble temple — lying on her left side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   }
+  }
+ ]
+}

@@ -1,0 +1,472 @@
+{
+ "card": "c-wood-scroll",
+ "world": "steampunk",
+ "seed": 769960471,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:overwatch/latex · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8481
+  },
+  "cosplay": {
+   "rows": 711
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "glamping_deck",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "sw_one_sleeve_surf",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "charcoal_mustard",
+   "time": "neon",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain",
+    "placement": "top_only"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "water_trail",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_tilt_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_towel_dress",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "fam_ba_turban_slip",
+   "time": "forenoon",
+   "weather": "summer",
+   "turn": "",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "hair_ribbon"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "by the parapet",
+    "details": [
+     "flower boxes",
+     "floor cushions"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 어깨 수평",
+    "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_full",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_latex__side_cutout",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "overwatch",
+    "character": "Torbjörn",
+    "cut": "latex",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_latex__side_cutout",
+     "design": "cosplay.latex.side_cutout",
+     "ko": "옆선 컷아웃 라텍스 캣수트",
+     "en": "a glossy latex catsuit with waist cut-outs and a sweetheart neckline",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "fx_star_fall",
+   "time": "night",
+   "weather": "rain",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "near the wings",
+    "details": [
+     "crystal stars"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "calm.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "작게 끄덕 · 어깨 수평",
+    "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "soccer_pitch",
+   "ofam": "active",
+   "item": "figure_skate_practice",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jog_env",
+   "use": "",
+   "posture": "jog",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "denier": "d40",
+   "event": "el_c_fizz",
+   "time": "overcast",
+   "hair": "half_up",
+   "ostyle": {
+    "layer": "waist_tied"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "gt_capelet_dress",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "strap",
+   "time": "day_indoor",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "bodycon",
+    "layer": "shawl",
+    "acc": "choker"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "flat",
+   "moment": "lipstick_fresh",
+   "placeParts": {
+    "core": "a mirrored labyrinth",
+    "layout": "in a round chamber",
+    "details": [
+     "endless reflections",
+     "glass panels"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧은 몸 · 우아한 턱",
+    "en": "she holds herself beautifully straight with her chin poised at a graceful angle, her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "od_shacket",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_tangerine",
+   "denier": "d60",
+   "hair": "twin_tails",
+   "ostyle": {
+    "acc": "baseball_cap"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a study or library in her element's kingdom — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "an adults-only open-air kinetic art festival in a graphene city plaza, where a floor sculpture throws broad rippling bands of white light across the paving — a sudden programmed ripple of light has swept under her feet during the public",
+    "a quiet futuristic passenger capsule with a broad curved diamond-glass window, a recessed seat and the city far below — on the way home she balances a shallow takeaway soup bowl on her knees and tilts it just enough to watch a single",
+    "a glamping deck beside a lake — standing",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "a night river covered with floating paper lanterns — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an outdoor bath — standing",
+    "a glamping deck beside a lake — kneeling upright on a soft surface",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a grass soccer pitch with crisp white lines — jogging at an easy pace",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a long paper scroll on carved wooden rollers up beside her face",
+    "a hydrogen filling station at dusk — kneeling on the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a study or library in her element's kingdom — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "an adults-only open-air kinetic art festival in a graphene city plaza, where a floor sculpture throws broad rippling bands of white light across the paving — a sudden programmed ripple of light has swept under her feet during the public",
+    "a quiet futuristic passenger capsule with a broad curved diamond-glass window, a recessed seat and the city far below — on the way home she balances a shallow takeaway soup bowl on her knees and tilts it just enough to watch a single",
+    "a glamping deck beside a lake — standing",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "a night river covered with floating paper lanterns — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an outdoor bath — standing",
+    "a glamping deck beside a lake — kneeling upright on a soft surface",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a grass soccer pitch with crisp white lines — jogging at an easy pace",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a long paper scroll on carved wooden rollers up beside her face",
+    "a hydrogen filling station at dusk — kneeling on the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "elegant"
+   }
+  }
+ ]
+}
