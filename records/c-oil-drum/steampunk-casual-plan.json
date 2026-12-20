@@ -1,0 +1,452 @@
+{
+ "card": "c-oil-drum",
+ "world": "steampunk",
+ "seed": 768972611,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:legend_of_galactic_heroes/formal · situ:sheer_light · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8481
+  },
+  "cosplay": {
+   "rows": 711
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "tram_stop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_uniform_inspired_sculpt",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "snow_fair",
+   "time": "overcast",
+   "turn": "",
+   "light": "back",
+   "depth": "flat",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_tilt_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "arms_crossed",
+   "left": "arms_crossed",
+   "legs": "",
+   "gaze": "up",
+   "item": "deep_armhole_tank",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "noon",
+   "staging": "free",
+   "turn": "right",
+   "weather": "spring",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "petals_hair",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "by the parapet",
+    "details": [
+     "an iron railing"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_formal__column_gown",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "legend_of_galactic_heroes",
+    "character": "Oskar von Reuenthal",
+    "cut": "formal",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_formal__column_gown",
+     "design": "evening.column_gown",
+     "ko": "칼럼 가운",
+     "en": "a backless column gown",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "column_gown"
+     }
+    }
+   },
+   "event": "el_obj_drum_steelpan",
+   "time": "night",
+   "weather": "night_snow",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a row of footlights"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "mischievous.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 쑥 내밀고 꾸미는 중",
+    "en": "she leans way out over the edge with her shoulders hunched up gleefully, her head cocked as if plotting something",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_pharmacy",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_high_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "top",
+   "right": "prop",
+   "left": "lap",
+   "legs": "",
+   "gaze": "window",
+   "item": "st_leopard_leather_biker",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "fluorescent",
+   "hair": "hairband",
+   "staging": "free",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "paint_streak",
+   "temper": {
+    "base": "mischievous",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "mischievous.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몰래 돌아보며 손 발톱처럼",
+    "en": "she is sneaking a look back at someone just out of frame, her left hand raised with the fingers curled like a claw, her shoulders hunched",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "ride_teacup",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "of_vest_suit",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "sheer_light",
+   "light": "back",
+   "turn": "left",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "brooch"
+   },
+   "weather": "snow",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_linen_set",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "plaid",
+   "event": "pl_hammam_foam",
+   "time": "lamplight",
+   "hair": "tucked",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist",
+    "acc": "anklet",
+    "pattern": "paisley"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "left_third",
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "lie",
+   "temper": {
+    "base": "mischievous",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a study or library in her element's kingdom — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "an adults-only open-air kinetic art festival in a graphene city plaza, where a floor sculpture throws broad rippling bands of white light across the paving — a sudden programmed ripple of light has swept under her feet during the public",
+    "a quiet futuristic passenger capsule with a broad curved diamond-glass window, a recessed seat and the city far below — on the way home she balances a shallow takeaway soup bowl on her knees and tilts it just enough to watch a single",
+    "a glamping deck beside a lake — standing",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "a night river covered with floating paper lanterns — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an outdoor bath — standing",
+    "a tram stop on a leafy boulevard — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — caught at the top of a joyful jump",
+    "a pharmacy dispensing room with a long wooden counter — holds a steel oil drum barrel at chest height",
+    "a giant spinning teacup ride — seated on a chair",
+    "a Roman marble bath hall — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a study or library in her element's kingdom — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "an adults-only open-air kinetic art festival in a graphene city plaza, where a floor sculpture throws broad rippling bands of white light across the paving — a sudden programmed ripple of light has swept under her feet during the public",
+    "a quiet futuristic passenger capsule with a broad curved diamond-glass window, a recessed seat and the city far below — on the way home she balances a shallow takeaway soup bowl on her knees and tilts it just enough to watch a single",
+    "a glamping deck beside a lake — standing",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "a night river covered with floating paper lanterns — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an outdoor bath — standing",
+    "a tram stop on a leafy boulevard — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — caught at the top of a joyful jump",
+    "a pharmacy dispensing room with a long wooden counter — holds a steel oil drum barrel at chest height",
+    "a giant spinning teacup ride — seated on a chair",
+    "a Roman marble bath hall — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "lantern",
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "clumsy"
+   }
+  }
+ ]
+}
