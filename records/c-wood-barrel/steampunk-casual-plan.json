@@ -1,0 +1,447 @@
+{
+ "card": "c-wood-barrel",
+ "world": "steampunk",
+ "seed": 771499233,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:goddess_of_victory_nikke/crop_set · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8517
+  },
+  "cosplay": {
+   "rows": 715
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_vinyl_stage_leotard",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_fam_wood_sprout",
+   "time": "night",
+   "hair": "messy_bun",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 먹을 것 쪽으로 고개 · 코",
+    "en": "her head has turned toward the nearest food even in the middle of it, her nose lifted to the smell and her eyes lit up",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "behind_head_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_house_kaftan",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "secret_letter",
+   "time": "noon",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized"
+   },
+   "light": "back",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "a low parapet",
+     "distant towers"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_full",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "gc_crop_set__crop_wrap_skirt",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "goddess_of_victory_nikke",
+    "character": "Rapunzel",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_crop_set__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "lamplight",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "군것질하며 구경 · 입가 부스러기",
+    "en": "she nibbles the snack in her left hand while she watches the people around her, a crumb on her lip",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "suite_balcony",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "recline_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "dr_peplos",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "neon",
+   "hair": "tucked",
+   "turn": "front",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "bangles"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "lipstick_fresh",
+   "wcol": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_skate_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neon",
+   "shade": "acid_yellow",
+   "denier": "d60",
+   "kind": "both",
+   "event": "wear_board_kick",
+   "turn": "",
+   "ostyle": {
+    "fit": "relaxed_wide",
+    "pattern": "plain",
+    "placement": "top_only"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 볼 가득 우물우물",
+    "en": "even in the middle of it her cheeks are round and full with a mouthful she has not finished, still chewing",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ed_zebra_pencil",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a masquerade ballroom",
+    "layout": "beneath the gallery",
+    "details": [
+     "tall mirrors"
+    ]
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a long paper scroll on carved wooden rollers up beside her face",
+    "her apartment breakfast nook, with a hand-cranked pasta roller clamped at the side of the kitchen island and long fresh noodles hanging in midair — the paper-like pasta sheet has unexpectedly become a cascade of long noodles; she lifts",
+    "a breezy coastal picnic overlook with a low stone seat, sea grasses and white sailboats far below, soft morning sunshine — she uses a huge unfolded blank topographic map as a little sunshade over her picnic seat, pausing before lunch while",
+    "a hydrogen filling station at dusk — kneeling on the ground",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a long paper scroll on carved wooden rollers up beside her face",
+    "a grass soccer pitch with crisp white lines — jogging at an easy pace",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — walking down the stairs one step at a time",
+    "an esports arena — walking down the stairs one step at a time",
+    "a hotel suite balcony high above the city at night — holds a coopered oak barrel bound in both hands in front of her",
+    "a hydrogen filling station at dusk — polishes the lenses of a pair of thin-framed glasses with a soft cloth",
+    "a chandelier ballroom at a masquerade — standing with her back gently arched and her weight shifted onto one hip"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a long paper scroll on carved wooden rollers up beside her face",
+    "her apartment breakfast nook, with a hand-cranked pasta roller clamped at the side of the kitchen island and long fresh noodles hanging in midair — the paper-like pasta sheet has unexpectedly become a cascade of long noodles; she lifts",
+    "a breezy coastal picnic overlook with a low stone seat, sea grasses and white sailboats far below, soft morning sunshine — she uses a huge unfolded blank topographic map as a little sunshade over her picnic seat, pausing before lunch while",
+    "a hydrogen filling station at dusk — kneeling on the ground",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a long paper scroll on carved wooden rollers up beside her face",
+    "a grass soccer pitch with crisp white lines — jogging at an easy pace",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — walking down the stairs one step at a time",
+    "an esports arena — walking down the stairs one step at a time",
+    "a hotel suite balcony high above the city at night — holds a coopered oak barrel bound in both hands in front of her",
+    "a hydrogen filling station at dusk — polishes the lenses of a pair of thin-framed glasses with a soft cloth",
+    "a chandelier ballroom at a masquerade — standing with her back gently arched and her weight shifted onto one hip"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "glutton"
+   }
+  }
+ ]
+}
