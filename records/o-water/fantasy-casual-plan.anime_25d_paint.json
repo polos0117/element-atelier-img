@@ -1,0 +1,437 @@
+{
+ "card": "o-water",
+ "world": "fantasy",
+ "seed": 776990868,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:dc_justice_league/leotard · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/e0284058b29f/element-atelier-img",
+ "shadeRead": "/workspace/scratch/e0284058b29f/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../e0284058b29f/element-atelier-img/records",
+   "cuts": 8496
+  },
+  "cosplay": {
+   "rows": 717
+  },
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 3932
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_strap",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_mock",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "flower_offer",
+   "time": "noon",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "sheer_shirt"
+   },
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a misty enchanted garden",
+    "layout": "beside an old stone arch",
+    "details": [
+     "a crumbling wall"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_slouch_sweater_dress",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "time": "morning",
+   "ostyle": {
+    "layer": "apron",
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "fog",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "frost_breath",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a weapon rack",
+     "a hanging lantern"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_leotard__jazz_leotard",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Raven (adult Rachel Roth)",
+    "cut": "leotard",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_leotard__jazz_leotard",
+     "design": "costume.jazz_leotard",
+     "ko": "재즈 무대",
+     "en": "a sequined jazz dance leotard with a short flared skirt",
+     "features": [
+      "act_dance",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "jazz_leotard"
+     }
+    }
+   },
+   "event": "el_o_balloons",
+   "time": "golden",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_skeleton_gown",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "snowball_ambush",
+   "time": "night",
+   "hair": "hairband",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "jetski_jetty",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "up",
+   "item": "od_fisherman_knit",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "situ": "strap",
+   "time": "dawn",
+   "staging": "free",
+   "turn": "right",
+   "weather": "spring",
+   "light": "back",
+   "moment": "lashes_drops",
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "dt_leopard_bodycon",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "material": "knit",
+    "fit": "tailored",
+    "layer": "cropped_jacket"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "wdet": true
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a long paper scroll on carved wooden rollers up beside her face",
+    "her apartment breakfast nook, with a hand-cranked pasta roller clamped at the side of the kitchen island and long fresh noodles hanging in midair — the paper-like pasta sheet has unexpectedly become a cascade of long noodles; she lifts",
+    "a breezy coastal picnic overlook with a low stone seat, sea grasses and white sailboats far below, soft morning sunshine — she uses a huge unfolded blank topographic map as a little sunshade over her picnic seat, pausing before lunch while",
+    "a hydrogen filling station at dusk — kneeling on the ground",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a long paper scroll on carved wooden rollers up beside her face",
+    "a grass soccer pitch with crisp white lines — jogging at an easy pace",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a misty enchanted garden of moss — standing with her back gently arched and her weight shifted onto one hip",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an amusement-park parade street lined with spectators — running mid-stride",
+    "a night river covered with floating paper lanterns — perched on a ledge or edge",
+    "a sunny marina jetty — swimming breaststroke",
+    "a hydrogen filling station at dusk — carries a blue glass bottle of sea water low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "work_moment",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a long paper scroll on carved wooden rollers up beside her face",
+    "her apartment breakfast nook, with a hand-cranked pasta roller clamped at the side of the kitchen island and long fresh noodles hanging in midair — the paper-like pasta sheet has unexpectedly become a cascade of long noodles; she lifts",
+    "a breezy coastal picnic overlook with a low stone seat, sea grasses and white sailboats far below, soft morning sunshine — she uses a huge unfolded blank topographic map as a little sunshade over her picnic seat, pausing before lunch while",
+    "a hydrogen filling station at dusk — kneeling on the ground",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a long paper scroll on carved wooden rollers up beside her face",
+    "a grass soccer pitch with crisp white lines — jogging at an easy pace",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a misty enchanted garden of moss — standing with her back gently arched and her weight shifted onto one hip",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an amusement-park parade street lined with spectators — running mid-stride",
+    "a night river covered with floating paper lanterns — perched on a ledge or edge",
+    "a sunny marina jetty — swimming breaststroke",
+    "a hydrogen filling station at dusk — carries a blue glass bottle of sea water low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  }
+ ]
+}

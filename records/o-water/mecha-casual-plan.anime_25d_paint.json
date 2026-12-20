@@ -1,0 +1,470 @@
+{
+ "card": "o-water",
+ "world": "mecha",
+ "seed": 776990870,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:marvel_endgame/leotard · situ:sheer_light · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/e0284058b29f/element-atelier-img",
+ "shadeRead": "/workspace/scratch/e0284058b29f/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "../e0284058b29f/element-atelier-img/records",
+   "cuts": 8496
+  },
+  "cosplay": {
+   "rows": 717
+  },
+  "pending": {
+   "roots": [
+    ".."
+   ],
+   "cuts": 3932
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_longsleeve",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pastel",
+   "shade": "lavender",
+   "event": "wear_rash_peel",
+   "time": "lamplight",
+   "hair": "pinned_up",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "boyfriend_shirt",
+    "acc": "wide_hat",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a futuristic spa",
+    "layout": "on the lounging deck",
+    "details": [
+     "floating orbs"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cable_lounge",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gift_surprise",
+   "time": "dusk",
+   "weather": "rain",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "by the parapet",
+    "details": [
+     "an iron railing"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_raise_3q",
+   "use": "lipstick_apply",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_leotard__ballet_practice",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Magik (adult Illyana Rasputin)",
+    "cut": "leotard",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_leotard__ballet_practice",
+     "design": "active.ballet_practice",
+     "ko": "발레 연습복 — 레오타드 + 랩스커트",
+     "en": "a ballet leotard with a short wrap skirt, tights and leg warmers",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "legwear",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "ballet_practice"
+     }
+    }
+   },
+   "situ": "sheer_light",
+   "kind": "raise",
+   "time": "morning",
+   "light": "back",
+   "turn": "left",
+   "weather": "spring",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "옆 사람에게 몸 기울여 팔에 손",
+    "en": "she has bent a little toward someone just out of frame, her left hand resting lightly on their arm at the frame edge",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "amuse_wheel",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_mesh_layer",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "event": "el_o_plants",
+   "time": "dawn",
+   "hair": "messy_bun",
+   "turn": "",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 풀림",
+    "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+    "expr": "nostalgic"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "up",
+   "item": "wk_mohair",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_mustard",
+   "time": "night",
+   "ostyle": {
+    "material": "w_bonded",
+    "wear": "layer_peek",
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "night_snow",
+   "light": "side",
+   "depth": "flat",
+   "moment": "snow_lashes",
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "squat_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "screen_left",
+   "item": "hanfu_formal",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "forenoon",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "snow",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "confetti",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "gentle.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 둥글게",
+    "en": "she tilts her head with her shoulders rounded and soft, her whole body gentle and unhurried",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a long paper scroll on carved wooden rollers up beside her face",
+    "her apartment breakfast nook, with a hand-cranked pasta roller clamped at the side of the kitchen island and long fresh noodles hanging in midair — the paper-like pasta sheet has unexpectedly become a cascade of long noodles; she lifts",
+    "a breezy coastal picnic overlook with a low stone seat, sea grasses and white sailboats far below, soft morning sunshine — she uses a huge unfolded blank topographic map as a little sunshade over her picnic seat, pausing before lunch while",
+    "a hydrogen filling station at dusk — kneeling on the ground",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a long paper scroll on carved wooden rollers up beside her face",
+    "a grass soccer pitch with crisp white lines — jogging at an easy pace",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a futuristic spa of white curves and soft light — sitting on the ground",
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "a university festival lane of booths under bunting and paper lanterns — glides a slim tube of deep-red lipstick slowly across her lower lip",
+    "the cabin of a Ferris wheel high above an amusement park — checks the seat number on a paper ticket",
+    "a hillside wind farm — standing",
+    "a sunlit white marble temple — holds a blue glass bottle of sea water at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "work_moment",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a long paper scroll on carved wooden rollers up beside her face",
+    "her apartment breakfast nook, with a hand-cranked pasta roller clamped at the side of the kitchen island and long fresh noodles hanging in midair — the paper-like pasta sheet has unexpectedly become a cascade of long noodles; she lifts",
+    "a breezy coastal picnic overlook with a low stone seat, sea grasses and white sailboats far below, soft morning sunshine — she uses a huge unfolded blank topographic map as a little sunshade over her picnic seat, pausing before lunch while",
+    "a hydrogen filling station at dusk — kneeling on the ground",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a long paper scroll on carved wooden rollers up beside her face",
+    "a grass soccer pitch with crisp white lines — jogging at an easy pace",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a futuristic spa of white curves and soft light — sitting on the ground",
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "a university festival lane of booths under bunting and paper lanterns — glides a slim tube of deep-red lipstick slowly across her lower lip",
+    "the cabin of a Ferris wheel high above an amusement park — checks the seat number on a paper ticket",
+    "a hillside wind farm — standing",
+    "a sunlit white marble temple — holds a blue glass bottle of sea water at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "caring"
+   }
+  }
+ ]
+}
