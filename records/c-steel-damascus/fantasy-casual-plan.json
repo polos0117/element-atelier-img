@@ -1,0 +1,457 @@
+{
+ "card": "c-steel-damascus",
+ "world": "fantasy",
+ "seed": 728927663,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:dc_justice_league/slit_gown · situ:sheer_light · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8409
+  },
+  "cosplay": {
+   "rows": 709
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_lifeguard_event_sculpt",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_c_portrait",
+   "time": "overcast",
+   "weather": "autumn",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain",
+    "placement": "top_only"
+   },
+   "light": "back",
+   "depth": "layered",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an old stone chapel",
+    "layout": "under a rose window",
+    "details": [
+     "worn steps"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_hammam_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "laundry_rush",
+   "time": "dawn",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "bangles"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "a sun lounger",
+     "drying laundry"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "nimble.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "몸 휙 비틀어 피함",
+    "en": "she has already twisted clear of it in one quick sideways lean, her shoulders light and her body coiled",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "gyaru_peace",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_slit_gown__tango_dress",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Killer Frost (Caitlin Snow)",
+    "cut": "slit_gown",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_slit_gown__tango_dress",
+     "design": "costume.tango_dress",
+     "ko": "탱고 드레스",
+     "en": "a backless high-slit tango dress",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "tango_dress"
+     }
+    }
+   },
+   "situ": "sheer_light",
+   "light": "back",
+   "turn": "front",
+   "weather": "summer",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.camera.2",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 괴고 옆으로 무심한 브이",
+    "en": "she props her chin on her left hand, her right hand holding a flat V sign out to the side without looking at it, two fingers clearly up",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tram_inside",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_yoke_sweater",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "missed_stop",
+   "time": "night",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "hair_ribbon"
+   },
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.face.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "무심한 얼굴 · 눈 비낌",
+    "en": "her face is cool and blank, her eyes half-lidded and turned slightly away, not a flicker of interest",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_tiered_maxi",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "key_snap",
+   "time": "noon",
+   "weather": "spring",
+   "hair": "twin_tails",
+   "turn": "",
+   "ostyle": {
+    "acc": "wide_hat"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "door_frame",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_brewery",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "st_leopard_leather_biker",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "time": "fluorescent",
+   "hair": "messy_bun",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "flat",
+   "moment": "pencil_ear",
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   },
+   "reaction": {
+    "id": "aloof.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "소란에 등 반쯤 · 고개 돌림",
+    "en": "she has turned her back halfway on the bustle, her shoulders loose and her head turned away",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a heavy black cast-iron cauldron pot at chest height",
+    "an adults-only winter cabaret terrace during the first-snow fair, a small chestnut brazier on a stone table and falling snow beyond a glass windbreak — the first chestnuts pop from their paper tray all at once; she rocks backward laughing",
+    "a private vintage listening booth with upholstered walls, a turntable behind glass and a small round stool under an amber lamp — alone during a listening break she bounces on the stool and pretends a long bread roll is a microphone, one",
+    "an outdoor court for tennis or basketball — straightens the strings of a tennis racket with her fingertips",
+    "a perfumer's desk with tiers of small glass bottles — holds a heavy black cast-iron cauldron pot at chest height",
+    "a chandelier ballroom at a masquerade — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — standing",
+    "an old stone chapel lit by candles — standing",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "a themed concept café of pastel booths — seated on a chair",
+    "inside a vintage tram rolling through the city — standing",
+    "an underwater palace hall behind great glass arches — walking down the stairs one step at a time",
+    "a brewery hall of copper kettles — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns up beside her face"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a heavy black cast-iron cauldron pot at chest height",
+    "an adults-only winter cabaret terrace during the first-snow fair, a small chestnut brazier on a stone table and falling snow beyond a glass windbreak — the first chestnuts pop from their paper tray all at once; she rocks backward laughing",
+    "a private vintage listening booth with upholstered walls, a turntable behind glass and a small round stool under an amber lamp — alone during a listening break she bounces on the stool and pretends a long bread roll is a microphone, one",
+    "an outdoor court for tennis or basketball — straightens the strings of a tennis racket with her fingertips",
+    "a perfumer's desk with tiers of small glass bottles — holds a heavy black cast-iron cauldron pot at chest height",
+    "a chandelier ballroom at a masquerade — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — standing",
+    "an old stone chapel lit by candles — standing",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "a themed concept café of pastel booths — seated on a chair",
+    "inside a vintage tram rolling through the city — standing",
+    "an underwater palace hall behind great glass arches — walking down the stairs one step at a time",
+    "a brewery hall of copper kettles — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns up beside her face"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "often": [
+    "pastry",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "nimble"
+   }
+  }
+ ]
+}
