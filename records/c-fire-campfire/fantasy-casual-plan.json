@@ -1,0 +1,458 @@
+{
+ "card": "c-fire-campfire",
+ "world": "fantasy",
+ "seed": 731659746,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:claymore/bodysuit · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/aeaf011faa85/finish/element-atelier-img",
+ "shadeRead": "/workspace/scratch/aeaf011faa85/finish/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0
+  },
+  "usage": {
+   "dir": "../aeaf011faa85/finish/element-atelier-img/records",
+   "cuts": 8427
+  },
+  "cosplay": {
+   "rows": 711
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "board_wave",
+   "use": "",
+   "posture": "board_stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_leopard_bikini",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "slide_splash",
+   "time": "dawn",
+   "hair": "messy_bun",
+   "turn": "",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "placement": "tonal_layers"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_flannel_pj",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_obj_campfire_sparks",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "acc": "anklet"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "layout": "in a ready room",
+    "details": [
+     "a hanging lantern"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "gc_bodysuit__lg_harness_body",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "claymore",
+    "character": "Helen",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bodysuit__lg_harness_body",
+     "design": "lingerie.lg_harness_body",
+     "ko": "하네스 보디수트",
+     "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_harness_body"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "night",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "spot": "low_small",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "near the wings",
+    "details": [
+     "the footlit rim"
+    ]
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "둘레 사람 살피는 고개",
+    "en": "her head is turned to check on the people around her, her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "counter_rear",
+   "use": "",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_velvet_suit",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "late_dash",
+   "time": "forenoon",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "tram_inside",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "window",
+   "item": "dt_knit_bodycon",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "navy_yellow",
+   "denier": "d40",
+   "time": "day_indoor",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "baseball_cap",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_brewery",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_skate_set",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "site_label_upside",
+   "time": "fluorescent",
+   "ostyle": {
+    "acc": "belt"
+   },
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a study or library in her element's kingdom — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "an adults-only open-air kinetic art festival in a graphene city plaza, where a floor sculpture throws broad rippling bands of white light across the paving — a sudden programmed ripple of light has swept under her feet during the public",
+    "a quiet futuristic passenger capsule with a broad curved diamond-glass window, a recessed seat and the city far below — on the way home she balances a shallow takeaway soup bowl on her knees and tilts it just enough to watch a single",
+    "a glamping deck beside a lake — standing",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "a night river covered with floating paper lanterns — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an outdoor bath — standing",
+    "a calm lake behind a tow boat — standing balanced on her board",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — caught at the top of a joyful jump",
+    "the deck of a tall wooden sailing ship at sea — standing at a work surface",
+    "inside a vintage tram rolling through the city — holds a campfire of crossed split logs at chest height",
+    "a brewery hall of copper kettles — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a study or library in her element's kingdom — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "an adults-only open-air kinetic art festival in a graphene city plaza, where a floor sculpture throws broad rippling bands of white light across the paving — a sudden programmed ripple of light has swept under her feet during the public",
+    "a quiet futuristic passenger capsule with a broad curved diamond-glass window, a recessed seat and the city far below — on the way home she balances a shallow takeaway soup bowl on her knees and tilts it just enough to watch a single",
+    "a glamping deck beside a lake — standing",
+    "a circus tent ring under a striped canopy — standing and leaning her upper body forward toward the camera from the hips",
+    "a night river covered with floating paper lanterns — holds a Damascus-steel dagger whose blade shows flowing watery layered patterns in both hands in front of her",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an outdoor bath — standing",
+    "a calm lake behind a tow boat — standing balanced on her board",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — caught at the top of a joyful jump",
+    "the deck of a tall wooden sailing ship at sea — standing at a work surface",
+    "inside a vintage tram rolling through the city — holds a campfire of crossed split logs at chest height",
+    "a brewery hall of copper kettles — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  }
+ ]
+}
