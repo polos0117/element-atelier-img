@@ -1,0 +1,461 @@
+{
+ "card": "o-breath-helmet",
+ "world": "steampunk",
+ "seed": 858963979,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:konosuba/cutout_dress · situ:waist_tied · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {},
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8772
+  },
+  "cosplay": {
+   "rows": 744
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "ride_coaster",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ride_bar_high",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "bar_both",
+   "left": "bar_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "rp_idol_stage_cape_layer",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "hair": "hairband",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "curious.face.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 갸웃 · 눈 반짝",
+    "en": "her head is cocked sharply to one side, her eyes wide and bright and her brows raised with interest",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "poke_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_jersey_wrap_lounge",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "qt_cup_slide",
+   "time": "dawn",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a field table",
+     "a brazier"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "curious.face.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 가늘게 · 고개 내밂",
+    "en": "she squints at it with her brows knitted in fascination, her head pushed a little forward",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__pt_cutout_mini",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "konosuba",
+    "character": "Luna (Adventurers' Guild receptionist)",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__pt_cutout_mini",
+     "design": "party.pt_cutout_mini",
+     "ko": "사이드 컷아웃 미니",
+     "en": "a fitted mini dress with small side cutouts and pointed heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_cutout_mini"
+     }
+    }
+   },
+   "event": "el_o_balloons",
+   "time": "night",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "at the very center",
+    "details": [
+     "cotton clouds"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_pharmacy",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_raise_3q",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "prop",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "of_wrap_dress",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "vivid",
+   "shade": "fuchsia",
+   "time": "dusk",
+   "hair": "twin_tails",
+   "ostyle": {
+    "fit": "bodycon",
+    "acc": "silk_scarf",
+    "pattern": "check"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "rain",
+   "light": "top",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "heels_kicked",
+   "wdet": true,
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "curious.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "멈칫 · 고개 내밀고 손가락질",
+    "en": "she has frozen to stare at something new, her head pushed forward and her left hand pointing straight at it",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sc_harajuku",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "plaid",
+   "event": "snowball_ambush",
+   "time": "noon",
+   "ostyle": {
+    "material": "velvet",
+    "wear": "sleeves_up",
+    "fit": "cropped",
+    "acc": "beret",
+    "pattern": "animal"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "stair_landing",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_window",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "pt_tuxedo_mini",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "waist_tied",
+   "time": "forenoon",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "autumn",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "lipstick_fresh",
+   "wcol": true,
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "clumsy.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "돌다가 손에서 미끄러짐",
+    "en": "something small is slipping out of her right hand as she turns, her eyes going wide",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "the front car of a roller coaster at the top of its first climb — seated on a chair",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — caught at the top of a joyful jump",
+    "a pharmacy dispensing room with a long wooden counter — holds a copper diving helmet up beside her face",
+    "a sunlit white marble temple — sitting on the ground",
+    "a stairwell landing with a tall window — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "the front car of a roller coaster at the top of its first climb — seated on a chair",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — caught at the top of a joyful jump",
+    "a pharmacy dispensing room with a long wooden counter — holds a copper diving helmet up beside her face",
+    "a sunlit white marble temple — sitting on the ground",
+    "a stairwell landing with a tall window — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "curious",
+    "second": "clumsy"
+   }
+  }
+ ]
+}
