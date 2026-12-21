@@ -1,80 +1,164 @@
 {
  "card": "o-breath",
  "world": "steampunk",
- "seed": 511003793,
+ "seed": 810147119,
  "tree": 2,
- "style": "game_keyart",
- "required": "nation",
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:dc_justice_league/crop_set · situ:strap · ofree · gfree:roleplay+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 3959
+  },
+  "cosplay": {
+   "rows": 443
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
-   "era": "nation",
-   "place": "nation_roof",
-   "ofam": "bath",
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "lingerie",
    "treeV": 2,
    "prop": "",
-   "preset": "lie_front_full",
+   "preset": "floor_rear",
    "use": "",
-   "posture": "lie_front",
-   "support": "front_floor",
-   "frame": "full_body",
-   "body": "front",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
    "head": "with_body",
-   "camera": "low",
-   "right": "chin_both",
-   "left": "chin_both",
-   "legs": "feet_up",
-   "gaze": "camera",
-   "item": "towel_wrap",
-   "expr": "laughing_open",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_suspender_set",
+   "expr": "curious",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "jewel",
+   "shade": "sapphire",
+   "event": "fog_swallow",
+   "time": "night",
+   "hair": "twin_tails",
+   "ostyle": {
+    "layer": "stockings_garter"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "calm",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "calm.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "멈춰서 고개만 살짝",
+    "en": "she has gone completely still with her head tilted a little toward it, her shoulders relaxed and her back straight",
+    "expr": "pensive"
+   }
   },
   {
    "n": 2,
-   "era": "fantasy",
-   "place": "fx_observatory",
-   "ofam": "traditional",
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "chair_cross_prop",
-   "use": "book_hold",
-   "kind": "hold",
-   "posture": "sit_chair",
-   "support": "back_seat",
-   "frame": "three_quarter",
-   "body": "side",
-   "head": "with_body",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
    "camera": "eye",
-   "right": "prop",
-   "left": "lap",
-   "legs": "cross_legs",
-   "gaze": "at_prop",
-   "item": "caftan_evening",
-   "expr": "serious",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "offshoulder_knit",
+   "expr": "flustered",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_o_balloons",
+   "time": "overcast",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized"
+   },
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "floating petals",
+     "a carved spout"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "frugal.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "작게 끄덕 · 담담",
+    "en": "she takes it in her stride with a small contented nod, her shoulders settled",
+    "expr": "calm"
+   }
   },
   {
    "n": 3,
    "era": "now",
-   "place": "home_entry",
-   "ofam": "costume",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
    "treeV": 2,
    "prop": "",
    "preset": "crossed_wall",
@@ -83,77 +167,291 @@
    "support": "back_wall",
    "frame": "chest_up",
    "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
+   "head": "turn_side",
+   "camera": "high",
    "right": "arms_crossed",
    "left": "arms_crossed",
    "legs": "",
-   "gaze": "camera",
-   "item": "showgirl",
-   "expr": "pensive",
+   "gaze": "screen_right",
+   "item": "gc_crop_set__pt_sparkle_two",
+   "expr": "amused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Cheetah (Barbara Ann Minerva)",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_crop_set__pt_sparkle_two",
+     "design": "party.pt_sparkle_two",
+     "ko": "반짝이 크롭 투피스",
+     "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+     "features": [
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_sparkle_two"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "fluorescent",
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "temper": {
+    "base": "calm",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 4,
-   "era": "nation",
-   "place": "nation_room",
-   "ofam": "everyday",
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "active",
+   "item": "ac_kneeskin_race",
    "treeV": 2,
-   "prop": "0",
-   "preset": "pocket_look",
-   "use": "sig_hold",
-   "kind": "hold",
-   "posture": "stand",
-   "support": "none",
-   "frame": "waist_up",
-   "body": "front_3q",
-   "head": "tilt",
-   "camera": "eye",
-   "right": "prop",
-   "left": "pocket",
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "at_prop",
-   "item": "hoodie_leggings",
-   "expr": "flustered",
+   "gaze": "",
+   "expr": "calm",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "event": "pl_dive_glass",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "material": "matte_tech",
+    "layer": "waist_tied"
+   },
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "frugal.face.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "수수한 만족 · 작은 웃음",
+    "en": "her face is plain and content, with only a small modest smile",
+    "expr": "calm"
+   }
   },
   {
    "n": 5,
    "era": "site",
-   "place": "site_kiln",
-   "ofam": "subculture",
+   "place": "site_refinery",
+   "ofam": "dongtan",
    "treeV": 2,
    "prop": "",
-   "preset": "shush_close",
+   "preset": "rail_sky_low",
    "use": "",
-   "posture": "stand",
+   "posture": "lean_rail",
    "support": "none",
-   "frame": "face_close",
+   "frame": "waist_up",
    "body": "front",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "shush",
-   "left": "out",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
    "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_mustard",
+   "event": "first_customer",
+   "hair": "braid",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "calm.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿 · 군더더기 없음",
+    "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_lookback",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
    "gaze": "camera",
-   "item": "romantic_goth",
-   "expr": "wistful",
+   "item": "roman_stola",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "confetti",
+   "placeParts": {
+    "core": "a mirrored labyrinth",
+    "details": [
+     "soft coloured light",
+     "a hidden door"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a temple or shrine in her element's kingdom — standing",
+    "an antique overnight sleeper train compartment with a folded blanket on a brass-framed lower berth and a dark rain-streaked window — An overhead reading lamp has just broken loose on its joint and swung down; she catches the lamp by its",
+    "a warm public conservatory with a spiral staircase, an indoor koi pond and a hanging glass rain sculpture — She pauses during a walk to shield a tiny paper boat drifting across the pond from the glass sculpture dripping overhead, leaning",
+    "a desert oasis at golden hour — standing",
+    "a brewery hall of copper kettles — standing with one foot up on a step",
+    "an indoor climbing wall of coloured holds — holds a blue glass bottle of sea water in both hands in front of her",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — standing",
+    "a sunlit white marble temple — sitting on the ground",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "an escape room dressed as an old study — standing",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side"
+   ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "evkind": "seasonal",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a temple or shrine in her element's kingdom — standing",
+    "an antique overnight sleeper train compartment with a folded blanket on a brass-framed lower berth and a dark rain-streaked window — An overhead reading lamp has just broken loose on its joint and swung down; she catches the lamp by its",
+    "a warm public conservatory with a spiral staircase, an indoor koi pond and a hanging glass rain sculpture — She pauses during a walk to shield a tiny paper boat drifting across the pond from the glass sculpture dripping overhead, leaning",
+    "a desert oasis at golden hour — standing",
+    "a brewery hall of copper kettles — standing with one foot up on a step",
+    "an indoor climbing wall of coloured holds — holds a blue glass bottle of sea water in both hands in front of her",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — standing",
+    "a sunlit white marble temple — sitting on the ground",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "an escape room dressed as an old study — standing",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "frugal"
+   }
   }
  ]
 }
