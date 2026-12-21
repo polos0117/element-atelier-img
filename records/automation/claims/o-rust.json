@@ -78,7 +78,7 @@
   {
    "key": "o-rust",
    "execution": "element-o-rust-da81-20261221",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-20T23:42:01.775Z",
    "date_kst": "2026-12-21",
    "date_utc": "2026-12-20",
@@ -111,19 +111,30 @@
     "o-rust_mecha_anime_25d_paint_f_casual7.webp",
     "o-rust_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "stage": "awaiting_registration",
+   "stage": "complete",
    "world_candidates": 18,
    "style": "anime_25d_paint",
    "sheet_library_file_id": "libfile_fde3_f-6fab6b9099e481919a80b489d60b2d4d_98b1a6e2ce088191ba8bb0642c227ef6",
    "preview_library_file_id": "libfile_fde3_f-8dde2d248e888191b7cdf5149b174679_98b1a6e2ce088191ba8bb0642c227ef6",
    "checkpoint_library_file_id": "libfile_fde3_f-4678ba9018888191ad7bf2ee8d72385e_98b1a6e2ce088191ba8bb0642c227ef6",
-   "reason": "선택 세계컷 3장 및 일상·직업컷 27장 생성 완료. 재생성 없음. 등록 반영 확인 중.",
+   "reason": "세계컷 3·1·5 선택. 세계컷 3장 및 일상·직업컷 27장 등록 완료. 썸네일·그림 등록 워크플로 성공 및 도감 정확한 30개 파일 대조 완료. 판타지 2안 자동 선택 반영 확인. 생성된 이미지 재생성 없음; 계획 차이는 qa에 기록.",
    "selected_worlds": {
     "fantasy": 3,
     "steampunk": 1,
     "mecha": 5
    },
-   "generated_images": 30
+   "generated_images": 30,
+   "done_at": "2026-12-21T00:44:46.121Z",
+   "done_by": "element-o-rust-da81-20261221",
+   "completed_images": 30,
+   "registered_images": 30,
+   "registration_commit": "a06d13813c561817be6d154151ce492fe1a08dc2",
+   "image_commit": "558b739e15e05f8236c647898cc15baa6942b8ac",
+   "record_commit": "669615a3f1b8baa8de399f94a324753954be7638",
+   "thumbnail_workflow_run": 50702107071,
+   "registration_workflow_run": 50702185767,
+   "complete_sheet_library_file_id": "libfile_fde3_f-c60e60457e74819190bbe76ef397b280_98b1a6e2ce088191ba8bb0642c227ef6",
+   "complete_originals_library_file_id": "libfile_fde3_f-5f1b2f40742c819199bbd89bcc35044c_98b1a6e2ce088191ba8bb0642c227ef6"
   }
  ]
 }
