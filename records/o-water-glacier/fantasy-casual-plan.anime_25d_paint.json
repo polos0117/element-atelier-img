@@ -1,0 +1,460 @@
+{
+ "card": "o-water-glacier",
+ "world": "fantasy",
+ "seed": 855842252,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:marvel_endgame/sporty · situ:sleeves_up · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/83bac36cc8cf/element-atelier-img",
+ "shadeRead": "/workspace/scratch/83bac36cc8cf/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../83bac36cc8cf/element-atelier-img/records",
+   "cuts": 8713
+  },
+  "cosplay": {
+   "rows": 738
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "tiptoe_wave",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_pareo_set",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "float_drift",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a futuristic spa",
+    "details": [
+     "a pool rim",
+     "folded towels"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_gingham_pj",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_obj_glacier_blue",
+   "time": "noon",
+   "turn": "",
+   "ostyle": {
+    "material": "crushed_velvet",
+    "fit": "oversized",
+    "layer": "apron",
+    "acc": "anklet",
+    "placement": "accent_repeat"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a field table",
+     "stacked supply crates"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "aloof",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_both",
+   "use": "gamebox_open",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sporty__sports_bra_leggings",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Vision",
+    "cut": "sporty",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sporty__sports_bra_leggings",
+     "design": "active.sports_bra_leggings",
+     "ko": "스포츠 브라 + 레깅스",
+     "en": "a sports bra and high-waisted leggings",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sports_bra_leggings"
+     }
+    }
+   },
+   "time": "dusk",
+   "turn": "left",
+   "weather": "snow",
+   "light": "top",
+   "depth": "layered",
+   "spot": "left_third",
+   "temper": {
+    "base": "aloof",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "aloof.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 대놓고 기쁨",
+    "en": "for once she is openly delighted, her face lit up and her shoulders lifted",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "of_vest_suit",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "ostyle": {
+    "material": "knit"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "goggles_up",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "aloof",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "jetski_jetty",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_close",
+   "use": "",
+   "posture": "swim",
+   "support": "water",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "st_leopard_leather_biker",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "heat_wave",
+   "time": "overcast",
+   "hair": "one_side",
+   "turn": "",
+   "ostyle": {
+    "wear": "layer_peek",
+    "placement": "tonal_layers"
+   },
+   "light": "back",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "aloof.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "안 움직임 · 고개만 돌림",
+    "en": "she has not moved at all except to turn her head away, her body still angled aside",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "at_prop",
+   "item": "gt_slip_cardigan",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "situ": "sleeves_up",
+   "time": "day_indoor",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a mirrored labyrinth",
+    "layout": "at a dead end",
+    "details": [
+     "soft coloured light",
+     "glass panels"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "aloof",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a futuristic spa of white curves and soft light — standing",
+    "a military camp tent or ready room in her element's kingdom — caught at the top of a joyful jump",
+    "a board-game café — lifts the lid off a board game box",
+    "a hydrogen filling station at dusk — standing at a waist-high railing or sill",
+    "a sunny marina jetty — swimming breaststroke",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a glacier"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "aloof",
+    "second": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a futuristic spa of white curves and soft light — standing",
+    "a military camp tent or ready room in her element's kingdom — caught at the top of a joyful jump",
+    "a board-game café — lifts the lid off a board game box",
+    "a hydrogen filling station at dusk — standing at a waist-high railing or sill",
+    "a sunny marina jetty — swimming breaststroke",
+    "a mirrored labyrinth of endless reflections and soft coloured light — holds a glacier"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "temper": {
+    "base": "aloof",
+    "second": "calm"
+   }
+  }
+ ]
+}
