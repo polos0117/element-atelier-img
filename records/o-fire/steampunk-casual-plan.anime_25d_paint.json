@@ -1,0 +1,458 @@
+{
+ "card": "o-fire",
+ "world": "steampunk",
+ "seed": 833307738,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:omniscient_reader/sheer_robe · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 4157
+  },
+  "cosplay": {
+   "rows": 461
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_keyhole_monokini",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "hide_behind.sun_hat",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "layer": "boyfriend_shirt",
+    "acc": "hair_clip"
+   },
+   "light": "low_warm",
+   "placeParts": {
+    "core": "a futuristic spa",
+    "layout": "in a curved alcove",
+    "details": [
+     "a waterfall wall"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_knee",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "chin_knee",
+   "left": "floor_brace",
+   "legs": "knee_up",
+   "gaze": "screen_right",
+   "item": "one_shoulder_lounge",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dawn",
+   "ostyle": {
+    "fit": "oversized",
+    "layer": "apron",
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "spring",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "bedhead",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "on a planted terrace",
+    "details": [
+     "floor cushions"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__night_robe",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "omniscient_reader",
+    "character": "Yoo Joonghyuk",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__night_robe",
+     "design": "cosplay.sheer_robe.night_robe",
+     "ko": "시폰 숏 로브 + 레이스 세트",
+     "en": "an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "night_robe"
+     }
+    }
+   },
+   "event": "el_o_balloons",
+   "time": "fluorescent",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.face.1",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "턱 들고 똑바로",
+    "en": "her chin is up and her eyes are steady and direct, her shoulders squared, not a trace of hesitation",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "jetski_jetty",
+   "ofam": "active",
+   "item": "ac_kneeskin_race",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "color": "denim",
+   "shade": "light_wash",
+   "event": "gust_chase.towel",
+   "time": "morning",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.face.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 휙 · 자신만만한 웃음",
+    "en": "she has tossed her head with a wide, cocky grin, her eyebrows raised in a challenge",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_pharmacy",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "half_kneel_use",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "prop",
+   "left": "floor_brace",
+   "legs": "",
+   "gaze": "window",
+   "item": "cs_jazz_leotard_cape_layer",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "overcast",
+   "staging": "free",
+   "weather": "rain",
+   "light": "back",
+   "depth": "flat",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "fiery",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "down",
+   "item": "power_glam",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_mint",
+   "situ": "strap",
+   "time": "night",
+   "hair": "messy_bun",
+   "ostyle": {
+    "fit": "tailored",
+    "acc": "pearls"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "night_snow",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "wet_fringe",
+   "temper": {
+    "base": "fiery",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a training yard or simulator room in her element's kingdom — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a quiet rooftop swimming pool with shallow sunlit steps and a floating circular tray beside a broad inflatable ring — she is unmoulding a homemade orange fruit jelly onto the floating tray for a pool picnic, but it slips out all at once",
+    "a small coastal ferry waiting shelter with an unlettered departure board, a low stone bench and a broad open view over the harbour — waiting for the ferry with a paper cone of roasted chestnuts, she leans sideways and curls one arm around",
+    "a shopping mall atrium with a fountain and glass railings — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a refinery yard of silver storage tanks — standing",
+    "a futuristic spa of white curves and soft light — sitting on the ground",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "an outdoor bath — dries her hair with a towel",
+    "a futuristic spa of white curves and soft light — standing",
+    "a rooftop or terrace above the town of her element's kingdom — sitting on the ground",
+    "a board-game café — standing",
+    "a sunny marina jetty — swimming freestyle at an easy pace",
+    "a pharmacy dispensing room with a long wooden counter — holds a small hand bellows puffing a flame bright at chest height",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "fiery",
+    "second": "bold"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a training yard or simulator room in her element's kingdom — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a quiet rooftop swimming pool with shallow sunlit steps and a floating circular tray beside a broad inflatable ring — she is unmoulding a homemade orange fruit jelly onto the floating tray for a pool picnic, but it slips out all at once",
+    "a small coastal ferry waiting shelter with an unlettered departure board, a low stone bench and a broad open view over the harbour — waiting for the ferry with a paper cone of roasted chestnuts, she leans sideways and curls one arm around",
+    "a shopping mall atrium with a fountain and glass railings — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a refinery yard of silver storage tanks — standing",
+    "a futuristic spa of white curves and soft light — sitting on the ground",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "an outdoor bath — dries her hair with a towel",
+    "a futuristic spa of white curves and soft light — standing",
+    "a rooftop or terrace above the town of her element's kingdom — sitting on the ground",
+    "a board-game café — standing",
+    "a sunny marina jetty — swimming freestyle at an easy pace",
+    "a pharmacy dispensing room with a long wooden counter — holds a small hand bellows puffing a flame bright at chest height",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "temper": {
+    "base": "fiery",
+    "second": "bold"
+   }
+  }
+ ]
+}
