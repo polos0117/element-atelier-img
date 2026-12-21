@@ -1,159 +1,465 @@
 {
  "card": "o-rust",
  "world": "fantasy",
- "seed": 524376365,
+ "seed": 811478937,
  "tree": 2,
- "style": "game_keyart",
- "required": "roleplay",
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:bleach/slit_gown · situ:strap · ofree · gfree:roleplay+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/215ca0330ee5/element-atelier-img",
+ "shadeRead": "/workspace/scratch/215ca0330ee5/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../215ca0330ee5/element-atelier-img/records",
+   "cuts": 4016
+  },
+  "cosplay": {
+   "rows": 445
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
-   "era": "now",
-   "place": "studio_art",
-   "ofam": "roleplay",
-   "treeV": 2,
-   "prop": "0",
-   "preset": "sip_close",
-   "use": "sig_raise",
-   "kind": "raise",
-   "posture": "sit_chair",
-   "support": "back_seat",
-   "frame": "face_close",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "out",
-   "legs": "",
-   "gaze": "camera",
-   "item": "uniform_inspired",
-   "expr": "mildly_annoyed",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 2,
-   "era": "site",
-   "place": "site_hydrogen",
-   "ofam": "homewear",
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "lingerie",
    "treeV": 2,
    "prop": "",
-   "preset": "crossed_wall",
-   "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
-   "frame": "chest_up",
-   "body": "front_3q",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "arms_crossed",
-   "left": "arms_crossed",
-   "legs": "",
-   "gaze": "camera",
-   "item": "knit_dress_home",
-   "expr": "playful",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 3,
-   "era": "nation",
-   "place": "nation_square",
-   "ofam": "evening",
-   "treeV": 2,
-   "prop": "",
-   "preset": "lie_side_full",
-   "use": "",
-   "posture": "lie_side",
-   "support": "side_floor",
-   "frame": "full_body",
-   "body": "front",
-   "head": "tilt",
-   "camera": "high",
-   "right": "behind_head",
-   "left": "floor_brace",
-   "legs": "legs_bent_side",
-   "gaze": "camera",
-   "item": "column_gown",
-   "expr": "serious",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 4,
-   "era": "site",
-   "place": "site_saltpan",
-   "ofam": "costume",
-   "treeV": 2,
-   "prop": "",
-   "preset": "reach_waist",
+   "preset": "flower_close",
    "use": "",
    "posture": "stand",
    "support": "none",
-   "frame": "waist_up",
+   "frame": "face_close",
    "body": "front",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "reach",
-   "left": "chest_hand",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "camera",
-   "item": "vampire_gala",
-   "expr": "sensual",
+   "gaze": "",
+   "item": "lg_feather_robe",
+   "expr": "focused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_o_balloons",
+   "time": "lamplight",
+   "hair": "tied",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "light": "side",
+   "depth": "flat",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "between crystal pillars",
+    "details": [
+     "shimmering light",
+     "a clear balustrade",
+     "a glittering throne"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "spa_robe",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "kind": "both",
+   "event": "fam_ba_turban_slip",
+   "time": "night",
+   "weather": "rain",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "a stack of towels",
+     "rising steam"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "gc_slit_gown__high_slit_gown",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "bleach",
+    "character": "Rangiku Matsumoto",
+    "cut": "slit_gown",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_slit_gown__high_slit_gown",
+     "design": "evening.high_slit_gown",
+     "ko": "하이슬릿 가운",
+     "en": "a long gown with a high leg slit",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "high_slit_gown"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "golden",
+   "staging": "free",
+   "turn": "left",
+   "weather": "autumn",
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "water_dive_pool",
+   "ofam": "active",
+   "item": "ac_kneeskin_race",
+   "treeV": 2,
+   "prop": "",
+   "preset": "swim_crawl_env",
+   "use": "",
+   "posture": "swim_crawl",
+   "support": "water",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "swim_arms",
+   "left": "swim_arms",
+   "legs": "",
+   "gaze": "",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "time": "day_indoor",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "low_small",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
   },
   {
    "n": 5,
-   "era": "fantasy",
-   "place": "fx_observatory",
-   "ofam": "retro",
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "workwear",
    "treeV": 2,
-   "prop": "",
-   "preset": "chair_cross_prop",
-   "use": "book_hold",
+   "prop": "0",
+   "preset": "kneel_high_prop",
+   "use": "sig_hold",
    "kind": "hold",
-   "posture": "sit_chair",
-   "support": "back_seat",
+   "posture": "kneel",
+   "support": "none",
    "frame": "three_quarter",
-   "body": "side",
-   "head": "with_body",
+   "body": "front_3q",
+   "head": "tilt",
    "camera": "eye",
    "right": "prop",
    "left": "lap",
-   "legs": "cross_legs",
-   "gaze": "at_prop",
-   "item": "aerobics_80s",
-   "expr": "sensual",
+   "legs": "",
+   "gaze": "window",
+   "item": "ww_chef_whites",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "forenoon",
+   "ostyle": {
+    "material": "washed_denim",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "summer",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "left_third",
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 반쯤 돌려 어깨로 숨김",
+    "en": "she has turned half away from the people around her, one shoulder hunched up as if hiding a secret, her head cocked",
+    "expr": "mischievous"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_runway",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_lookback",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "flowing_train",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "deep",
+   "shade": "espresso",
+   "event": "fam_br_ribbon_wrist",
+   "time": "day_indoor",
+   "ostyle": {
+    "material": "crinkle_silk",
+    "layer": "shawl",
+    "acc": "bangles",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a fashion runway",
+    "details": [
+     "rows of seats",
+     "camera flashes"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage sightseeing cable-car cabin stopped over a bright harbour, a curved wooden bench and a tall open window with an airy city beyond — Wearing a playful vintage airship-steward costume on a costume day out, she leans forward to pass",
+    "an autumn harvest street fair with amber leaves, unlettered craft stalls and a low pumpkin display beside a copper air-powered leaf spinner — The leaf spinner has just released a whirl of dry autumn leaves straight over her chest and arms",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "an escape room dressed as an old study — standing",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "an ice palace hall of carved crystal pillars — standing",
+    "an outdoor bath — dries her hair with a towel",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "a perfumer's desk with tiers of small glass bottles — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a fashion runway under white spotlights — lying on her front"
+   ],
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage sightseeing cable-car cabin stopped over a bright harbour, a curved wooden bench and a tall open window with an airy city beyond — Wearing a playful vintage airship-steward costume on a costume day out, she leans forward to pass",
+    "an autumn harvest street fair with amber leaves, unlettered craft stalls and a low pumpkin display beside a copper air-powered leaf spinner — The leaf spinner has just released a whirl of dry autumn leaves straight over her chest and arms",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "an escape room dressed as an old study — standing",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "an ice palace hall of carved crystal pillars — standing",
+    "an outdoor bath — dries her hair with a towel",
+    "an amusement-park parade street lined with spectators — standing at a waist-high railing or sill",
+    "a perfumer's desk with tiers of small glass bottles — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a fashion runway under white spotlights — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   }
   }
  ]
 }

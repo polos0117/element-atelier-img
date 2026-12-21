@@ -1,158 +1,468 @@
 {
  "card": "o-rust",
  "world": "mecha",
- "seed": 524379821,
+ "seed": 811478939,
  "tree": 2,
- "style": "game_keyart",
- "required": "roleplay",
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:black_clover/leotard · situ:undone · ofree · gfree:swimwear+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/215ca0330ee5/element-atelier-img",
+ "shadeRead": "/workspace/scratch/215ca0330ee5/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "../215ca0330ee5/element-atelier-img/records",
+   "cuts": 4016
+  },
+  "cosplay": {
+   "rows": 445
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
    "era": "now",
-   "place": "studio_art",
-   "ofam": "roleplay",
+   "place": "jetski_jetty",
+   "ofam": "lingerie",
    "treeV": 2,
    "prop": "",
-   "preset": "crossed_wall",
+   "preset": "astride_ride",
    "use": "",
-   "posture": "lean_wall",
-   "support": "back_wall",
-   "frame": "chest_up",
-   "body": "front_3q",
+   "posture": "ride_astride",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
    "head": "with_body",
-   "camera": "eye",
-   "right": "arms_crossed",
-   "left": "arms_crossed",
-   "legs": "",
-   "gaze": "camera",
-   "item": "adult_maid",
-   "expr": "laughing",
+   "camera": "floor",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "astride_feet",
+   "gaze": "screen_left",
+   "item": "night_robe",
+   "expr": "knowing_smirk",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "overcast",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "sunscreen_streak",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
   },
   {
    "n": 2,
    "era": "nation",
-   "place": "nation_market",
-   "ofam": "bath",
+   "place": "nation_camp",
+   "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "window_chin",
+   "preset": "stand_rear_3q_env",
    "use": "",
-   "posture": "lean_rail",
+   "posture": "stand",
    "support": "none",
-   "frame": "waist_up",
-   "body": "front_3q",
+   "frame": "environmental",
+   "body": "rear_3q",
    "head": "with_body",
    "camera": "eye",
-   "right": "chin_rail",
-   "left": "rail",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "window",
-   "item": "bath_yukata",
-   "expr": "mischievous",
+   "gaze": "",
+   "item": "backless_lounge",
+   "expr": "curious",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_o_campfire",
+   "time": "golden",
+   "weather": "spring",
+   "ostyle": {
+    "material": "w_bonded",
+    "wear": "belted",
+    "fit": "maxi"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "layout": "beside the cook fire",
+    "details": [
+     "a brazier"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "glutton.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에도 먹을 것 쪽으로 고개 · 코",
+    "en": "her head has turned toward the nearest food even in the middle of it, her nose lifted to the smell and her eyes lit up",
+    "expr": "curious"
+   }
   },
   {
    "n": 3,
-   "era": "site",
-   "place": "site_refinery",
-   "ofam": "traditional",
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
    "treeV": 2,
    "prop": "",
-   "preset": "lie_side_full",
+   "preset": "curtsy_waist",
    "use": "",
-   "posture": "lie_side",
-   "support": "side_floor",
-   "frame": "full_body",
-   "body": "front",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
    "head": "tilt",
-   "camera": "high",
-   "right": "behind_head",
-   "left": "floor_brace",
-   "legs": "legs_bent_side",
-   "gaze": "camera",
-   "item": "huipil_modern",
-   "expr": "wistful",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_leotard__jazz_leotard",
+   "expr": "soft_smile",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "black_clover",
+    "character": "Charlotte Roselei",
+    "cut": "leotard",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_leotard__jazz_leotard",
+     "design": "costume.jazz_leotard",
+     "ko": "재즈 무대",
+     "en": "a sequined jazz dance leotard with a short flared skirt",
+     "features": [
+      "act_dance",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "jazz_leotard"
+     }
+    }
+   },
+   "event": "lantern_release",
+   "time": "night",
+   "weather": "night_snow",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a row of footlights"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 들킨 얼굴",
+    "en": "for once she is the one caught out: her shoulders hunched, her eyes wide and guilty",
+    "expr": "flustered"
+   }
   },
   {
    "n": 4,
    "era": "now",
-   "place": "evening_gala",
-   "ofam": "retro",
+   "place": "ride_bumper",
+   "ofam": "bridal",
    "treeV": 2,
-   "prop": "0",
-   "preset": "bench_sit",
-   "use": "sig_hold",
-   "kind": "hold",
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
    "posture": "sit_chair",
-   "support": "none",
-   "frame": "environmental",
+   "support": "back_seat",
+   "frame": "three_quarter",
    "body": "front",
-   "head": "turn_side",
-   "camera": "eye",
-   "right": "prop",
-   "left": "lap",
-   "legs": "knees_together",
-   "gaze": "screen_left",
-   "item": "y2k_lowrise",
-   "expr": "unimpressed",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "wheel_both",
+   "left": "wheel_both",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "open_back_gown",
+   "expr": "amused",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "ostyle": {
+    "material": "brocade",
+    "layer": "shawl"
+   },
+   "staging": "free",
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
   },
   {
    "n": 5,
-   "era": "fantasy",
-   "place": "fx_ballroom",
-   "ofam": "evening",
+   "era": "site",
+   "place": "site_brewery",
+   "ofam": "workwear",
    "treeV": 2,
-   "prop": "",
-   "preset": "hair_close",
-   "use": "",
+   "prop": "0",
+   "preset": "wrap_close",
+   "use": "sig_both",
+   "kind": "both",
    "posture": "stand",
    "support": "none",
-   "frame": "face_close",
-   "body": "side",
-   "head": "with_body",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
    "camera": "eye",
-   "right": "hair_tuck",
-   "left": "out",
+   "right": "prop",
+   "left": "prop",
    "legs": "",
-   "gaze": "down",
-   "item": "halter_evening",
-   "expr": "sleepy",
+   "gaze": "camera",
+   "item": "ww_fitted_scrubs",
+   "expr": "wink",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "situ": "undone",
+   "time": "fluorescent",
+   "turn": "front",
+   "ostyle": {
+    "material": "w_ripstop",
+    "acc": "silk_scarf",
+    "pattern": "plain"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "moment": "pencil_ear",
+   "wdet": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "opera_coat",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_grey",
+   "event": "wear_train_stepped",
+   "time": "noon",
+   "weather": "snow",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "acc": "gloves",
+    "pattern": "plain"
+   },
+   "light": "back",
+   "depth": "layered",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an old stone chapel",
+    "layout": "under a rose window",
+    "details": [
+     "flickering candles"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage sightseeing cable-car cabin stopped over a bright harbour, a curved wooden bench and a tall open window with an airy city beyond — Wearing a playful vintage airship-steward costume on a costume day out, she leans forward to pass",
+    "an autumn harvest street fair with amber leaves, unlettered craft stalls and a low pumpkin display beside a copper air-powered leaf spinner — The leaf spinner has just released a whirl of dry autumn leaves straight over her chest and arms",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "an escape room dressed as an old study — standing",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "a sunny marina jetty — seated astride",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a bumper-car arena under a ring of coloured bulb lights — seated on a chair",
+    "a brewery hall of copper kettles — holds a lump of red ochre and a small rusted iron ring in both hands in front of her",
+    "an old stone chapel lit by candles — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage sightseeing cable-car cabin stopped over a bright harbour, a curved wooden bench and a tall open window with an airy city beyond — Wearing a playful vintage airship-steward costume on a costume day out, she leans forward to pass",
+    "an autumn harvest street fair with amber leaves, unlettered craft stalls and a low pumpkin display beside a copper air-powered leaf spinner — The leaf spinner has just released a whirl of dry autumn leaves straight over her chest and arms",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "an escape room dressed as an old study — standing",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "a sunny marina jetty — seated astride",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a bumper-car arena under a ring of coloured bulb lights — seated on a chair",
+    "a brewery hall of copper kettles — holds a lump of red ochre and a small rusted iron ring in both hands in front of her",
+    "an old stone chapel lit by candles — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "glutton"
+   }
   }
  ]
 }
