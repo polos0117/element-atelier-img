@@ -1,0 +1,457 @@
+{
+ "card": "o-wood",
+ "world": "steampunk",
+ "seed": 835717325,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:marvel_endgame/cutout_dress · situ:wet · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8630
+  },
+  "cosplay": {
+   "rows": 732
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "hair_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_cabin_crew_retro_gown",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "qt_breath_cloud",
+   "time": "night",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "light": "side",
+   "depth": "flat",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 풀림",
+    "en": "she has softened all over, her head tilted toward it and her shoulders dropped and rounded",
+    "expr": "nostalgic"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_hammam_set",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "black_cobalt",
+   "event": "el_fam_wood_sprout",
+   "time": "morning",
+   "weather": "fog",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "above the town",
+    "details": [
+     "a low parapet"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.any.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 기울이고 어깨 둥글게",
+    "en": "she tilts her head with her shoulders rounded and soft, her whole body gentle and unhurried",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_cutout_dress__pt_cutout_mini",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Juggernaut",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__pt_cutout_mini",
+     "design": "party.pt_cutout_mini",
+     "ko": "사이드 컷아웃 미니",
+     "en": "a fitted mini dress with small side cutouts and pointed heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_cutout_mini"
+     }
+    }
+   },
+   "time": "forenoon",
+   "staging": "free",
+   "turn": "right",
+   "weather": "spring",
+   "light": "top",
+   "depth": "layered",
+   "spot": "left_third",
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "lean_counter",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "hw2_pirate_leotard",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wet",
+   "time": "lamplight",
+   "turn": "left",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "between crystal pillars",
+    "details": [
+     "a frozen staircase",
+     "an icicle chandelier",
+     "a clear balustrade"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "soccer_pitch",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_anorak",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "balloon_leap",
+   "time": "dawn",
+   "ostyle": {
+    "fit": "cropped"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "half_kneel_lookback",
+   "use": "",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_duffle",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_brown",
+   "event": "site_scale_zero",
+   "time": "fluorescent",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a training yard or simulator room in her element's kingdom — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a quiet rooftop swimming pool with shallow sunlit steps and a floating circular tray beside a broad inflatable ring — she is unmoulding a homemade orange fruit jelly onto the floating tray for a pool picnic, but it slips out all at once",
+    "a small coastal ferry waiting shelter with an unlettered departure board, a low stone bench and a broad open view over the harbour — waiting for the ferry with a paper cone of roasted chestnuts, she leans sideways and curls one arm around",
+    "a shopping mall atrium with a fountain and glass railings — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a refinery yard of silver storage tanks — standing",
+    "a futuristic spa of white curves and soft light — sitting on the ground",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "an outdoor bath — dries her hair with a towel",
+    "a night river covered with floating paper lanterns — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a themed concept café of pastel booths — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a grass soccer pitch with crisp white lines — sitting on the ground",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "a training yard or simulator room in her element's kingdom — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a quiet rooftop swimming pool with shallow sunlit steps and a floating circular tray beside a broad inflatable ring — she is unmoulding a homemade orange fruit jelly onto the floating tray for a pool picnic, but it slips out all at once",
+    "a small coastal ferry waiting shelter with an unlettered departure board, a low stone bench and a broad open view over the harbour — waiting for the ferry with a paper cone of roasted chestnuts, she leans sideways and curls one arm around",
+    "a shopping mall atrium with a fountain and glass railings — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a refinery yard of silver storage tanks — standing",
+    "a futuristic spa of white curves and soft light — sitting on the ground",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "an outdoor bath — dries her hair with a towel",
+    "a night river covered with floating paper lanterns — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a themed concept café of pastel booths — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a grass soccer pitch with crisp white lines — sitting on the ground",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   }
+  }
+ ]
+}

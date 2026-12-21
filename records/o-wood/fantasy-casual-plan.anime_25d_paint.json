@@ -1,0 +1,459 @@
+{
+ "card": "o-wood",
+ "world": "fantasy",
+ "seed": 835717324,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:dc_justice_league/bodysuit · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8630
+  },
+  "cosplay": {
+   "rows": 732
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_teacher_cape_layer",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_o_balloons",
+   "time": "golden",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "poke_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "cheek_poke",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_satin_long_pj",
+   "expr": "pout",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pastel",
+   "shade": "butter",
+   "time": "dawn",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "fit": "oversized",
+    "acc": "pearls",
+    "pattern": "lace"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "fog",
+   "light": "side",
+   "moment": "frost_breath",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "above the town",
+    "details": [
+     "drying laundry",
+     "distant towers"
+    ]
+   },
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_bodysuit__lg_min_monochrome_body",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Starfire (adult Koriand'r)",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bodysuit__lg_min_monochrome_body",
+     "design": "lingerie.lg_min_monochrome_body",
+     "ko": "모노크롬 보디수트",
+     "en": "a minimal monochrome bodysuit with a square neckline and no trim",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_min_monochrome_body"
+     }
+    }
+   },
+   "event": "key_snap",
+   "time": "fluorescent",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "dusty",
+   "shade": "mushroom",
+   "event": "stack_peek",
+   "time": "overcast",
+   "ostyle": {
+    "material": "leather",
+    "acc": "bucket_hat",
+    "pattern": "plain"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "ballpark_stands",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "screen_right",
+   "item": "pt_glitter_bodysuit",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "neon",
+   "hair": "twin_tails",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "down",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "rs_crochet_cover",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "strap",
+   "time": "lamplight",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a mirrored labyrinth",
+    "layout": "in a round chamber",
+    "details": [
+     "endless reflections",
+     "a hanging prism"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "cheerful.face.1+gentle.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달 · 가슴에 손",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side; her left hand rests open over her heart",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a training yard or simulator room in her element's kingdom — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a quiet rooftop swimming pool with shallow sunlit steps and a floating circular tray beside a broad inflatable ring — she is unmoulding a homemade orange fruit jelly onto the floating tray for a pool picnic, but it slips out all at once",
+    "a small coastal ferry waiting shelter with an unlettered departure board, a low stone bench and a broad open view over the harbour — waiting for the ferry with a paper cone of roasted chestnuts, she leans sideways and curls one arm around",
+    "a shopping mall atrium with a fountain and glass railings — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a refinery yard of silver storage tanks — standing",
+    "a futuristic spa of white curves and soft light — sitting on the ground",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "an outdoor bath — dries her hair with a towel",
+    "an underwater palace hall behind great glass arches — walking down the stairs one step at a time",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves",
+    "a hillside wind farm — perched on a ledge or edge",
+    "the stands of a baseball stadium on a summer evening — carries a fresh green leafy sprig beaded low at her side",
+    "a mirrored labyrinth of endless reflections and soft coloured light — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a training yard or simulator room in her element's kingdom — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a quiet rooftop swimming pool with shallow sunlit steps and a floating circular tray beside a broad inflatable ring — she is unmoulding a homemade orange fruit jelly onto the floating tray for a pool picnic, but it slips out all at once",
+    "a small coastal ferry waiting shelter with an unlettered departure board, a low stone bench and a broad open view over the harbour — waiting for the ferry with a paper cone of roasted chestnuts, she leans sideways and curls one arm around",
+    "a shopping mall atrium with a fountain and glass railings — holds a lump of red ochre and a small rusted iron ring at chest height",
+    "a refinery yard of silver storage tanks — standing",
+    "a futuristic spa of white curves and soft light — sitting on the ground",
+    "the plaza at the foot of a roller coaster — caught at the top of a joyful jump",
+    "an outdoor bath — dries her hair with a towel",
+    "an underwater palace hall behind great glass arches — walking down the stairs one step at a time",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves",
+    "a hillside wind farm — perched on a ledge or edge",
+    "the stands of a baseball stadium on a summer evening — carries a fresh green leafy sprig beaded low at her side",
+    "a mirrored labyrinth of endless reflections and soft coloured light — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "gentle"
+   }
+  }
+ ]
+}
