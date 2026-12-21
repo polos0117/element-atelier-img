@@ -1,0 +1,462 @@
+{
+ "card": "o-rust-ochre",
+ "world": "steampunk",
+ "seed": 889164696,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:marvel_endgame/festival · situ:undone · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8794
+  },
+  "cosplay": {
+   "rows": 747
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_strappy_lattice",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neutral",
+   "shade": "stone",
+   "kind": "both",
+   "event": "ball_spike",
+   "time": "golden",
+   "weather": "summer",
+   "hair": "half_up",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "straw_hat",
+    "pattern": "gradient"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "hw_short_waffle_robe",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "time": "dawn",
+   "staging": "free",
+   "weather": "snow",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "frost_breath",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "a wooden bucket"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "mischievous.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몰래 돌아보며 손 발톱처럼",
+    "en": "she is sneaking a look back at someone just out of frame, her right hand raised with the fingers curled like a claw, her shoulders hunched",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_festival__yukata_offshoulder",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Jessica Jones",
+    "cut": "festival",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_festival__yukata_offshoulder",
+     "design": "cosplay.festival.yukata_offshoulder",
+     "ko": "오프숄더 유카타",
+     "en": "a short off-shoulder yukata with bare shoulders, wide sleeves and a fitted obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "el_o_plants",
+   "time": "noon",
+   "turn": "",
+   "light": "back",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "pedicab",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "chair_cross_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "up",
+   "item": "br_tea_length",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "morning",
+   "hair": "twin_tails",
+   "ostyle": {
+    "material": "brocade",
+    "acc": "pearls"
+   },
+   "staging": "free",
+   "turn": "front",
+   "weather": "autumn",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "leaf_hair",
+   "wcol": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "mischievous.any.1+bold.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱 · 허리에 손 · 팔꿈치 벌림",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked; her left hand is planted on her hip, the elbow wide",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_vinyl_skirt",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "event": "spot_wave",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist"
+   },
+   "light": "top",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a masquerade ballroom",
+    "details": [
+     "crystal chandeliers",
+     "gilded chairs"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_brewery",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_full",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "sw_windbreaker",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "leaf",
+   "situ": "undone",
+   "time": "fluorescent",
+   "ostyle": {
+    "material": "w_waxed_cotton",
+    "wear": "cuffed",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wdet": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a sunlit white marble temple — lights the wick of a small hand lantern with a long match",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a board-game café — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a chandelier ballroom at a masquerade — standing",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a sunlit white marble temple — lights the wick of a small hand lantern with a long match",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a board-game café — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a chandelier ballroom at a masquerade — standing",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "bold"
+   }
+  }
+ ]
+}
