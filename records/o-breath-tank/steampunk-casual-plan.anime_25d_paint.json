@@ -1,0 +1,461 @@
+{
+ "card": "o-breath-tank",
+ "world": "steampunk",
+ "seed": 22102202,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:fate_grand_order/latex · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/83bac36cc8cf/element-atelier-img",
+ "shadeRead": "/workspace/scratch/83bac36cc8cf/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../83bac36cc8cf/element-atelier-img/records",
+   "cuts": 8731
+  },
+  "cosplay": {
+   "rows": 740
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "jetski_jetty",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_fix",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_puff_balconette",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "navy_yellow",
+   "kind": "both",
+   "event": "el_obj_tank_rollback",
+   "time": "dawn",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "fit": "high_waist",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "bold",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "deep_armhole_tank",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "fog_swallow",
+   "time": "morning",
+   "ostyle": {
+    "layer": "apron"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "floating petals",
+     "a carved spout"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "bold",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_latex__side_cutout",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "Taira-no-Kagekiyo",
+    "cut": "latex",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_latex__side_cutout",
+     "design": "cosplay.latex.side_cutout",
+     "ko": "옆선 컷아웃 라텍스 캣수트",
+     "en": "a glossy latex catsuit with waist cut-outs and a sweetheart neckline",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "situ": "wet",
+   "time": "night",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "on the front steps",
+    "details": [
+     "velvet curtains"
+    ]
+   },
+   "temper": {
+    "base": "bold",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "ballpark_stands",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "up",
+   "item": "dt_ribbed_maxi",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "time": "golden",
+   "hair": "messy_bun",
+   "staging": "free",
+   "turn": "left",
+   "weather": "autumn",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "leaf_hair",
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_brewery",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "wk_knit_dress",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "metallic",
+   "shade": "liquid_silver",
+   "denier": "d80",
+   "time": "fluorescent",
+   "hair": "side_tail",
+   "ostyle": {
+    "wear": "belted",
+    "fit": "oversized",
+    "pattern": "check"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "pencil_ear",
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_fringe_dress",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_fringe_swing",
+   "time": "night",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "material": "satin",
+    "fit": "bodycon"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a sunny marina jetty — dries her hair with a towel",
+    "an outdoor bath — standing",
+    "a stage under a painted night sky of crystal stars — seated sideways on a stool or bench",
+    "the stands of a baseball stadium on a summer evening — holds an oxygen cylinder at chest height",
+    "a brewery hall of copper kettles — kneeling on the ground",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — caught at the top of a joyful jump"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a sunny marina jetty — dries her hair with a towel",
+    "an outdoor bath — standing",
+    "a stage under a painted night sky of crystal stars — seated sideways on a stool or bench",
+    "the stands of a baseball stadium on a summer evening — holds an oxygen cylinder at chest height",
+    "a brewery hall of copper kettles — kneeling on the ground",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — caught at the top of a joyful jump"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "earnest"
+   }
+  }
+ ]
+}
