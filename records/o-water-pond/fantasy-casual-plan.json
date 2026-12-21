@@ -1,158 +1,463 @@
 {
  "card": "o-water-pond",
  "world": "fantasy",
- "seed": 574483362,
+ "seed": 856772654,
  "tree": 2,
- "style": "game_keyart",
- "required": "roleplay",
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:fate_grand_order/leotard · situ:sweat · ofree · gfree:lingerie+free",
  "slots": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6,
+  7,
+  8
  ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/83bac36cc8cf/element-atelier-img",
+ "shadeRead": "/workspace/scratch/83bac36cc8cf/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "../83bac36cc8cf/element-atelier-img/records",
+   "cuts": 8731
+  },
+  "cosplay": {
+   "rows": 740
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
  "cuts": [
   {
    "n": 1,
    "era": "site",
-   "place": "site_hydrogen",
+   "place": "site_lab",
    "ofam": "roleplay",
    "treeV": 2,
    "prop": "",
-   "preset": "lie_side_full",
+   "preset": "pin_stretch",
    "use": "",
-   "posture": "lie_side",
-   "support": "side_floor",
-   "frame": "full_body",
-   "body": "front",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
    "head": "tilt",
-   "camera": "high",
-   "right": "behind_head",
-   "left": "floor_brace",
-   "legs": "legs_bent_side",
+   "camera": "low",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
    "gaze": "camera",
-   "item": "majorette",
-   "expr": "candid",
+   "item": "rp_event_staff_leotard",
+   "expr": "heavy_lidded",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
-   "aspect": "2:3",
-   "unlocked": []
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "time": "noon",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "paint_streak",
+   "placeParts": {
+    "core": "a chemistry laboratory",
+    "layout": "along a long worktable",
+    "details": [
+     "glass flasks",
+     "a lab stool",
+     "a tall window"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
   },
   {
    "n": 2,
-   "era": "now",
-   "place": "backstage_dressing",
-   "ofam": "everyday",
-   "treeV": 2,
-   "prop": "0",
-   "preset": "chair_cross_prop",
-   "use": "sig_hold",
-   "kind": "hold",
-   "posture": "sit_chair",
-   "support": "back_seat",
-   "frame": "three_quarter",
-   "body": "side",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "lap",
-   "legs": "cross_legs",
-   "gaze": "at_prop",
-   "item": "hoodie_leggings",
-   "expr": "bored",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 3,
    "era": "nation",
-   "place": "nation_market",
+   "place": "nation_camp",
    "ofam": "homewear",
    "treeV": 2,
    "prop": "",
-   "preset": "walk_away",
-   "use": "umbrella_hold",
-   "posture": "walk",
-   "support": "none",
-   "frame": "environmental",
-   "body": "back",
-   "head": "with_body",
-   "camera": "eye",
-   "right": "prop",
-   "left": "down",
-   "legs": "walk_stride",
-   "gaze": "horizon",
-   "item": "satin_lounge",
-   "expr": "",
-   "axes": {
-    "overall_intensity": "strong",
-    "skin_exposure": "bold"
-   },
-   "aspect": "2:3",
-   "unlocked": []
-  },
-  {
-   "n": 4,
-   "era": "fantasy",
-   "place": "fx_starstage",
-   "ofam": "evening",
-   "treeV": 2,
-   "prop": "",
-   "preset": "clasp_low",
+   "preset": "worm_stand_env",
    "use": "",
    "posture": "stand",
    "support": "none",
-   "frame": "waist_up",
-   "body": "front",
-   "head": "tilt",
-   "camera": "low",
-   "right": "clasp_both",
-   "left": "clasp_both",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
    "legs": "",
-   "gaze": "camera",
-   "item": "cocktail_mini",
-   "expr": "mildly_annoyed",
+   "gaze": "",
+   "item": "hw_short_waffle_robe",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_obj_pond_frog",
+   "time": "golden",
+   "turn": "",
+   "ostyle": {
+    "wear": "wrap_side",
+    "acc": "anklet"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a field table",
+     "stacked supply crates"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_lookback",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_leotard__ballet_practice",
+   "expr": "calm",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "Achilles",
+    "cut": "leotard",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_leotard__ballet_practice",
+     "design": "active.ballet_practice",
+     "ko": "발레 연습복 — 레오타드 + 랩스커트",
+     "en": "a ballet leotard with a short wrap skirt, tights and leg warmers",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "legwear",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "ballet_practice"
+     }
+    }
+   },
+   "kind": "hold",
+   "event": "fam_ac_lace_retie",
+   "time": "night",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a tin crescent moon"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "drowsy.gap.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈 번쩍 · 어깨 폄",
+    "en": "for once she is wide awake: her eyes wide open, her chin up and her shoulders thrown back",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "tram_stop",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "od_bib_overall",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neon",
+   "shade": "neon_orange",
+   "denier": "d80",
+   "time": "neon",
+   "staging": "free",
+   "turn": "front",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "balloon_string",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "drowsy.gap",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 벌떡 · 두 손 짚음",
+    "en": "for once she is wide awake: she has jolted upright with both hands braced on the edge in front of her, shoulders thrown back",
+    "expr": "surprised"
+   }
   },
   {
    "n": 5,
-   "era": "nation",
-   "place": "nation_square",
-   "ofam": "swimwear",
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "gothic",
    "treeV": 2,
    "prop": "",
-   "preset": "strap_tilt",
+   "preset": "soak_hair",
    "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_tulle_corset",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "heat_wave",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "fit": "tailored"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "beach_volleyball",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
    "posture": "stand",
    "support": "none",
    "frame": "chest_up",
    "body": "front_3q",
-   "head": "tilt",
-   "camera": "eye",
-   "right": "strap",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "prop",
    "left": "out",
    "legs": "",
-   "gaze": "camera",
-   "item": "asymmetric_swim",
-   "expr": "unimpressed",
+   "gaze": "screen_left",
+   "item": "pt_disco_jumpsuit",
+   "expr": "sensual",
    "axes": {
     "overall_intensity": "strong",
     "skin_exposure": "bold"
    },
    "aspect": "2:3",
-   "unlocked": []
+   "unlocked": [],
+   "vary": 3,
+   "situ": "sweat",
+   "time": "forenoon",
+   "ostyle": {
+    "material": "sequin"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "summer",
+   "light": "dappled",
+   "wcol": true,
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧은 몸 · 우아한 턱",
+    "en": "she holds herself beautifully straight with her chin poised at a graceful angle, her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a chemistry laboratory with a long worktable of glass flasks — standing with her back gently arched and her weight shifted onto one hip",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — holds a violin and its bow loosely at her side",
+    "a tram stop on a leafy boulevard — kneeling on the ground",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — chest-deep in the water",
+    "a beach volleyball court on soft sand — holds a still lotus pond up beside her face"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a quiet saltwater lido in a sunlit quarry, pale stone steps descending to clear water and a low floating cork pontoon beside them — after a relaxed swim she kneels on the pontoon to pull off her snug swim cap, shaking a laughing breath",
+    "a narrow orchard hedge maze at a weathered wooden gate, apple branches overhead, a vine visibly caught through the gate latch — her shortcut has become a dead end because a fresh vine has grown through the latch while she was walking",
+    "a perfumer's desk with tiers of small glass bottles — kneeling on one knee",
+    "a grass soccer pitch with crisp white lines — standing",
+    "an ice palace hall of carved crystal pillars — holds a fresh green leafy sprig beaded in both hands in front of her",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a chemistry laboratory with a long worktable of glass flasks — standing with her back gently arched and her weight shifted onto one hip",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — holds a violin and its bow loosely at her side",
+    "a tram stop on a leafy boulevard — kneeling on the ground",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — chest-deep in the water",
+    "a beach volleyball court on soft sand — holds a still lotus pond up beside her face"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "race"
+   ],
+   "temper": {
+    "base": "drowsy",
+    "second": "elegant"
+   }
   }
  ]
 }
