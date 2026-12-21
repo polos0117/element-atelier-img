@@ -1,0 +1,463 @@
+{
+ "card": "o-blood",
+ "world": "steampunk",
+ "seed": 817088579,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:the_king_of_fighters_2002/corset · situ:sheer_light · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/215ca0330ee5/element-atelier-img",
+ "shadeRead": "/workspace/scratch/215ca0330ee5/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../215ca0330ee5/element-atelier-img/records",
+   "cuts": 4025
+  },
+  "cosplay": {
+   "rows": 446
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "home_balcony",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_straddle",
+   "use": "",
+   "posture": "chair_straddle",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_leopard_bikini",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gift_given.storage_box",
+   "time": "golden",
+   "turn": "",
+   "ostyle": {
+    "layer": "sheer_robe",
+    "acc": "straw_hat"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "towel_wring",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "hoodie_shorts",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "overcast",
+   "turn": "front",
+   "ostyle": {
+    "material": "w_heathered_tweed",
+    "wear": "off_shoulder",
+    "fit": "oversized"
+   },
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "rain_shoulders",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "a smooth stone rim",
+     "a stack of towels"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 높이",
+    "en": "she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stride_prop",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_corset__lg_overbust_corset",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "the_king_of_fighters_2002",
+    "character": "K'",
+    "cut": "corset",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_corset__lg_overbust_corset",
+     "design": "cosplay.corset.lg_overbust_corset",
+     "ko": "오버버스트 코르셋 + 슬릿 미니",
+     "en": "a satin overbust corset and a fitted mini skirt with a high side slit",
+     "features": [
+      "allure",
+      "cleavage",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_overbust_corset"
+     }
+    }
+   },
+   "kind": "hold",
+   "event": "el_fam_blood_rosy",
+   "time": "lamplight",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an editorial photo studio",
+    "layout": "out on the white sweep",
+    "details": [
+     "a low daybed"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "pinup_lingerie",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dawn",
+   "hair": "one_side",
+   "turn": "right",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "acc": "wide_hat"
+   },
+   "weather": "fog",
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+    "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_chef_whites",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_apron_handprints",
+   "time": "dusk",
+   "weather": "rain",
+   "hair": "braid",
+   "turn": "",
+   "ostyle": {
+    "material": "w_waxed_cotton",
+    "acc": "hair_scarf",
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "street_office",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "camera",
+   "item": "reception_backless",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "sheer_light",
+   "light": "back",
+   "turn": "right",
+   "ostyle": {
+    "material": "satin",
+    "acc": "bangles"
+   },
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 살짝 젖히고 거만한 웃음",
+    "en": "she tips her head back a little and looks down the lens with a cocky smile, her shoulders thrown back",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage sightseeing cable-car cabin stopped over a bright harbour, a curved wooden bench and a tall open window with an airy city beyond — Wearing a playful vintage airship-steward costume on a costume day out, she leans forward to pass",
+    "an autumn harvest street fair with amber leaves, unlettered craft stalls and a low pumpkin display beside a copper air-powered leaf spinner — The leaf spinner has just released a whirl of dry autumn leaves straight over her chest and arms",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "an escape room dressed as an old study — standing",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "a small balcony with potted plants — sitting astride a chair turned backwards",
+    "an outdoor bath — wrings out a towel between her hands",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — holds a violin and its bow loosely at her side",
+    "the deck of a tall wooden sailing ship at sea — holds a glass vial of bright red blood on a silver chain in both hands in front of her",
+    "a hillside wind farm — perched on a ledge or edge",
+    "a modern glass-walled office at dusk — spinning on the spot mid-turn"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage sightseeing cable-car cabin stopped over a bright harbour, a curved wooden bench and a tall open window with an airy city beyond — Wearing a playful vintage airship-steward costume on a costume day out, she leans forward to pass",
+    "an autumn harvest street fair with amber leaves, unlettered craft stalls and a low pumpkin display beside a copper air-powered leaf spinner — The leaf spinner has just released a whirl of dry autumn leaves straight over her chest and arms",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "an escape room dressed as an old study — standing",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "a small balcony with potted plants — sitting astride a chair turned backwards",
+    "an outdoor bath — wrings out a towel between her hands",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — holds a violin and its bow loosely at her side",
+    "the deck of a tall wooden sailing ship at sea — holds a glass vial of bright red blood on a silver chain in both hands in front of her",
+    "a hillside wind farm — perched on a ledge or edge",
+    "a modern glass-walled office at dusk — spinning on the spot mid-turn"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  }
+ ]
+}

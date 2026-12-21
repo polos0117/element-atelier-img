@@ -1,0 +1,469 @@
+{
+ "card": "o-blood",
+ "world": "fantasy",
+ "seed": 817003397,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:naruto_boruto_era/formal · situ:undone · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/215ca0330ee5/element-atelier-img",
+ "shadeRead": "/workspace/scratch/215ca0330ee5/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../215ca0330ee5/element-atelier-img/records",
+   "cuts": 4025
+  },
+  "cosplay": {
+   "rows": 446
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "night_club",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "wave",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "heritage_pattern_swim",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "lamplight",
+   "ostyle": {
+    "material": "glossy_swim"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "balloon_string",
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "peshtemal",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "qt_petal_cheek",
+   "time": "dawn",
+   "hair": "half_up",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "light": "dappled",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "flower boxes",
+     "a weather vane"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_formal__high_slit_gown",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "naruto_boruto_era",
+    "character": "Orochimaru",
+    "cut": "formal",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_formal__high_slit_gown",
+     "design": "evening.high_slit_gown",
+     "ko": "하이슬릿 가운",
+     "en": "a long gown with a high leg slit",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "high_slit_gown"
+     }
+    }
+   },
+   "event": "fx_star_fall",
+   "time": "night",
+   "weather": "night_snow",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "at the very center",
+    "details": [
+     "crystal stars"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_high_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "over_shoulder",
+   "camera": "top",
+   "right": "prop",
+   "left": "lap",
+   "legs": "",
+   "gaze": "down",
+   "item": "wk_long_padding",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "undone",
+   "hair": "messy_bun",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "pencil_ear",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "bold.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "구경꾼에게 손 높이 손짓",
+    "en": "she turns to the onlookers with her left hand raised high to wave them closer, her shoulders back",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "active",
+   "item": "boxing_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "event": "el_o_balloons",
+   "time": "day_indoor",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "cropped",
+    "acc": "cap_backward"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "hair_tuck",
+   "left": "water_trail",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sarong_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "charcoal_mustard",
+   "time": "lamplight",
+   "ostyle": {
+    "wear": "wrap_side",
+    "fit": "high_waist",
+    "layer": "shawl",
+    "pattern": "paisley"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a futuristic spa",
+    "layout": "beside the plunge pool",
+    "details": [
+     "soft light"
+    ]
+   },
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "둘레 사람 살피는 고개",
+    "en": "her head is turned to check on the people around her, her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage sightseeing cable-car cabin stopped over a bright harbour, a curved wooden bench and a tall open window with an airy city beyond — Wearing a playful vintage airship-steward costume on a costume day out, she leans forward to pass",
+    "an autumn harvest street fair with amber leaves, unlettered craft stalls and a low pumpkin display beside a copper air-powered leaf spinner — The leaf spinner has just released a whirl of dry autumn leaves straight over her chest and arms",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "an escape room dressed as an old study — standing",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — standing on one leg",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "a hydrogen filling station at dusk — holds a glass vial of bright red blood on a silver chain at chest height",
+    "a training gym with a heavy bag — standing",
+    "a futuristic spa of white curves and soft light — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — standing",
+    "a vintage sightseeing cable-car cabin stopped over a bright harbour, a curved wooden bench and a tall open window with an airy city beyond — Wearing a playful vintage airship-steward costume on a costume day out, she leans forward to pass",
+    "an autumn harvest street fair with amber leaves, unlettered craft stalls and a low pumpkin display beside a copper air-powered leaf spinner — The leaf spinner has just released a whirl of dry autumn leaves straight over her chest and arms",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a small brass oxygen mask low at her side",
+    "a refinery yard of silver storage tanks — standing at a waist-high railing or sill",
+    "a deep indoor diving pool with a large glass observation window set into its side wall — swimming freestyle at an easy pace",
+    "an escape room dressed as an old study — standing",
+    "an outdoor bath — spinning on the spot mid-turn",
+    "a nightclub with a dance floor under moving coloured lights and a velvet-rope queue at its door — standing on one leg",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "a hydrogen filling station at dusk — holds a glass vial of bright red blood on a silver chain at chest height",
+    "a training gym with a heavy bag — standing",
+    "a futuristic spa of white curves and soft light — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "bold",
+    "second": "caring"
+   }
+  }
+ ]
+}
