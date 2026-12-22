@@ -1,0 +1,101 @@
+{
+ "atelier": "element",
+ "card": "o-rust-anchor",
+ "tier": "citizen",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "o-rust-anchor_steampunk_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_square",
+  "ofam": "everyday",
+  "posture": "walk",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "low",
+  "right": "prop",
+  "left": "down",
+  "use": "sig_low",
+  "legs": "walk_stride",
+  "gaze": "camera",
+  "time": "morning",
+  "own": "steampunk",
+  "placeText": "a harbour wharf of her element's kingdom — a great rusted anchor on the stones, salt-crusted chain and moored hulls",
+  "ownProp": "a coil of heavy rope",
+  "depth": "deep",
+  "expr": "pensive",
+  "preset": "stride_prop",
+  "prop": "0",
+  "outfit": "a wharf hand look fitted to her body — a tied-up striped shirt, cut-off canvas shorts, a kerchief and boots",
+  "scene": "she is a wharf hand carrying a line down the quay",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "tenacious"
+  },
+  "reaction": {
+   "id": "calm.familiar.2",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": false,
+   "ko": "곧게 앉아 살핌",
+   "en": "she pauses with her back straight and her head bent a little over her own things, simply taking stock of them",
+   "expr": "pensive"
+  }
+ },
+ "file": "o-rust-anchor_steampunk_anime_25d_paint_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same woman — a citizen of the Oxygen Nation, a personification of a heavy rusted ship's anchor with flukes and a salt-crusted iron chain — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a harbour wharf of her element's kingdom — a great rusted anchor on the stones, salt-crusted chain and moored hulls\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nOutfit: a wharf hand look fitted to her body — a tied-up striped shirt, cut-off canvas shorts, a kerchief and boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters toward the camera; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side.\nPROP: with her own right hand she carries a coil of heavy rope low at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nREACTION: she pauses with her back straight and her head bent a little over her own things, simply taking stock of them. Her face shape and features stay exactly as in the attached image.\nScene note: she is a wharf hand carrying a line down the quay\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — breath and fire and rust in one: cool clear air as translucent cloth, bright combustion orange as accents, the quiet power to corrode, the deep blue of oceans and the green of forests; it is the element of life and burning — always shows in one small detail: a motif, print or trim on the outfit, or one small accessory.\n\nFigure: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-22",
+ "record": "records/o-rust-anchor/steampunk-casual90.anime_25d_paint-ui.json",
+ "own": {
+  "job_ko": "항만 일꾼",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "c812c21a42aff2b7bc2dd4cd8b902754a9c0445330e89a3d5af448a1e6f2c695",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "435a0dc4950eafae0cd9c2f8edc3ca6111f092212142e6f1cf63f4b42d368c99",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same woman — a citizen of the Oxygen Nation, a personification of a heavy rusted ship's anchor with flukes and a salt-crusted iron chain — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a harbour wharf of her element's kingdom — a great rusted anchor on the stones, salt-crusted chain and moored hulls\nTime of day: early morning — low clean light, long soft shadows; fresh low sunlight, long cool shadows.\nOutfit: a wharf hand look fitted to her body — a tied-up striped shirt, cut-off canvas shorts, a kerchief and boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nPOSTURE: walking.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins — she stands large in the frame, filling most of its height, so her face and outfit read clearly; body turned three-quarters toward the camera; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament, the object held close against her side, not pushed toward the camera.\nLEFT HAND: her own left arm hangs relaxed at her side.\nPROP: with her own right hand she carries a coil of heavy rope low at her side; it is all she holds.\nLEGS: mid-stride, one heel lifting.\nREACTION: she pauses with her back straight and her head bent a little over her own things, simply taking stock of them. Her face shape and features stay exactly as in the attached image.\nScene note: she is a wharf hand carrying a line down the quay\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — breath and fire and rust in one: cool clear air as translucent cloth, bright combustion orange as accents, the quiet power to corrode, the deep blue of oceans and the green of forests; it is the element of life and burning — always shows in one small detail: a motif, print or trim on the outfit, or one small accessory.\n\nFigure: tall and statuesque with long legs and a full, curvaceous figure — full bust and hips, narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "own": {
+   "level": "bold",
+   "tries": 1,
+   "blocked": []
+  }
+ },
+ "execution": "element-rust-anchor-20261222-b87491396f7f",
+ "imported": "2026-12-22",
+ "acceptance": "User selected steampunk 1 and mecha 2 and authorized commits and normal main updates",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "435a0dc4950eafae0cd9c2f8edc3ca6111f092212142e6f1cf63f4b42d368c99",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Single woman striding through working harbor with rope coil held in one hand; full body and both boots visible",
+   "Work blouse tied at waist and frayed shorts, same teal hair and adult facial proportions",
+   "Many rust-colored trims and original anchor earrings remain rather than one small element detail"
+  ],
+  "cause": "More reference accessories and element motifs than permitted"
+ }
+}
