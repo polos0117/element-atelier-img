@@ -1,0 +1,466 @@
+{
+ "card": "o-wood-oldtree",
+ "world": "steampunk",
+ "seed": 945086347,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:fate_grand_order/knit · situ:waist_tied · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8812
+  },
+  "cosplay": {
+   "rows": 0
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_kneel_hair",
+   "use": "",
+   "posture": "kneel_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "top",
+   "right": "hair_lift_both",
+   "left": "hair_lift_both",
+   "legs": "kneel_apart",
+   "gaze": "camera",
+   "item": "sw_puff_balconette",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "lamplight",
+   "hair": "twin_tails",
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist",
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "wet_fringe",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cable_lounge",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "earth",
+   "shade": "rust",
+   "denier": "d80",
+   "event": "el_obj_oldtree_shelter",
+   "time": "golden",
+   "ostyle": {
+    "pattern": "floral"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a weapon rack",
+     "a brazier"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_knit__knit_dress_longboots",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "Oberon",
+    "cut": "knit",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_knit__knit_dress_longboots",
+     "design": "cosplay.knit.knit_dress_longboots",
+     "ko": "등 파인 니트 미니 + 롱부츠",
+     "en": "a backless halter knit mini dress with knee-high suede boots",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "everyday",
+      "item": "knit_dress_longboots"
+     }
+    }
+   },
+   "event": "reunion_run",
+   "time": "day_indoor",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "작게 끄덕 · 어깨 수평",
+    "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_side",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "lines_both",
+   "left": "lines_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "pt_disco_jumpsuit",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "plaid",
+   "situ": "waist_tied",
+   "time": "noon",
+   "hair": "tied",
+   "ostyle": {
+    "material": "leather",
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "snow",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "snow_lashes",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.any.1",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 어깨 수평",
+    "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "cs_belly_dance_jumpsuit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "time": "day_indoor",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "flat",
+   "placeParts": {
+    "core": "a masquerade ballroom",
+    "layout": "on the dance floor",
+    "details": [
+     "silk drapes"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_lookback",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_bib_overall",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_overall_strap",
+   "time": "forenoon",
+   "weather": "spring",
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clay pot of red ochre pigment at chest height",
+    "a canal-side lantern parade staging area with a large wooden ribbon spool on the paving, brass lamps and soft adult onlookers at a distance — as she boldly unrolls a blank coloured parade ribbon the spool rolls onto the long train of her",
+    "an empty sunlit stone amphitheatre beside a pale curved wall and tiered grass seating — she uses the low sun to cast a mischievously oversized paper-bird shadow on the curved wall, leaning sideways to make the shadow appear to steal a",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time",
+    "a chandelier ballroom at a masquerade — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a board-game café — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a Roman marble bath hall — kneeling upright on a soft surface",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — hugs a striped tub of popcorn against her side",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "a chandelier ballroom at a masquerade — holds an ancient gnarled oak up beside her face",
+    "a hillside wind farm — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clay pot of red ochre pigment at chest height",
+    "a canal-side lantern parade staging area with a large wooden ribbon spool on the paving, brass lamps and soft adult onlookers at a distance — as she boldly unrolls a blank coloured parade ribbon the spool rolls onto the long train of her",
+    "an empty sunlit stone amphitheatre beside a pale curved wall and tiered grass seating — she uses the low sun to cast a mischievously oversized paper-bird shadow on the curved wall, leaning sideways to make the shadow appear to steal a",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time",
+    "a chandelier ballroom at a masquerade — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a board-game café — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a Roman marble bath hall — kneeling upright on a soft surface",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — hugs a striped tub of popcorn against her side",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "a chandelier ballroom at a masquerade — holds an ancient gnarled oak up beside her face",
+    "a hillside wind farm — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "often": [
+    "catch",
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  }
+ ]
+}
