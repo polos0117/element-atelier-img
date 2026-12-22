@@ -1,0 +1,474 @@
+{
+ "card": "o-rust-mars",
+ "world": "mecha",
+ "seed": 221223,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:marvel_endgame/slit_gown · situ:sheer_light · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/62d1e853190b/element-atelier-img,/workspace/scratch/d36a8be4687d/sam-atelier-img,/workspace/scratch/afa3bae34394/sam-atelier-img",
+ "shadeRead": "/workspace/scratch/62d1e853190b/element-atelier-img,/workspace/scratch/d36a8be4687d/sam-atelier-img,/workspace/scratch/afa3bae34394/sam-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "usage": {
+   "dir": "../62d1e853190b/element-atelier-img/records",
+   "cuts": 8812
+  },
+  "cosplay": {
+   "rows": 749
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "site",
+   "place": "site_windfarm",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_race_model_leotard",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "event": "wear_mech_smudge",
+   "time": "morning",
+   "weather": "fog",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_clip"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "aloof.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "끝나자 어깨 돌림",
+    "en": "she is already turning her shoulder away from it as it finishes, her body loose and unbothered",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sleep_shirt",
+   "expr": "pout",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "noon",
+   "hair": "hat",
+   "ostyle": {
+    "material": "satin",
+    "fit": "oversized",
+    "layer": "cardigan",
+    "acc": "earrings"
+   },
+   "staging": "free",
+   "weather": "summer",
+   "light": "side",
+   "depth": "flat",
+   "moment": "crumb_lip",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a field table",
+     "bedrolls"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_slit_gown__gt_slit_maxi",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "She-Hulk (Jennifer Walters)",
+    "cut": "slit_gown",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_slit_gown__gt_slit_maxi",
+     "design": "cosplay.slit_gown.gt_slit_maxi",
+     "ko": "홀터 슬릿 맥시",
+     "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_slit_maxi"
+     }
+    }
+   },
+   "event": "flock_burst",
+   "time": "golden",
+   "weather": "autumn",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "ac_cycling_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "color": "neon",
+   "shade": "neon_orange",
+   "event": "el_o_balloons",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "fit": "cropped",
+    "layer": "waist_tied",
+    "pattern": "plain",
+    "placement": "bottom_only"
+   },
+   "light": "top",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밀어 맞섬",
+    "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_mirror",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_arch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_tailcoat",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "sneak_bite",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a mirrored labyrinth",
+    "layout": "at a bend in the corridors",
+    "details": [
+     "a hidden door"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "aloof.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "모른 척 · 눈 돌림",
+    "en": "she plays it cool, her face blank and her eyes sliding away, as if she had nothing to do with it",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "edge_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_bell_bolero_longline",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_fuchsia",
+   "situ": "sheer_light",
+   "time": "dusk",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "wear": "belted",
+    "fit": "tailored",
+    "pattern": "gradient"
+   },
+   "weather": "snow",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "snow_lashes",
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밂",
+    "en": "she squares her shoulders and juts out her chin, refusing to give the crowd an inch",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clay pot of red ochre pigment at chest height",
+    "a canal-side lantern parade staging area with a large wooden ribbon spool on the paving, brass lamps and soft adult onlookers at a distance — as she boldly unrolls a blank coloured parade ribbon the spool rolls onto the long train of her",
+    "an empty sunlit stone amphitheatre beside a pale curved wall and tiered grass seating — she uses the low sun to cast a mischievously oversized paper-bird shadow on the curved wall, leaning sideways to make the shadow appear to steal a",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time",
+    "a chandelier ballroom at a masquerade — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a board-game café — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a hillside wind farm — sitting on the ground",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a mirrored labyrinth of endless reflections and soft coloured light — standing with her back gently arched and her weight shifted onto one hip",
+    "a sunlit white marble temple — holds the planet Mars"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "often": [
+    "catch",
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clay pot of red ochre pigment at chest height",
+    "a canal-side lantern parade staging area with a large wooden ribbon spool on the paving, brass lamps and soft adult onlookers at a distance — as she boldly unrolls a blank coloured parade ribbon the spool rolls onto the long train of her",
+    "an empty sunlit stone amphitheatre beside a pale curved wall and tiered grass seating — she uses the low sun to cast a mischievously oversized paper-bird shadow on the curved wall, leaning sideways to make the shadow appear to steal a",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time",
+    "a chandelier ballroom at a masquerade — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a board-game café — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a hillside wind farm — sitting on the ground",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a university festival lane of booths under bunting and paper lanterns — standing",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a mirrored labyrinth of endless reflections and soft coloured light — standing with her back gently arched and her weight shifted onto one hip",
+    "a sunlit white marble temple — holds the planet Mars"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "aloof",
+    "second": "defiant"
+   }
+  }
+ ]
+}
