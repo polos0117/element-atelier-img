@@ -28,7 +28,7 @@
   {
    "key": "o-fire-bellows",
    "execution": "element-bellows-20261222-3bb888",
-   "status": "blocked",
+   "status": "working",
    "claimed_at": "2026-12-22T06:23:27.013Z",
    "date_kst": "2026-12-22",
    "date_utc": "2026-12-22",
@@ -53,7 +53,31 @@
     "o-fire-bellows_steampunk_anime_25d_paint_f_casual8.webp"
    ],
    "blocked_at": "2026-12-22T07:10:21.709Z",
-   "reason": "World portraits fantasy 3 and steampunk 1 committed to main. 18 generated casual/own cuts preserved locally and in progress-originals archive. Upload blocked by casual-plan checks: duplicate nation_bath, fx_starstage, fx_underwater, homewear/hw_jersey_wrap_lounge across worlds and fantasy casual2 block_red/hair conflict. Await decision; no regeneration."
+   "reason": "World portraits fantasy 3 and steampunk 1 committed to main. 18 generated casual/own cuts preserved locally and in progress-originals archive. Upload blocked by casual-plan checks: duplicate nation_bath, fx_starstage, fx_underwater, homewear/hw_jersey_wrap_lounge across worlds and fantasy casual2 block_red/hair conflict. Await decision; no regeneration.",
+   "validation_exception": {
+    "scope": "Register the existing 18 bellows casual/own images unchanged, allowing the documented cross-world place/outfit duplicates and fantasy casual2 shade/hair conflict for this batch only.",
+    "user_reply": "응",
+    "date_kst": "2026-12-22",
+    "validation_status": "failed_with_explicit_user_exception",
+    "validation_errors": {
+     "fantasy": [
+      "casual2 shade block_red conflicts with red hair family",
+      "nation_bath duplicates other world",
+      "homewear/hw_jersey_wrap_lounge duplicates other world",
+      "fx_starstage duplicates other world",
+      "fx_underwater duplicates other world"
+     ],
+     "steampunk": [
+      "nation_bath duplicates other world",
+      "homewear/hw_jersey_wrap_lounge duplicates other world",
+      "fx_starstage duplicates other world",
+      "fx_underwater duplicates other world"
+     ]
+    },
+    "regenerated": false
+   },
+   "block_resolved_at": "2026-12-22T11:48:17.134Z",
+   "block_resolution": "User approved unchanged registration of the existing 18 images, allowing the documented duplicate/palette exceptions."
   }
  ]
 }
