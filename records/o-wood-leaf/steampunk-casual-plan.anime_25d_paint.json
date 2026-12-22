@@ -1,0 +1,463 @@
+{
+ "card": "o-wood-leaf",
+ "world": "steampunk",
+ "seed": 261223,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:marvel_endgame/slit_gown · situ:sheer_light · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/62d1e853190b/element-atelier-img",
+ "shadeRead": "/workspace/scratch/62d1e853190b/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8807
+  },
+  "cosplay": {
+   "rows": 749
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "skylight_attic",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_sheer_organza",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_o_plants",
+   "time": "noon",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_kitchen",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "hw_cable_lounge",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "time": "day_indoor",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "staging": "free",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "goggles_up",
+   "placeParts": {
+    "core": "a kitchen in her element's kingdom",
+    "layout": "at the worktable",
+    "details": [
+     "high shelves"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.face.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "다정한 작은 웃음",
+    "en": "a tender little smile softens her whole face, her brows lifted kindly and her head inclined",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_slit_gown__gt_slit_maxi",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Jean Grey (Phoenix)",
+    "cut": "slit_gown",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_slit_gown__gt_slit_maxi",
+     "design": "cosplay.slit_gown.gt_slit_maxi",
+     "ko": "홀터 슬릿 맥시",
+     "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_slit_maxi"
+     }
+    }
+   },
+   "event": "fam_ev_necklace_clasp",
+   "time": "lamplight",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an editorial photo studio",
+    "layout": "between two light stands",
+    "details": [
+     "dramatic lights"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_refinery",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_flannel_vest",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "vivid",
+   "shade": "cherry",
+   "event": "wear_camp_boot_stone",
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "belt"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "left_third",
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "airship_deck",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "chair_cross_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "screen_right",
+   "item": "wk_leopard_fur_parka",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "time": "morning",
+   "ostyle": {
+    "wear": "layer_peek",
+    "acc": "hair_ribbon",
+    "placement": "piping"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "spring",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "petals_hair",
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_full",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_capelet_dress",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "sheer_light",
+   "time": "golden",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "material": "velvet"
+   },
+   "weather": "summer",
+   "depth": "layered",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clay pot of red ochre pigment at chest height",
+    "a canal-side lantern parade staging area with a large wooden ribbon spool on the paving, brass lamps and soft adult onlookers at a distance — as she boldly unrolls a blank coloured parade ribbon the spool rolls onto the long train of her",
+    "an empty sunlit stone amphitheatre beside a pale curved wall and tiered grass seating — she uses the low sun to cast a mischievously oversized paper-bird shadow on the curved wall, leaning sideways to make the shadow appear to steal a",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time",
+    "a chandelier ballroom at a masquerade — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a board-game café — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a cosy attic bedroom under a sloped ceiling — caught at the top of a joyful jump",
+    "a kitchen or galley in her element's kingdom — standing close to a high shelf or line",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a refinery yard of silver storage tanks — standing",
+    "the open promenade deck of a passenger airship drifting above the clouds — holds a large green leaf at chest height",
+    "an underwater palace hall behind great glass arches — walking down the stairs one step at a time"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clay pot of red ochre pigment at chest height",
+    "a canal-side lantern parade staging area with a large wooden ribbon spool on the paving, brass lamps and soft adult onlookers at a distance — as she boldly unrolls a blank coloured parade ribbon the spool rolls onto the long train of her",
+    "an empty sunlit stone amphitheatre beside a pale curved wall and tiered grass seating — she uses the low sun to cast a mischievously oversized paper-bird shadow on the curved wall, leaning sideways to make the shadow appear to steal a",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time",
+    "a chandelier ballroom at a masquerade — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a board-game café — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a cosy attic bedroom under a sloped ceiling — caught at the top of a joyful jump",
+    "a kitchen or galley in her element's kingdom — standing close to a high shelf or line",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a refinery yard of silver storage tanks — standing",
+    "the open promenade deck of a passenger airship drifting above the clouds — holds a large green leaf at chest height",
+    "an underwater palace hall behind great glass arches — walking down the stairs one step at a time"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "catch",
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "gentle"
+   }
+  }
+ ]
+}
