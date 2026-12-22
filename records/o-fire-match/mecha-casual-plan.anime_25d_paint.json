@@ -1,0 +1,466 @@
+{
+ "card": "o-fire-match",
+ "world": "mecha",
+ "seed": 1222745,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:fate_grand_order/sheer_robe · situ:knot · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/62d1e853190b/element-atelier-img",
+ "shadeRead": "/workspace/scratch/62d1e853190b/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "../62d1e853190b/element-atelier-img/records",
+   "cuts": 8812
+  },
+  "cosplay": {
+   "rows": 749
+  },
+  "pending": {
+   "roots": [
+    "../59d5ebcaf893/casual",
+    "../3bb888579ca4",
+    "."
+   ],
+   "cuts": 36
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "dress_top_on",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_puff_balconette",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "denim",
+   "shade": "indigo",
+   "event": "qt_first_sip",
+   "time": "lamplight",
+   "hair": "down",
+   "turn": "",
+   "ostyle": {
+    "material": "glossy_swim",
+    "fit": "high_waist",
+    "layer": "sheer_robe",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "timid.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "움츠려 고개만 빼꼼",
+    "en": "she has shrunk back as far as she can, shoulders pulled in and only her head peeking toward it",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wrap_close",
+   "use": "sketch_measure",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "camera",
+   "item": "hw_house_kaftan",
+   "expr": "sensual",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "kind": "both",
+   "time": "forenoon",
+   "turn": "left",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "weather": "summer",
+   "light": "dappled",
+   "depth": "flat",
+   "moment": "cream_nose",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "layout": "inside a command tent",
+    "details": [
+     "a field table"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "fiery.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 내밀고 렌즈를 노려봄",
+    "en": "she glares into the lens with her chin thrust forward and her shoulders bunched, as if daring it",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_feather_robe",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "James Moriarty (Archer)",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   },
+   "event": "el_fam_fire_lanterns",
+   "turn": "",
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "timid.ev.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈 크게 · 어깨 솟음",
+    "en": "her eyes are wide and her shoulders have crept up to her ears, bracing for whatever comes next",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "camera_shot",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_glitter_bodysuit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "kind": "both",
+   "event": "wear_sequin_one",
+   "time": "night",
+   "hair": "half_up",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "cafe_dog",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "br_cape_veil",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_train_stepped",
+   "time": "noon",
+   "hair": "tied",
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_refinery",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "screen_left",
+   "item": "od_fishing_vest",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "metallic",
+   "shade": "rose_gold",
+   "situ": "knot",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "relaxed_wide",
+    "acc": "sport_sunglasses",
+    "pattern": "plain",
+    "placement": "bottom_only"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "wdet": true,
+   "temper": {
+    "base": "fiery",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clay pot of red ochre pigment at chest height",
+    "a canal-side lantern parade staging area with a large wooden ribbon spool on the paving, brass lamps and soft adult onlookers at a distance — as she boldly unrolls a blank coloured parade ribbon the spool rolls onto the long train of her",
+    "an empty sunlit stone amphitheatre beside a pale curved wall and tiered grass seating — she uses the low sun to cast a mischievously oversized paper-bird shadow on the curved wall, leaning sideways to make the shadow appear to steal a",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time",
+    "a chandelier ballroom at a masquerade — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a board-game café — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a Roman marble bath hall — perched on a ledge or edge",
+    "a military camp tent or ready room in her element's kingdom — measures her subject with a pencil held out at arm's length",
+    "a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — holds a wide-brimmed straw sun hat against her chest",
+    "a bright dog café with wooden benches — standing",
+    "a refinery yard of silver storage tanks — carries a box of safety matches low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "often": [
+    "catch",
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "timid"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clay pot of red ochre pigment at chest height",
+    "a canal-side lantern parade staging area with a large wooden ribbon spool on the paving, brass lamps and soft adult onlookers at a distance — as she boldly unrolls a blank coloured parade ribbon the spool rolls onto the long train of her",
+    "an empty sunlit stone amphitheatre beside a pale curved wall and tiered grass seating — she uses the low sun to cast a mischievously oversized paper-bird shadow on the curved wall, leaning sideways to make the shadow appear to steal a",
+    "a brewery hall of copper kettles — walking down the stairs one step at a time",
+    "a chandelier ballroom at a masquerade — standing",
+    "the cushioned passenger seat of a parked pedicab on a sunny old-town street — holds a clay pot of red ochre pigment at chest height",
+    "a board-game café — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a Roman marble bath hall — perched on a ledge or edge",
+    "a military camp tent or ready room in her element's kingdom — measures her subject with a pencil held out at arm's length",
+    "a university festival lane of booths under bunting and paper lanterns — caught at the top of a joyful jump",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — holds a wide-brimmed straw sun hat against her chest",
+    "a bright dog café with wooden benches — standing",
+    "a refinery yard of silver storage tanks — carries a box of safety matches low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "race",
+    "lantern"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "timid"
+   }
+  }
+ ]
+}
