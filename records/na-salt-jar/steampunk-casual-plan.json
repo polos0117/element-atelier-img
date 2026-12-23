@@ -1,0 +1,465 @@
+{
+ "card": "na-salt-jar",
+ "world": "steampunk",
+ "seed": 4424,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:zenless_zone_zero/winter · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 4417
+  },
+  "cosplay": {
+   "rows": 491
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "site",
+   "place": "site_darkroom",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_dance_crew_corset",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_na_salt",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a photographic darkroom under red safelight",
+    "layout": "near the light-tight door",
+    "details": [
+     "trays of solution",
+     "a sorting table",
+     "a deep sink"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "dangle",
+   "gaze": "screen_right",
+   "item": "bralette_cardigan",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "forenoon",
+   "hair": "one_side",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "anklet"
+   },
+   "staging": "free",
+   "turn": "front",
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "by the parapet",
+    "details": [
+     "a weather vane"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "gentle",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "desk_work",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_winter__wk_puffer_mini",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "zenless_zone_zero",
+    "character": "Astra Yao",
+    "cut": "winter",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_winter__wk_puffer_mini",
+     "design": "cosplay.winter.wk_puffer_mini",
+     "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+     "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "pocket"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "winter_knit",
+      "item": "wk_puffer_mini"
+     }
+    }
+   },
+   "event": "sneak_bite",
+   "time": "day_indoor",
+   "turn": "",
+   "light": "side",
+   "depth": "layered",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "gentle.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "미안한 듯 고개 기울이고 웃음",
+    "en": "she has her head tilted with an apologetic little smile, her shoulders hunched sheepishly",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "street_diner",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_lookback",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
+   "gaze": "camera",
+   "item": "hw2_dark_angel_cape_layer",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "lamplight",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "weather": "night_snow",
+   "light": "low_warm",
+   "depth": "layered",
+   "spot": "right_third",
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "gentle",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "gentle.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈 쪽으로 고개 · 다정한 웃음",
+    "en": "she tilts her head toward the lens with a soft warm smile, her shoulders rounded and relaxed",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_rear",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "peplos_mini",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_green",
+   "event": "spot_wave",
+   "time": "lamplight",
+   "hair": "pinned_up",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "gentle",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_brace",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "edge_brace_both",
+   "left": "edge_brace_both",
+   "legs": "knees_together",
+   "gaze": "screen_left",
+   "item": "beaded_mini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wet",
+   "time": "day_indoor",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "between crystal pillars",
+    "details": [
+     "an icicle chandelier",
+     "glassy steps",
+     "glowing lanterns"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "gentle",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "gentle.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈살 · 볼 부풂",
+    "en": "for once she is cross: her brows knitted, her cheeks puffed and her chin set",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small wooden salt box in both hands in front of her",
+    "a salt-harbour signal school on a lighthouse balcony, a plain railing and an empty flag rack against the blue sea — she demonstrates a wide semaphore signal to adult trainees beyond the frame; to free her arm swing she has clipped the",
+    "a pedestrian lane winding between immense white salt storage silos beside a harbour, with a blue bench and a locked gate that she has just encountered for the second time — having followed nearly identical salt-white lanes in a circle, she",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side",
+    "a shopping mall atrium with a fountain and glass railings — holds a small wooden salt box up beside her face",
+    "a marble quarry of stepped white terraces — walking down the stairs one step at a time",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — chest-deep in the water",
+    "a photographic darkroom under red safelight — standing",
+    "a rooftop or terrace above the town of her element's kingdom — perched on a ledge or edge",
+    "an escape room dressed as an old study — tears a finished page out of a notebook",
+    "a retro American diner — carries a glazed earthenware salt jar low at her side",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "an ice palace hall of carved crystal pillars — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "often": [
+    "snag",
+    "ferry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small wooden salt box in both hands in front of her",
+    "a salt-harbour signal school on a lighthouse balcony, a plain railing and an empty flag rack against the blue sea — she demonstrates a wide semaphore signal to adult trainees beyond the frame; to free her arm swing she has clipped the",
+    "a pedestrian lane winding between immense white salt storage silos beside a harbour, with a blue bench and a locked gate that she has just encountered for the second time — having followed nearly identical salt-white lanes in a circle, she",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side",
+    "a shopping mall atrium with a fountain and glass railings — holds a small wooden salt box up beside her face",
+    "a marble quarry of stepped white terraces — walking down the stairs one step at a time",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — chest-deep in the water",
+    "a photographic darkroom under red safelight — standing",
+    "a rooftop or terrace above the town of her element's kingdom — perched on a ledge or edge",
+    "an escape room dressed as an old study — tears a finished page out of a notebook",
+    "a retro American diner — carries a glazed earthenware salt jar low at her side",
+    "a vast fantasy library of towering shelves — standing close to a high shelf or line",
+    "an ice palace hall of carved crystal pillars — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "snag",
+    "ferry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "frugal"
+   }
+  }
+ ]
+}
