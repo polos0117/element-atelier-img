@@ -1,0 +1,479 @@
+{
+ "card": "na-salt",
+ "world": "fantasy",
+ "seed": 20261223,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:claymore/swim · situ:splash · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8954
+  },
+  "cosplay": {
+   "rows": 774
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_drape_twist",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "sneak_bite",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "bangles"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "on a frosted balcony",
+    "details": [
+     "shimmering light",
+     "a frozen staircase"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "cheerful.gap.2",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 조용히 생각에",
+    "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "deep_armhole_tank",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_na_kimjang",
+   "time": "overcast",
+   "hair": "half_up",
+   "turn": "",
+   "ostyle": {
+    "material": "lace_trim",
+    "layer": "boyfriend_shirt",
+    "acc": "anklet"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "above the town",
+    "details": [
+     "flower boxes",
+     "floor cushions"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "kneel",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "waterpark_slide",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_cheek_high",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "cheek",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "screen_right",
+   "item": "gc_swim__sw_scoopback_onepiece",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "claymore",
+    "character": "Galatea",
+    "cut": "swim",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_swim__sw_scoopback_onepiece",
+     "design": "swimwear.sw_scoopback_onepiece",
+     "ko": "등 깊은 원피스",
+     "en": "a scoop-neck one-piece swimsuit with a deep open back and a clean high-cut leg",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "sw_scoopback_onepiece"
+     },
+     "group": "onepiece"
+    }
+   },
+   "situ": "splash",
+   "time": "golden",
+   "staging": "free",
+   "weather": "spring",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "둘레 사람 살피는 고개",
+    "en": "her head is turned to check on the people around her, her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_darkroom",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_peacoat",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "wear_coat_chin",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a photographic darkroom under red safelight",
+    "layout": "by the enlarger",
+    "details": [
+     "a stool",
+     "a wet bench",
+     "brown chemical bottles"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.face.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "걱정스러운 눈썹 · 고개 기울임",
+    "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "lavender_field",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "squat_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "up",
+   "item": "od_flannel_vest",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dusk",
+   "hair": "one_side",
+   "ostyle": {
+    "wear": "cuffed",
+    "fit": "relaxed_wide"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "rain",
+   "light": "back",
+   "depth": "flat",
+   "spot": "left_third",
+   "moment": "rain_shoulders",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_high_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_ruched_mini",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "denim",
+   "shade": "indigo",
+   "event": "race_late.violin",
+   "time": "night",
+   "turn": "",
+   "ostyle": {
+    "material": "leather",
+    "layer": "cropped_jacket",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds an ancient gnarled oak at chest height",
+    "a private sunlit breakfast room with a small low table, an open presentation box and a shallow wooden tray of oak seedlings, pale paper petals falling from above — at a quiet celebration of her hundredth rescued oak sapling, the lid of a",
+    "a quiet rooftop cinema after a screening with two low folding seats, a rolled blank projection screen and a violet twilight skyline — she calmly stretches a thin knitted shawl across the back of the empty seat beside her so the next",
+    "a hillside wind farm — lying on her front",
+    "a chandelier ballroom at a masquerade — holds an ancient gnarled oak up beside her face",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an ice palace hall of carved crystal pillars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "the splash pool at the foot of tall twisting water slides — perched on a ledge or edge",
+    "a photographic darkroom under red safelight — standing",
+    "a rolling lavender field edged with tall sunflowers — holds a small wooden salt box at chest height",
+    "a night river covered with floating paper lanterns — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "snag",
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds an ancient gnarled oak at chest height",
+    "a private sunlit breakfast room with a small low table, an open presentation box and a shallow wooden tray of oak seedlings, pale paper petals falling from above — at a quiet celebration of her hundredth rescued oak sapling, the lid of a",
+    "a quiet rooftop cinema after a screening with two low folding seats, a rolled blank projection screen and a violet twilight skyline — she calmly stretches a thin knitted shawl across the back of the empty seat beside her so the next",
+    "a hillside wind farm — lying on her front",
+    "a chandelier ballroom at a masquerade — holds an ancient gnarled oak up beside her face",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an ice palace hall of carved crystal pillars — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "the splash pool at the foot of tall twisting water slides — perched on a ledge or edge",
+    "a photographic darkroom under red safelight — standing",
+    "a rolling lavender field edged with tall sunflowers — holds a small wooden salt box at chest height",
+    "a night river covered with floating paper lanterns — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "snag",
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  }
+ ]
+}

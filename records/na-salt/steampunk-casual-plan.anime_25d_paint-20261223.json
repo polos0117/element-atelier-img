@@ -1,0 +1,473 @@
+{
+ "card": "na-salt",
+ "world": "steampunk",
+ "seed": 20261224,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:frieren/idol · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8954
+  },
+  "cosplay": {
+   "rows": 774
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "home_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_drape_knot_bikini",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "hair_ribbon"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "foam_crown",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_slouch_sweater_dress",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_fam_salt_frost",
+   "time": "forenoon",
+   "weather": "spring",
+   "turn": "",
+   "ostyle": {
+    "layer": "apron",
+    "acc": "bangles"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "floating petals",
+     "a carved spout"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_idol__sailor_stage",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "frieren",
+    "character": "Aura the Guillotine",
+    "cut": "idol",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_idol__sailor_stage",
+     "design": "cosplay.idol.sailor_stage",
+     "ko": "크롭 재킷 + 플리츠 미니",
+     "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "collar",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "sailor_stage"
+     }
+    }
+   },
+   "event": "wear_stage_final_pose",
+   "time": "night",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a tin crescent moon"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "cheerful.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 들고 몸 통통",
+    "en": "her shoulders are lifted high and her whole upper body bounces along with the moment",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_quarry",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "up",
+   "item": "ww_coverall",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "mono",
+   "shade": "jet",
+   "situ": "strap",
+   "time": "golden",
+   "ostyle": {
+    "acc": "belt",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "summer",
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "둘레 사람 살피는 고개",
+    "en": "her head is turned to check on the people around her, her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_mall",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "cs_sorceress_robe_jumpsuit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "fluorescent",
+   "hair": "down",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "flat",
+   "wcol": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_full",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_halter_romper",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "vivid",
+   "shade": "tangerine",
+   "event": "note_slide",
+   "time": "dawn",
+   "turn": "",
+   "ostyle": {
+    "material": "w_heathered_tweed",
+    "layer": "shawl",
+    "pattern": "plain"
+   },
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a retro-futurist home",
+    "layout": "by the porthole window",
+    "details": [
+     "a curved sofa",
+     "a tulip table"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "cheerful.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 웃음 · 몸 흔들",
+    "en": "she has thrown her head back with a laugh, her shoulders shaking and her whole upper body swaying",
+    "expr": "laughing"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds an ancient gnarled oak at chest height",
+    "a private sunlit breakfast room with a small low table, an open presentation box and a shallow wooden tray of oak seedlings, pale paper petals falling from above — at a quiet celebration of her hundredth rescued oak sapling, the lid of a",
+    "a quiet rooftop cinema after a screening with two low folding seats, a rolled blank projection screen and a violet twilight skyline — she calmly stretches a thin knitted shawl across the back of the empty seat beside her so the next",
+    "a hillside wind farm — lying on her front",
+    "a chandelier ballroom at a masquerade — holds an ancient gnarled oak up beside her face",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a bright bathroom with a mirror — standing with her back gently arched and her weight shifted onto one hip",
+    "an outdoor bath — chest-deep in the water",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a marble quarry of stepped white terraces — walking down the stairs one step at a time",
+    "a shopping mall atrium with a fountain and glass railings — holds a small wooden salt box up beside her face",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "snag",
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds an ancient gnarled oak at chest height",
+    "a private sunlit breakfast room with a small low table, an open presentation box and a shallow wooden tray of oak seedlings, pale paper petals falling from above — at a quiet celebration of her hundredth rescued oak sapling, the lid of a",
+    "a quiet rooftop cinema after a screening with two low folding seats, a rolled blank projection screen and a violet twilight skyline — she calmly stretches a thin knitted shawl across the back of the empty seat beside her so the next",
+    "a hillside wind farm — lying on her front",
+    "a chandelier ballroom at a masquerade — holds an ancient gnarled oak up beside her face",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a bright bathroom with a mirror — standing with her back gently arched and her weight shifted onto one hip",
+    "an outdoor bath — chest-deep in the water",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a marble quarry of stepped white terraces — walking down the stairs one step at a time",
+    "a shopping mall atrium with a fountain and glass railings — holds a small wooden salt box up beside her face",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "snag",
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "card": "na-salt",
+ "world": "mecha",
+ "seed": 20261225,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:bleach/idol · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 8954
+  },
+  "cosplay": {
+   "rows": 774
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_mock",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gull_snack",
+   "turn": "",
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "straw_hat"
+   },
+   "light": "side",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_jersey_wrap_lounge",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "kind": "hold",
+   "event": "el_na_volcano",
+   "time": "morning",
+   "weather": "snow",
+   "ostyle": {
+    "wear": "wrap_side",
+    "layer": "apron",
+    "acc": "anklet"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a blank map board"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.face.1",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "걱정스러운 눈썹 · 고개 기울임",
+    "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "ladder_hold",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "gc_idol__idol_stage",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "bleach",
+    "character": "Nanao Ise",
+    "cut": "idol",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_idol__idol_stage",
+     "design": "cosplay.idol.idol_stage",
+     "ko": "코르셋 크롭 + 핫팬츠",
+     "en": "a sparkling cropped corset top, high-waisted hot pants with a sheer side panel and glossy knee-high boots",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "idol_stage"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "fluorescent",
+   "staging": "free",
+   "turn": "right",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_dam",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "st_asym_half_skirt",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "first_customer",
+   "time": "dawn",
+   "weather": "fog",
+   "hair": "one_side",
+   "turn": "",
+   "ostyle": {
+    "wear": "cuffed"
+   },
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "the crest walkway of a hydroelectric dam",
+    "layout": "by the valve tower",
+    "details": [
+     "a steel railing",
+     "the green valley"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "cheerful.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 돌려 들썩 응원",
+    "en": "her shoulders are bouncing and her whole upper body is turned eagerly toward the others, cheering them on",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "window",
+   "item": "sari_formal",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "dusty",
+   "shade": "mushroom",
+   "time": "golden",
+   "hair": "pinned_up",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "spring",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an old stone chapel",
+    "layout": "under a rose window",
+    "details": [
+     "flower garlands"
+    ]
+   },
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "backstage_dressing",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "grunge",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "hand_almost",
+   "time": "day_indoor",
+   "hair": "tucked",
+   "ostyle": {
+    "material": "lace_trim",
+    "acc": "baseball_cap"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "cheerful.gap.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 조용히 생각에",
+    "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds an ancient gnarled oak at chest height",
+    "a private sunlit breakfast room with a small low table, an open presentation box and a shallow wooden tray of oak seedlings, pale paper petals falling from above — at a quiet celebration of her hundredth rescued oak sapling, the lid of a",
+    "a quiet rooftop cinema after a screening with two low folding seats, a rolled blank projection screen and a violet twilight skyline — she calmly stretches a thin knitted shawl across the back of the empty seat beside her so the next",
+    "a hillside wind farm — lying on her front",
+    "a chandelier ballroom at a masquerade — holds an ancient gnarled oak up beside her face",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a desert oasis at golden hour — standing and leaning her upper body forward toward the camera from the hips",
+    "a military camp tent or ready room in her element's kingdom — holds a wide-brimmed straw sun hat loosely by the brim at her side",
+    "an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves",
+    "the crest walkway of a hydroelectric dam — caught at the top of a joyful jump",
+    "an old stone chapel lit by candles — holds a small wooden salt box at chest height",
+    "a backstage dressing room with a bulb-lit mirror — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "snag",
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds an ancient gnarled oak at chest height",
+    "a private sunlit breakfast room with a small low table, an open presentation box and a shallow wooden tray of oak seedlings, pale paper petals falling from above — at a quiet celebration of her hundredth rescued oak sapling, the lid of a",
+    "a quiet rooftop cinema after a screening with two low folding seats, a rolled blank projection screen and a violet twilight skyline — she calmly stretches a thin knitted shawl across the back of the empty seat beside her so the next",
+    "a hillside wind farm — lying on her front",
+    "a chandelier ballroom at a masquerade — holds an ancient gnarled oak up beside her face",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a desert oasis at golden hour — standing and leaning her upper body forward toward the camera from the hips",
+    "a military camp tent or ready room in her element's kingdom — holds a wide-brimmed straw sun hat loosely by the brim at her side",
+    "an escape room dressed as an old study — standing two rungs up a short step ladder set against the high shelves",
+    "the crest walkway of a hydroelectric dam — caught at the top of a joyful jump",
+    "an old stone chapel lit by candles — holds a small wooden salt box at chest height",
+    "a backstage dressing room with a bulb-lit mirror — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "snag",
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  }
+ ]
+}
