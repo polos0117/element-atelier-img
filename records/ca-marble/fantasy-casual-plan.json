@@ -1,0 +1,463 @@
+{
+ "card": "ca-marble",
+ "world": "fantasy",
+ "seed": 117213868,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:dc_justice_league/formal · situ:knot · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9f9c9e67afaa/element-atelier-img,/workspace/scratch/afa3bae34394/sam-atelier-img",
+ "shadeRead": "/workspace/scratch/9f9c9e67afaa/element-atelier-img,/workspace/scratch/afa3bae34394/sam-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../9f9c9e67afaa/element-atelier-img/records",
+   "cuts": 9092
+  },
+  "cosplay": {
+   "rows": 779
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_mechanic_jumpsuit_crop_set",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_ca_cast",
+   "time": "dusk",
+   "weather": "rain",
+   "hair": "hairband",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "satin_pyjamas",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "event": "qt_raindrop_nose",
+   "time": "forenoon",
+   "hair": "down",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "by the parapet",
+    "details": [
+     "distant towers"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 내려다봄 · 어깨 비낌",
+    "en": "she tilts her head back and looks down her nose, one shoulder raised and turned aside",
+    "expr": "smug"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "night_karaoke",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "skirt_spread",
+   "left": "skirt_spread",
+   "legs": "",
+   "gaze": "down",
+   "item": "gc_formal__halter_evening",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Enchantress (June Moone)",
+    "cut": "formal",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_formal__halter_evening",
+     "design": "cosplay.formal.halter_evening",
+     "ko": "플런지 홀터 가운",
+     "en": "a floor-length halter gown with a plunging neckline and a deeply open back",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "evening",
+      "item": "halter_evening"
+     }
+    }
+   },
+   "time": "lamplight",
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.any.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "턱 더 들고 어깨 돌림",
+    "en": "she lifts her chin even higher and turns one shoulder aside, her back held very straight",
+    "expr": "cold_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_quarry",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "od_sun_hoodie",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_mint",
+   "time": "dawn",
+   "turn": "right",
+   "ostyle": {
+    "material": "w_stitched_suede",
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "weather": "snow",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "frost_breath",
+   "wdet": true,
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "곧은 몸 · 우아한 턱",
+    "en": "she holds herself beautifully straight with her chin poised at a graceful angle, her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "velodrome",
+   "ofam": "active",
+   "item": "ac_cycling_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cycle_sprint_env",
+   "use": "",
+   "posture": "cycle_sprint",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "handle_both",
+   "left": "handle_both",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "situ": "knot",
+   "time": "day_indoor",
+   "turn": "left",
+   "ostyle": {
+    "fit": "cropped",
+    "layer": "waist_tied"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "haughty.face.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 비끼고 코 높이 · 입 꾹",
+    "en": "she turns her face slightly aside with her nose in the air, her lips pressed in a thin unimpressed line",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_lookback",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_treasure",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "pl_hammam_foam",
+   "time": "day_indoor",
+   "ostyle": {
+    "material": "matte_tech",
+    "wear": "cuffed",
+    "acc": "belt"
+   },
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a futuristic spa",
+    "layout": "on the lounging deck",
+    "details": [
+     "a heated lounger"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "lie",
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small carved ivory-white pendant shaped like a rib at chest height",
+    "A quiet private sleeper-train compartment at dusk, a lower berth beside the window and a folded travel blanket at the end of the mattress — She has removed her detachable opaque travel overskirt after settling into the berth, revealing her",
+    "A ferry landing with wet paving stones and a waist-high boarding gate; a long rolled fossil rubbing with drawings only, no letters or numbers, has sprung open across the paving — As the last ferry finishes boarding, the springy fossil",
+    "an underwater palace hall behind great glass arches — standing",
+    "her quiet room beside a large home aquarium of green water plants — carries a small carved ivory-white pendant shaped like a rib low at her side",
+    "an old stone chapel lit by candles — standing",
+    "an outdoor pool with lounge chairs and clear blue water — caught at the top of a joyful jump",
+    "a military camp tent or ready room in her element's kingdom — baits the hook of a fishing rod",
+    "the deck of a tall wooden sailing ship at sea — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a private karaoke room with spinning coloured lights — dropping into a curtain-call curtsy",
+    "a marble quarry of stepped white terraces — holds a small marble bust no bigger than a fist in both hands in front of her",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a futuristic spa of white curves and soft light — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "petals",
+    "ferry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small carved ivory-white pendant shaped like a rib at chest height",
+    "A quiet private sleeper-train compartment at dusk, a lower berth beside the window and a folded travel blanket at the end of the mattress — She has removed her detachable opaque travel overskirt after settling into the berth, revealing her",
+    "A ferry landing with wet paving stones and a waist-high boarding gate; a long rolled fossil rubbing with drawings only, no letters or numbers, has sprung open across the paving — As the last ferry finishes boarding, the springy fossil",
+    "an underwater palace hall behind great glass arches — standing",
+    "her quiet room beside a large home aquarium of green water plants — carries a small carved ivory-white pendant shaped like a rib low at her side",
+    "an old stone chapel lit by candles — standing",
+    "an outdoor pool with lounge chairs and clear blue water — caught at the top of a joyful jump",
+    "a military camp tent or ready room in her element's kingdom — baits the hook of a fishing rod",
+    "the deck of a tall wooden sailing ship at sea — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a private karaoke room with spinning coloured lights — dropping into a curtain-call curtsy",
+    "a marble quarry of stepped white terraces — holds a small marble bust no bigger than a fist in both hands in front of her",
+    "an indoor velodrome — racing a track bike low over the handlebar drops around the banked track",
+    "a futuristic spa of white curves and soft light — lying on her front"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "often": [
+    "petals",
+    "ferry"
+   ],
+   "temper": {
+    "base": "haughty",
+    "second": "elegant"
+   }
+  }
+ ]
+}
