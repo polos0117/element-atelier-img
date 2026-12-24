@@ -1,0 +1,458 @@
+{
+ "card": "ca-pearl",
+ "world": "steampunk",
+ "seed": 115883051,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:attack_on_titan/faithful · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9f9c9e67afaa/element-atelier-img",
+ "shadeRead": "/workspace/scratch/9f9c9e67afaa/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../9f9c9e67afaa/element-atelier-img/records",
+   "cuts": 9083
+  },
+  "cosplay": {
+   "rows": 778
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_sailor_stage_gown",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_ca_cast",
+   "time": "dusk",
+   "hair": "hairband",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an old stone chapel",
+    "layout": "under a rose window",
+    "details": [
+     "wooden pews"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "gentle.any.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 풀고 고개 기울임",
+    "en": "her shoulders are soft and dropped, her head leaning a little to one side, her whole posture open and warm",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_slouch_sweater_dress",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "gingham",
+   "event": "umbrella_flip",
+   "time": "overcast",
+   "turn": "",
+   "ostyle": {
+    "wear": "belted",
+    "layer": "apron",
+    "pattern": "floral"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "layout": "fed by a stream",
+    "details": [
+     "a carved spout"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "balance_both",
+   "left": "balance_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "gc_faithful",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "attack_on_titan",
+    "character": "Petra Ral",
+    "cut": "faithful",
+    "round": 1,
+    "source": "anime"
+   },
+   "situ": "wet",
+   "time": "lamplight",
+   "staging": "free",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "gentle",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "gentle.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 비켜 길 내줌 · 고개 기울임",
+    "en": "she has turned her shoulders aside to make room for others, her head tilted in welcome",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_dam",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "sw_print_tee",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "morning",
+   "turn": "right",
+   "ostyle": {
+    "material": "w_heathered_tweed",
+    "acc": "cap_backward"
+   },
+   "weather": "spring",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "the crest walkway of a hydroelectric dam",
+    "layout": "beside the spillway gates",
+    "details": [
+     "a wide reservoir below",
+     "a concrete ledge",
+     "lamp posts"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "gentle",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "tenacious.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "턱 꽉 · 어깨 버팀",
+    "en": "her jaw is set and her shoulders braced, holding her place in the crowd",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "ride_teacup",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wheel_side",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_bib_overall",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_overall_strap",
+   "time": "forenoon",
+   "turn": "",
+   "ostyle": {
+    "acc": "belt"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "gentle",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "gentle.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 기울이고 따뜻한 눈",
+    "en": "her head is tilted with a soft, warm look, her eyes gentle and her shoulders relaxed and rounded",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "v_sign",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gt_velvet_gown",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neutral",
+   "shade": "soft_grey",
+   "time": "day_indoor",
+   "ostyle": {
+    "layer": "shawl",
+    "acc": "hair_clip"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "moment": "confetti",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "details": [
+     "a trapeze",
+     "a rope ladder"
+    ]
+   },
+   "temper": {
+    "base": "gentle",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small carved ivory-white pendant shaped like a rib at chest height",
+    "A quiet private sleeper-train compartment at dusk, a lower berth beside the window and a folded travel blanket at the end of the mattress — She has removed her detachable opaque travel overskirt after settling into the berth, revealing her",
+    "A ferry landing with wet paving stones and a waist-high boarding gate; a long rolled fossil rubbing with drawings only, no letters or numbers, has sprung open across the paving — As the last ferry finishes boarding, the springy fossil",
+    "an underwater palace hall behind great glass arches — standing",
+    "her quiet room beside a large home aquarium of green water plants — carries a small carved ivory-white pendant shaped like a rib low at her side",
+    "an old stone chapel lit by candles — standing",
+    "an outdoor pool with lounge chairs and clear blue water — caught at the top of a joyful jump",
+    "a military camp tent or ready room in her element's kingdom — baits the hook of a fishing rod",
+    "an outdoor bath — chest-deep in the water",
+    "an esports arena — spinning on the spot mid-turn",
+    "the crest walkway of a hydroelectric dam — holds a single round pearl resting in a small open shell in both hands in front of her",
+    "a giant spinning teacup ride — seated on a chair",
+    "a circus tent ring under a striped canopy — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "petals",
+    "snag",
+    "ferry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small carved ivory-white pendant shaped like a rib at chest height",
+    "A quiet private sleeper-train compartment at dusk, a lower berth beside the window and a folded travel blanket at the end of the mattress — She has removed her detachable opaque travel overskirt after settling into the berth, revealing her",
+    "A ferry landing with wet paving stones and a waist-high boarding gate; a long rolled fossil rubbing with drawings only, no letters or numbers, has sprung open across the paving — As the last ferry finishes boarding, the springy fossil",
+    "an underwater palace hall behind great glass arches — standing",
+    "her quiet room beside a large home aquarium of green water plants — carries a small carved ivory-white pendant shaped like a rib low at her side",
+    "an old stone chapel lit by candles — standing",
+    "an outdoor pool with lounge chairs and clear blue water — caught at the top of a joyful jump",
+    "a military camp tent or ready room in her element's kingdom — baits the hook of a fishing rod",
+    "an outdoor bath — chest-deep in the water",
+    "an esports arena — spinning on the spot mid-turn",
+    "the crest walkway of a hydroelectric dam — holds a single round pearl resting in a small open shell in both hands in front of her",
+    "a giant spinning teacup ride — seated on a chair",
+    "a circus tent ring under a striped canopy — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "petals",
+    "snag",
+    "ferry"
+   ],
+   "temper": {
+    "base": "gentle",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
