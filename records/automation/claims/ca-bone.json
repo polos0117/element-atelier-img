@@ -56,7 +56,7 @@
   {
    "key": "ca-bone",
    "execution": "element-bone-9f9c9e67",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-24T11:46:49.372Z",
    "date_kst": "2026-12-24",
    "date_utc": "2026-12-24",
@@ -89,7 +89,7 @@
     "ca-bone_mecha_anime_25d_paint_f_casual7.webp",
     "ca-bone_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "stage": "awaiting_automatic_registration",
+   "stage": "complete",
    "world_candidates": {
     "fantasy": 6,
     "steampunk": 6,
@@ -109,7 +109,7 @@
      4875
     ]
    },
-   "note": "All 30 images generated and preserved. Mecha casual3 marked anatomy arm; no regeneration. Publishing records and selected images via normal fast-forward commits.",
+   "note": "Completed selected worlds 5/1/6 with 24 casual images and 3 own shots. Thumbnail and automatic registration success. Original images retained; mecha casual3 QA anatomy arm noted.",
    "updated_at": "2026-12-24T12:07:35.993Z",
    "selection": {
     "fantasy": 5,
@@ -147,7 +147,19 @@
      ],
      "action": "original retained with failed QA"
     }
-   ]
+   ],
+   "done_at": "2026-12-24T12:56:18.496Z",
+   "done_by": "element-bone-9f9c9e67",
+   "registration_commit": "a9fb30b50d6d95a245b40063d39b3979a5c3b7a0",
+   "verified": {
+    "world": 3,
+    "casual": 24,
+    "own": 3,
+    "total": 30,
+    "thumbnails": 30,
+    "missing": 0,
+    "registration": "success"
+   }
   }
  ]
 }
