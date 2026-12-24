@@ -89,7 +89,7 @@
     "ca-bone_mecha_anime_25d_paint_f_casual7.webp",
     "ca-bone_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "stage": "publishing_completed_images",
+   "stage": "awaiting_automatic_registration",
    "world_candidates": {
     "fantasy": 6,
     "steampunk": 6,
@@ -121,7 +121,33 @@
     "world": 3,
     "casual": 24,
     "own": 3
-   }
+   },
+   "image_commit": "5c991d6f93489decb93b4341750036f645051cf3",
+   "record_commit": "a214b20b082152c540e4bffa13466196e9a08516",
+   "thumbnail_run": 51588440007,
+   "registration_run": 51588679615,
+   "deliverables": [
+    {
+     "file_name": "ca-bone-complete-sheet.jpg",
+     "library_file_id": "libfile_fde3_f-af2fc023ec088191bb22fa0ef8afe8bf_98b1a6e2ce088191ba8bb0642c227ef6",
+     "version": 0
+    },
+    {
+     "file_name": "ca-bone-complete-originals.zip",
+     "library_file_id": "libfile_fde3_f-05a318ca392c819180a6f9d57ec9f974_98b1a6e2ce088191ba8bb0642c227ef6",
+     "version": 0
+    }
+   ],
+   "qa_issues": [
+    {
+     "world": "mecha",
+     "casual": 3,
+     "anatomy": [
+      "arm"
+     ],
+     "action": "original retained with failed QA"
+    }
+   ]
   }
  ]
 }
