@@ -1,0 +1,459 @@
+{
+ "card": "ca-bone",
+ "world": "fantasy",
+ "seed": 114264198,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:zenless_zone_zero/lingerie · situ:wet · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9065
+  },
+  "cosplay": {
+   "rows": 776
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_ringmaster_cape_layer",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "qt_cold_cup_cheek",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings"
+   },
+   "light": "side",
+   "placeParts": {
+    "core": "a futuristic spa",
+    "layout": "on the lounging deck",
+    "details": [
+     "a waterfall wall"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_gingham_pj",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_ca_cast",
+   "time": "dusk",
+   "weather": "snow",
+   "hair": "side_tail",
+   "turn": "",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "fit": "oversized",
+    "layer": "boyfriend_shirt",
+    "acc": "anklet"
+   },
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "an iron railing",
+     "floor cushions"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "escape_room",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "gc_lingerie__lg_halter_bralette",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "zenless_zone_zero",
+    "character": "Ben Bigger",
+    "cut": "lingerie",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_lingerie__lg_halter_bralette",
+     "design": "lingerie.lg_halter_bralette",
+     "ko": "홀터 브라렛 세트",
+     "en": "a lingerie set with a halter-neck lace bralette and matching high-leg briefs",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_halter_bralette"
+     }
+    }
+   },
+   "time": "day_indoor",
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "layered",
+   "spot": "left_third",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_quarry",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_camp_set",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "site_dust_stripe",
+   "time": "morning",
+   "weather": "fog",
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿 · 군더더기 없음",
+    "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "plane_stairs",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_hold_full",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "worm",
+   "right": "prop",
+   "left": "hip",
+   "legs": "contrapposto",
+   "gaze": "camera",
+   "item": "hw2_spider_gown",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "noon",
+   "hair": "tucked",
+   "staging": "free",
+   "turn": "right",
+   "weather": "summer",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "balloon_string",
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "down",
+   "item": "kinetic_layer",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wet",
+   "time": "dawn",
+   "ostyle": {
+    "material": "w_elven_silk",
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "turn": "front",
+   "weather": "spring",
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "petals_hair",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 눈 휘둥그레 · 어깨 튐",
+    "en": "for once her composure cracks: her eyes fly wide and her shoulders jerk up",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small wooden salt box in both hands in front of her",
+    "a salt-harbour signal school on a lighthouse balcony, a plain railing and an empty flag rack against the blue sea — she demonstrates a wide semaphore signal to adult trainees beyond the frame; to free her arm swing she has clipped the",
+    "a pedestrian lane winding between immense white salt storage silos beside a harbour, with a blue bench and a locked gate that she has just encountered for the second time — having followed nearly identical salt-white lanes in a circle, she",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side",
+    "a shopping mall atrium with a fountain and glass railings — holds a small wooden salt box up beside her face",
+    "a marble quarry of stepped white terraces — walking down the stairs one step at a time",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — chest-deep in the water",
+    "a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "an escape room dressed as an old study — kneeling on the ground",
+    "a marble quarry of stepped white terraces — standing",
+    "the boarding stairs of a small plane on a sunny airfield — holds a small carved ivory-white pendant shaped like a rib at chest height",
+    "the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "snag",
+    "petals"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a small wooden salt box in both hands in front of her",
+    "a salt-harbour signal school on a lighthouse balcony, a plain railing and an empty flag rack against the blue sea — she demonstrates a wide semaphore signal to adult trainees beyond the frame; to free her arm swing she has clipped the",
+    "a pedestrian lane winding between immense white salt storage silos beside a harbour, with a blue bench and a locked gate that she has just encountered for the second time — having followed nearly identical salt-white lanes in a circle, she",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her left side",
+    "a shopping mall atrium with a fountain and glass railings — holds a small wooden salt box up beside her face",
+    "a marble quarry of stepped white terraces — walking down the stairs one step at a time",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — chest-deep in the water",
+    "a futuristic spa of white curves and soft light — standing and leaning her upper body forward toward the camera from the hips",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "an escape room dressed as an old study — kneeling on the ground",
+    "a marble quarry of stepped white terraces — standing",
+    "the boarding stairs of a small plane on a sunny airfield — holds a small carved ivory-white pendant shaped like a rib at chest height",
+    "the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "snag",
+    "petals"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  }
+ ]
+}

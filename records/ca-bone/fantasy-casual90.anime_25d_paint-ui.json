@@ -1,0 +1,103 @@
+{
+ "atelier": "element",
+ "card": "ca-bone",
+ "tier": "lord",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "ca-bone_fantasy_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "nation",
+  "place": "nation_training",
+  "ofam": "everyday",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "clasp_both",
+  "left": "clasp_both",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "weather": "spring",
+  "time": "dawn",
+  "own": "fantasy",
+  "placeText": "a bright pilates studio of her element's kingdom — a wooden reformer, exercise balls, a mirror wall and pale morning light",
+  "depth": "flat",
+  "expr": "curious",
+  "preset": "clasp_low",
+  "prop": "",
+  "outfit": "a pilates teacher look fitted to her body — a strappy sports bra and short leggings",
+  "scene": "she is a pilates teacher standing tall with her hands clasped, showing how to line up the spine",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "caring"
+  },
+  "reaction": {
+   "id": "calm.any.1",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": false,
+   "ko": "등 곧게 · 어깨 수평",
+   "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+   "expr": "serious"
+  },
+  "wcol": true
+ },
+ "file": "ca-bone_fantasy_anime_25d_paint_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Bone, of the Calcium Nation — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a bright pilates studio of her element's kingdom — a wooden reformer, exercise balls, a mirror wall and pale morning light\nWeather / season: spring — blossom petals drifting outside.\nTime of day: dawn — the first pale light, cool and quiet, the sky just turning; a pale lilac sky, mist low on the ground.\nOutfit: a pilates teacher look fitted to her body — a strappy sports bra and short leggings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit takes the same colour combination as her outfit in the attached image — its base colour as the outfit's main colour, its other colours on the secondary pieces and its accent only as small accents. It stays an everyday outfit in those colours, not the costume.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly; camera slightly below, looking up at her; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: her fingers loosely interlaced low in front of her waist, elbows relaxed.\nREACTION: she keeps her back straight and her shoulders loose and level, her head held level and unhurried. Her face shape and features stay exactly as in the attached image.\nScene note: she is a pilates teacher standing tall with her hands clasped, showing how to line up the spine\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — calcium: the element living things build their bodies with — bone and teeth, seashells and pearls with a pink-and-silver nacre sheen; limestone cliffs laid down by countless shells, white marble statues, chalk, stalactites dripping for ten thousand years; pale, strong and patient — always shows in one small detail: a motif, print or trim on the outfit, or one small accessory.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-24",
+ "refDesign": "gpt_free",
+ "record": "records/ca-bone/fantasy-casual90.anime_25d_paint-ui.json",
+ "own": {
+  "job_ko": "필라테스 강사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "480a12db06a0d21df020b8de1e2e6f0274c9c9812f4a33363fa51c5d30579c0f",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "4eb525506873be378595ecc4d0fd08540ac573b8764ee28ca9431f84be13c1b9",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same woman — the personification of Bone, of the Calcium Nation — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a bright pilates studio of her element's kingdom — a wooden reformer, exercise balls, a mirror wall and pale morning light\nWeather / season: spring — blossom petals drifting outside.\nTime of day: dawn — the first pale light, cool and quiet, the sky just turning; a pale lilac sky, mist low on the ground.\nOutfit: a pilates teacher look fitted to her body — a strappy sports bra and short leggings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nWorld colours: this everyday outfit takes the same colour combination as her outfit in the attached image — its base colour as the outfit's main colour, its other colours on the secondary pieces and its accent only as small accents. It stays an everyday outfit in those colours, not the costume.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly; camera slightly below, looking up at her; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nBOTH HANDS: her fingers loosely interlaced low in front of her waist, elbows relaxed.\nREACTION: she keeps her back straight and her shoulders loose and level, her head held level and unhurried. Her face shape and features stay exactly as in the attached image.\nScene note: she is a pilates teacher standing tall with her hands clasped, showing how to line up the spine\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia; her hair is styled for the everyday outfit, with at most one small accessory.\n\nHer element — calcium: the element living things build their bodies with — bone and teeth, seashells and pearls with a pink-and-silver nacre sheen; limestone cliffs laid down by countless shells, white marble statues, chalk, stalactites dripping for ten thousand years; pale, strong and patient — always shows in one small detail: a motif, print or trim on the outfit, or one small accessory.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "note": "Original preserved without regeneration.",
+  "own": {
+   "level": "bold",
+   "tries": 1,
+   "blocked": []
+  }
+ },
+ "execution": "element-bone-9f9c9e67",
+ "imported": "2026-12-24",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "4eb525506873be378595ecc4d0fd08540ac573b8764ee28ca9431f84be13c1b9",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "필라테스 기구 앞에서 두 손을 낮게 모은 정사각 구도. 손 연결 정상. 세계컷의 귀걸이와 머리 장식 일부가 남음.",
+   "수신 이미지의 화면비를 계획과 대조함. 한 명의 성인 여성이 주인공이며 읽히는 워터마크는 보이지 않음."
+  ],
+  "cause": "모델의 시각적 표현이 계획 일부와 다름; 받은 이미지 유지."
+ },
+ "acceptance": "user authorized completion and normal main push; visual deviations logged without regeneration"
+}

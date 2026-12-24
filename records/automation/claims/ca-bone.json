@@ -89,7 +89,7 @@
     "ca-bone_mecha_anime_25d_paint_f_casual7.webp",
     "ca-bone_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "publishing_completed_images",
    "world_candidates": {
     "fantasy": 6,
     "steampunk": 6,
@@ -109,8 +109,19 @@
      4875
     ]
    },
-   "note": "18 original 1024x1536 PNG candidates, generated prompts and QA preserved in checkpoint. No regeneration. Await fantasy/steampunk/mecha choices; selected images and casuals will be committed after selection.",
-   "updated_at": "2026-12-24T12:07:35.993Z"
+   "note": "All 30 images generated and preserved. Mecha casual3 marked anatomy arm; no regeneration. Publishing records and selected images via normal fast-forward commits.",
+   "updated_at": "2026-12-24T12:07:35.993Z",
+   "selection": {
+    "fantasy": 5,
+    "steampunk": 1,
+    "mecha": 6
+   },
+   "selection_source": "user: 5 1 6",
+   "generated": {
+    "world": 3,
+    "casual": 24,
+    "own": 3
+   }
   }
  ]
 }
