@@ -51,7 +51,7 @@
   {
    "key": "ca-pearl",
    "execution": "pearl-4e758f37",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-24T12:17:23.541874+00:00",
    "date_kst": "2026-12-24",
    "date_utc": "2026-12-24",
@@ -84,7 +84,7 @@
     "ca-pearl_mecha_anime_25d_paint_f_casual7.webp",
     "ca-pearl_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "stage": "awaiting_registration",
+   "stage": "complete",
    "candidate_count": 18,
    "checkpoint": {
     "library_file_id": "libfile_fde3_f-533360344fcc8191b15c97fc5f19e45a_98b1a6e2ce088191ba8bb0642c227ef6",
@@ -95,13 +95,20 @@
     "name": "ca-pearl-world-sheet.png"
    },
    "workspace": "/workspace/scratch/4e758f3730c4",
-   "note": "Selected 1/5/1 world images and all 27 casual/own images generated, reviewed and prepared; awaiting automatic registration.",
+   "note": "All 30 selected world/casual/own images registered. Thumbnail and registration workflows succeeded. No regeneration.",
    "selection": {
     "fantasy": 1,
     "steampunk": 5,
     "mecha": 1
    },
-   "generated_count": 30
+   "generated_count": 30,
+   "done_at": "2026-12-24T13:15:56.500910+00:00",
+   "done_by": "pearl-4e758f37",
+   "registration_commit": "836093e748d19cf821f8934e52f81d13c2199149",
+   "complete_files": {
+    "sheet": "libfile_fde3_f-f345c16f65e88191b7a9af2457e01635_98b1a6e2ce088191ba8bb0642c227ef6",
+    "originals": "libfile_fde3_f-294c7e60fc88819190bcd25cba97d43a_98b1a6e2ce088191ba8bb0642c227ef6"
+   }
   }
  ]
 }
