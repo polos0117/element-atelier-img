@@ -1,0 +1,470 @@
+{
+ "card": "ca-pearl-conch",
+ "world": "steampunk",
+ "seed": 1225013,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:bayonetta_cast/sporty · situ:wind · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 4570
+  },
+  "cosplay": {
+   "rows": 514
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "tilt",
+   "camera": "top",
+   "right": "chin_both",
+   "left": "chin_both",
+   "legs": "feet_up",
+   "gaze": "screen_right",
+   "item": "sw_one_sleeve_surf",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "noon",
+   "ostyle": {
+    "material": "textured_swim",
+    "fit": "high_waist"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "layered",
+   "spot": "low_small",
+   "placeParts": {
+    "core": "a retro-futurist home",
+    "layout": "by the porthole window",
+    "details": [
+     "a curved sofa"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "timid.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 솟고 턱 묻음",
+    "en": "her shoulders have crept up toward her ears and her chin is tucked, making herself small among the crowd",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_forest",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "glamping_knit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "metallic",
+   "shade": "gunmetal",
+   "event": "el_ca_cave",
+   "time": "dusk",
+   "turn": "",
+   "ostyle": {
+    "acc": "anklet",
+    "pattern": "lace"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a forest in her element's kingdom",
+    "details": [
+     "a lichen-covered boulder"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "festival_booth",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ladder_look_waist",
+   "use": "",
+   "posture": "ladder_climb",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sporty__sprint_kit",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "bayonetta_cast",
+    "character": "Rosa",
+    "cut": "sporty",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_sporty__sprint_kit",
+     "design": "active.sprint_kit",
+     "ko": "육상 차림",
+     "en": "a sprint crop top and briefs",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sprint_kit"
+     }
+    }
+   },
+   "event": "goldfish_scoop",
+   "time": "neon",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "sports_court",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "edge_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_leopard_fur_coat",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wind",
+   "time": "morning",
+   "turn": "front",
+   "ostyle": {
+    "wear": "belted",
+    "fit": "tailored",
+    "acc": "sunglasses"
+   },
+   "weather": "autumn",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "leaf_hair",
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "curious.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "허리 숙여 목 빼고 봄",
+    "en": "she cranes forward from the waist to see past the people in front of her, her neck stretched out",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_quarry",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "sc_cyber_y2k",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "ostyle": {
+    "acc": "cap_backward"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "spring",
+   "light": "side",
+   "depth": "flat",
+   "moment": "petals_hair",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "curious.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "멈칫 · 고개 내밀고 손가락질",
+    "en": "she has frozen to stare at something new, her head pushed forward and her right hand pointing straight at it",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "step_lookback",
+   "use": "",
+   "posture": "step_up",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "arabian_nights",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "dance_pull",
+   "time": "lamplight",
+   "hair": "side_tail",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "layout": "beside the low rim",
+    "details": [
+     "a padded curb"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "curious.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "상체 쭉 내밀어 구경",
+    "en": "she leans her upper body far out over the edge for a better look, her neck craned",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a triple-strand pearl necklace",
+    "A quiet rooftop saltwater pool with a dry tiled step, a broad warm stone bench and a small folded towel under the late afternoon sky — She has stepped from the pool onto the dry step and is lifting the small detachable mesh overskirt of",
+    "A modern seaside hotel corridor whose identical round silver door handles and pale curved walls repeat like a string of pearls, one open linen-closet door beside her and a distant adult porter pointing toward the actual lift — She has",
+    "a hotel suite balcony high above the city at night — seated on a chair",
+    "an ice palace hall of carved crystal pillars — carries a triple-strand pearl necklace",
+    "a pharmacy dispensing room with a long wooden counter — kneeling on one knee",
+    "an escape room dressed as an old study — standing close to a high shelf or line",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her front",
+    "a forest path in her element's kingdom — standing",
+    "a university festival lane of booths under bunting and paper lanterns — standing two rungs up a short step ladder set against the high shelves",
+    "an outdoor court for tennis or basketball — holds a large spiral conch shell",
+    "a marble quarry of stepped white terraces — standing and leaning her upper body forward toward the camera from the hips",
+    "a circus tent ring under a striped canopy — standing with one foot up on a step"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "race"
+   ],
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a triple-strand pearl necklace",
+    "A quiet rooftop saltwater pool with a dry tiled step, a broad warm stone bench and a small folded towel under the late afternoon sky — She has stepped from the pool onto the dry step and is lifting the small detachable mesh overskirt of",
+    "A modern seaside hotel corridor whose identical round silver door handles and pale curved walls repeat like a string of pearls, one open linen-closet door beside her and a distant adult porter pointing toward the actual lift — She has",
+    "a hotel suite balcony high above the city at night — seated on a chair",
+    "an ice palace hall of carved crystal pillars — carries a triple-strand pearl necklace",
+    "a pharmacy dispensing room with a long wooden counter — kneeling on one knee",
+    "an escape room dressed as an old study — standing close to a high shelf or line",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her front",
+    "a forest path in her element's kingdom — standing",
+    "a university festival lane of booths under bunting and paper lanterns — standing two rungs up a short step ladder set against the high shelves",
+    "an outdoor court for tennis or basketball — holds a large spiral conch shell",
+    "a marble quarry of stepped white terraces — standing and leaning her upper body forward toward the camera from the hips",
+    "a circus tent ring under a striped canopy — standing with one foot up on a step"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "prank",
+   "often": [
+    "catch",
+    "race"
+   ],
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   }
+  }
+ ]
+}

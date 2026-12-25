@@ -1,0 +1,473 @@
+{
+ "card": "ca-pearl-conch",
+ "world": "fantasy",
+ "seed": 1225012,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:marvel_endgame/latex · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 4570
+  },
+  "cosplay": {
+   "rows": 514
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sculpture_park",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_lie_full",
+   "use": "",
+   "posture": "bench_lie",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "with_body",
+   "camera": "top",
+   "right": "behind_head",
+   "left": "chest_hand",
+   "legs": "",
+   "gaze": "up",
+   "item": "sw_couture_crystal",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "noon",
+   "hair": "half_up",
+   "ostyle": {
+    "material": "textured_swim",
+    "fit": "high_waist",
+    "layer": "sheer_shirt",
+    "acc": "straw_hat"
+   },
+   "staging": "free",
+   "turn": "front",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "right_third",
+   "moment": "grass_skirt",
+   "wcol": true,
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "curious.gap",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 몸 젖히고 손바닥으로 막음",
+    "en": "for once she wants nothing to do with it: she leans back hard with her left hand held up flat between herself and it",
+    "expr": "unimpressed"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "bralette_cardigan",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_obj_conch_listen",
+   "time": "golden",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "a sun lounger",
+     "a weather vane"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "timid.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "눈 크게 · 어깨 솟음",
+    "en": "her eyes are wide and her shoulders have crept up to her ears, bracing for whatever comes next",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_latex__zip_catsuit",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Misty Knight",
+    "cut": "latex",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_latex__zip_catsuit",
+     "design": "cosplay.latex.zip_catsuit",
+     "ko": "지퍼 라텍스 캣수트",
+     "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   },
+   "event": "snowball_ambush",
+   "time": "night",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "near the wings",
+    "details": [
+     "a silver ladder"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_saltpan",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pout_kiss_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "out",
+   "left": "out",
+   "legs": "",
+   "item": "sc_mod",
+   "expr": "pout_kiss",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "vivid",
+   "shade": "tangerine",
+   "time": "morning",
+   "hair": "side_tail",
+   "ostyle": {
+    "layer": "cropped_jacket",
+    "acc": "hair_ribbon",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "snow",
+   "light": "back",
+   "moment": "snow_lashes",
+   "placeParts": {
+    "core": "a wide salt pan at low tide",
+    "layout": "by a wooden sluice",
+    "details": [
+     "shallow brine mirroring the sky",
+     "a plank walkway"
+    ]
+   },
+   "wdet": true,
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_laundromat",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "aviatrix",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "wear_explore_compass",
+   "time": "lamplight",
+   "weather": "night_snow",
+   "hair": "down",
+   "turn": "",
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "curious.gap.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 관심 없음",
+    "en": "for once she could not care less, her eyes half-lidded and her head turned away",
+    "expr": "bored"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ballroom",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_lookback",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
+   "gaze": "camera",
+   "item": "hw_pumpkin",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "strap",
+   "time": "day_indoor",
+   "hair": "one_side",
+   "ostyle": {
+    "placement": "piping"
+   },
+   "light": "top",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a masquerade ballroom",
+    "details": [
+     "marble balustrades",
+     "candelabra"
+    ]
+   },
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   },
+   "reaction": {
+    "id": "curious.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 옆으로 꺾고 렌즈 관찰",
+    "en": "she has tilted her head almost sideways to study the lens, her brows raised and her eyes bright",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a triple-strand pearl necklace",
+    "A quiet rooftop saltwater pool with a dry tiled step, a broad warm stone bench and a small folded towel under the late afternoon sky — She has stepped from the pool onto the dry step and is lifting the small detachable mesh overskirt of",
+    "A modern seaside hotel corridor whose identical round silver door handles and pale curved walls repeat like a string of pearls, one open linen-closet door beside her and a distant adult porter pointing toward the actual lift — She has",
+    "a hotel suite balcony high above the city at night — seated on a chair",
+    "an ice palace hall of carved crystal pillars — carries a triple-strand pearl necklace",
+    "a pharmacy dispensing room with a long wooden counter — kneeling on one knee",
+    "an escape room dressed as an old study — standing close to a high shelf or line",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "an open-air sculpture park — lying on her back along an outdoor bench",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "a wide salt pan at low tide — standing",
+    "a coin laundromat late at night — raises a camera to her eye to take a photo",
+    "a chandelier ballroom at a masquerade — carries a large spiral conch shell"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "race"
+   ],
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a triple-strand pearl necklace",
+    "A quiet rooftop saltwater pool with a dry tiled step, a broad warm stone bench and a small folded towel under the late afternoon sky — She has stepped from the pool onto the dry step and is lifting the small detachable mesh overskirt of",
+    "A modern seaside hotel corridor whose identical round silver door handles and pale curved walls repeat like a string of pearls, one open linen-closet door beside her and a distant adult porter pointing toward the actual lift — She has",
+    "a hotel suite balcony high above the city at night — seated on a chair",
+    "an ice palace hall of carved crystal pillars — carries a triple-strand pearl necklace",
+    "a pharmacy dispensing room with a long wooden counter — kneeling on one knee",
+    "an escape room dressed as an old study — standing close to a high shelf or line",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "an open-air sculpture park — lying on her back along an outdoor bench",
+    "a stage under a painted night sky of crystal stars — sitting on the ground",
+    "a wide salt pan at low tide — standing",
+    "a coin laundromat late at night — raises a camera to her eye to take a photo",
+    "a chandelier ballroom at a masquerade — carries a large spiral conch shell"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "often": [
+    "catch",
+    "race"
+   ],
+   "temper": {
+    "base": "curious",
+    "second": "timid"
+   }
+  }
+ ]
+}
