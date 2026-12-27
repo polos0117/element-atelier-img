@@ -1,0 +1,472 @@
+{
+ "card": "ca-bone-whistle",
+ "world": "steampunk",
+ "seed": 342647397,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:cyberpunk_edgerunners/cutout_dress · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a8e076051097/element-atelier-img",
+ "shadeRead": "/workspace/scratch/a8e076051097/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "usage": {
+   "dir": "../a8e076051097/element-atelier-img/records",
+   "cuts": 9218
+  },
+  "cosplay": {
+   "rows": 793
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_strappy_cage",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "qt_snowflake_lashes",
+   "time": "dawn",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "hair_clip"
+   },
+   "light": "back",
+   "depth": "flat",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cable_lounge",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_red",
+   "denier": "d60",
+   "event": "laundry_rush",
+   "time": "overcast",
+   "turn": "",
+   "ostyle": {
+    "acc": "anklet",
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "a sun lounger",
+     "drying laundry"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_window",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "gc_cutout_dress__club_cutout",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "cyberpunk_edgerunners",
+    "character": "Falco",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   },
+   "situ": "strap",
+   "time": "golden",
+   "staging": "free",
+   "weather": "summer",
+   "light": "top",
+   "depth": "layered",
+   "spot": "left_third",
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 턱 밑 손 · 애교",
+    "en": "she tilts her head right over with her right hand curled under her chin, giving the crowd a coaxing smile",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_saltpan",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_cheek_high",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "cheek",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "down",
+   "item": "festival_chain",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "night",
+   "ostyle": {
+    "fit": "tailored",
+    "layer": "cropped_jacket",
+    "placement": "top_only"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "rain_shoulders",
+   "placeParts": {
+    "core": "a wide salt pan at low tide",
+    "layout": "on a raised dyke path",
+    "details": [
+     "glittering white mounds",
+     "a wheelbarrow",
+     "a timber kerb"
+    ]
+   },
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "고개 갸웃 · 보조개 · 어깨 으쓱",
+    "en": "she tilts her head right over with a pinched dimple of a smile, her shoulders scrunched up cutely",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "blossom_lane",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_bow_blouse",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "event": "el_ca_statue",
+   "time": "neon",
+   "ostyle": {
+    "material": "tweed",
+    "wear": "sleeves_up"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "shy.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙이고 시치미 · 들킬까 조마조마",
+    "en": "she has ducked her head with her shoulders drawn up, clearly in on it and trying hard not to give herself away",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "half_kneel_both",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_glitter_bodysuit",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "noon",
+   "hair": "down",
+   "turn": "right",
+   "ostyle": {
+    "layer": "shoulders_draped",
+    "acc": "hair_ribbon"
+   },
+   "weather": "snow",
+   "light": "back",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "heels_kicked",
+   "placeParts": {
+    "core": "a misty enchanted garden",
+    "layout": "in a fern hollow",
+    "details": [
+     "a crumbling wall"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a dinosaur fossil in split stone",
+    "a shaded lakeshore picnic ledge beside a bathing cove, with a portable dessert tray on a low stone, clear lake water and a tied bathing boat in the background — the shell-shaped jelly dessert she has just unmoulded has slumped into a broad",
+    "an almost empty vintage tram carriage at a countryside terminus, with worn green seats, a broad window showing chalk hills and a small travel bag on the floor — she is idly making the dinosaur in a small wordless flipbook run again and",
+    "overgrown jungle temple ruins — carries a dinosaur fossil in split stone",
+    "an indoor ice rink — standing",
+    "a wide salt pan at low tide — standing and leaning her upper body forward toward the camera from the hips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — shakes a tambourine high above her head",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a sunlit white marble temple — standing",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "a themed concept café of pastel booths — standing",
+    "a wide salt pan at low tide — perched on a ledge or edge",
+    "a long riverside lane under arching cherry blossom trees — standing",
+    "a misty enchanted garden of moss — holds an ancient bone whistle"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "often": [
+    "catch"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a dinosaur fossil in split stone",
+    "a shaded lakeshore picnic ledge beside a bathing cove, with a portable dessert tray on a low stone, clear lake water and a tied bathing boat in the background — the shell-shaped jelly dessert she has just unmoulded has slumped into a broad",
+    "an almost empty vintage tram carriage at a countryside terminus, with worn green seats, a broad window showing chalk hills and a small travel bag on the floor — she is idly making the dinosaur in a small wordless flipbook run again and",
+    "overgrown jungle temple ruins — carries a dinosaur fossil in split stone",
+    "an indoor ice rink — standing",
+    "a wide salt pan at low tide — standing and leaning her upper body forward toward the camera from the hips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — shakes a tambourine high above her head",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a sunlit white marble temple — standing",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "a themed concept café of pastel booths — standing",
+    "a wide salt pan at low tide — perched on a ledge or edge",
+    "a long riverside lane under arching cherry blossom trees — standing",
+    "a misty enchanted garden of moss — holds an ancient bone whistle"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   }
+  }
+ ]
+}

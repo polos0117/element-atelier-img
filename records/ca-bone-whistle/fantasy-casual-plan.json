@@ -1,0 +1,449 @@
+{
+ "card": "ca-bone-whistle",
+ "world": "fantasy",
+ "seed": 342647396,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:wuthering_waves/slit_gown · situ:sheer_light · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/a8e076051097/element-atelier-img",
+ "shadeRead": "/workspace/scratch/a8e076051097/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0
+  },
+  "usage": {
+   "dir": "../a8e076051097/element-atelier-img/records",
+   "cuts": 9218
+  },
+  "cosplay": {
+   "rows": 793
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sculpture_park",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_env_side",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_shirtdress",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_obj_whistle_dogs",
+   "time": "noon",
+   "hair": "tucked",
+   "turn": "",
+   "ostyle": {
+    "acc": "anklet"
+   },
+   "light": "back",
+   "depth": "layered",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ba_waffle_robe",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "overcast",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "autumn",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "water_trail",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "floating petals",
+     "a wooden partition"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_slit_gown__high_slit_gown",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "wuthering_waves",
+    "character": "Phoebe",
+    "cut": "slit_gown",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_slit_gown__high_slit_gown",
+     "design": "evening.high_slit_gown",
+     "ko": "하이슬릿 가운",
+     "en": "a long gown with a high leg slit",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "high_slit_gown"
+     }
+    }
+   },
+   "event": "spotlight_caught",
+   "time": "night",
+   "turn": "",
+   "light": "side",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a silver ladder"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "shy.ev.festive",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "가장자리에서 고개만 까딱",
+    "en": "she hangs back at the very edge of it, her shoulders drawn in and her head bobbing small and quick to the rhythm",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "plane_stairs",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback_full",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "pt_cutout_mini",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "camel_burgundy",
+   "event": "heel_stuck",
+   "time": "morning",
+   "weather": "fog",
+   "hair": "hat",
+   "ostyle": {
+    "material": "vinyl",
+    "acc": "sunglasses",
+    "pattern": "lace"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "멋쩍은 보조개 웃음",
+    "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_quarry",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_both",
+   "use": "note_tear",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "st_asym_half_skirt",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "jewel",
+   "shade": "amethyst",
+   "situ": "sheer_light",
+   "kind": "both",
+   "time": "dawn",
+   "hair": "one_side",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "pattern": "plain"
+   },
+   "weather": "spring",
+   "depth": "flat",
+   "spot": "left_third",
+   "moment": "petals_hair",
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "rs_short_kaftan",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "time": "forenoon",
+   "ostyle": {
+    "material": "sheer_layer"
+   },
+   "weather": "summer",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a dinosaur fossil in split stone",
+    "a shaded lakeshore picnic ledge beside a bathing cove, with a portable dessert tray on a low stone, clear lake water and a tied bathing boat in the background — the shell-shaped jelly dessert she has just unmoulded has slumped into a broad",
+    "an almost empty vintage tram carriage at a countryside terminus, with worn green seats, a broad window showing chalk hills and a small travel bag on the floor — she is idly making the dinosaur in a small wordless flipbook run again and",
+    "overgrown jungle temple ruins — carries a dinosaur fossil in split stone",
+    "an indoor ice rink — standing",
+    "a wide salt pan at low tide — standing and leaning her upper body forward toward the camera from the hips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — shakes a tambourine high above her head",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "an open-air sculpture park — perched on a ledge or edge",
+    "an outdoor bath — standing with her back gently arched and her weight shifted onto one hip",
+    "a stage under a painted night sky of crystal stars — standing",
+    "the boarding stairs of a small plane on a sunny airfield — standing with her back gently arched and her weight shifted onto one hip",
+    "a marble quarry of stepped white terraces — tears a finished page out of a notebook",
+    "the deck of a tall wooden sailing ship at sea — carries an ancient bone whistle"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a dinosaur fossil in split stone",
+    "a shaded lakeshore picnic ledge beside a bathing cove, with a portable dessert tray on a low stone, clear lake water and a tied bathing boat in the background — the shell-shaped jelly dessert she has just unmoulded has slumped into a broad",
+    "an almost empty vintage tram carriage at a countryside terminus, with worn green seats, a broad window showing chalk hills and a small travel bag on the floor — she is idly making the dinosaur in a small wordless flipbook run again and",
+    "overgrown jungle temple ruins — carries a dinosaur fossil in split stone",
+    "an indoor ice rink — standing",
+    "a wide salt pan at low tide — standing and leaning her upper body forward toward the camera from the hips",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — shakes a tambourine high above her head",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "an open-air sculpture park — perched on a ledge or edge",
+    "an outdoor bath — standing with her back gently arched and her weight shifted onto one hip",
+    "a stage under a painted night sky of crystal stars — standing",
+    "the boarding stairs of a small plane on a sunny airfield — standing with her back gently arched and her weight shifted onto one hip",
+    "a marble quarry of stepped white terraces — tears a finished page out of a notebook",
+    "the deck of a tall wooden sailing ship at sea — carries an ancient bone whistle"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "often": [
+    "catch"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "charming"
+   }
+  }
+ ]
+}
