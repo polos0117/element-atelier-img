@@ -1,0 +1,467 @@
+{
+ "card": "ca-marble-column",
+ "world": "mecha",
+ "seed": 3374424,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:fate_grand_order/crop_set · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 4633
+  },
+  "cosplay": {
+   "rows": 515
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "chemise_silk",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "dance_pull",
+   "time": "day_indoor",
+   "hair": "tied",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "layout": "by the curtain",
+    "details": [
+     "a spotlight beam"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sleep_shirt",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "secret_letter",
+   "time": "morning",
+   "hair": "one_side",
+   "turn": "",
+   "ostyle": {
+    "material": "crinkle_silk",
+    "layer": "cardigan"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "by the parapet",
+    "details": [
+     "an iron railing"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "top",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_crop_set__halter_shorts",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "Queen Medb",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_crop_set__halter_shorts",
+     "design": "everyday.halter_shorts",
+     "ko": "홀터 탑 + 짧은 반바지",
+     "en": "a halter top and short shorts",
+     "features": [
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "halter_shorts"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "golden",
+   "weather": "spring",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_low",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sundress_backless",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gate_squeeze",
+   "time": "night",
+   "turn": "",
+   "ostyle": {
+    "material": "sheer_layer",
+    "layer": "sheer_shirt"
+   },
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an old stone chapel",
+    "layout": "under a rose window",
+    "details": [
+     "an arched doorway"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_diner",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "side_chair_read",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "at_prop",
+   "item": "of_shirt_trousers",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_pink",
+   "time": "lamplight",
+   "turn": "left",
+   "ostyle": {
+    "material": "linen",
+    "wear": "collar_open",
+    "acc": "fedora",
+    "pattern": "houndstooth"
+   },
+   "weather": "rain",
+   "light": "top",
+   "depth": "layered",
+   "spot": "left_third",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_pharmacy",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "huipil_modern",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "jewel",
+   "shade": "amethyst",
+   "event": "el_ca_milk",
+   "time": "dusk",
+   "ostyle": {
+    "placement": "piping"
+   },
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — carries an ancient bone whistle",
+    "a private bright sunroom on a passenger ferry at dawn, a woven hammock and a large porthole facing the pale sea — she is stepping out of the hammock to drink morning tea; the loose side hem of her lingerie-inspired lounging tunic is",
+    "a retro bowling alley at a friendly adults-only club final, polished wooden lane, ten ivory pins and warm round lamps — her last ball has made a strike: the ten ivory pins are visibly tumbling at the end of her lane while she makes a small",
+    "a misty enchanted garden of moss — holds an ancient bone whistle",
+    "a long riverside lane under arching cherry blossom trees — standing",
+    "a wide salt pan at low tide — perched on a ledge or edge",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a circus tent ring under a striped canopy — lying on her front",
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "an amusement-park parade street lined with spectators — seated sideways on a stool or bench",
+    "an old stone chapel lit by candles — standing and leaning her upper body forward toward the camera from the hips",
+    "a retro American diner — holds a fluted marble column",
+    "a pharmacy dispensing room with a long wooden counter — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — carries an ancient bone whistle",
+    "a private bright sunroom on a passenger ferry at dawn, a woven hammock and a large porthole facing the pale sea — she is stepping out of the hammock to drink morning tea; the loose side hem of her lingerie-inspired lounging tunic is",
+    "a retro bowling alley at a friendly adults-only club final, polished wooden lane, ten ivory pins and warm round lamps — her last ball has made a strike: the ten ivory pins are visibly tumbling at the end of her lane while she makes a small",
+    "a misty enchanted garden of moss — holds an ancient bone whistle",
+    "a long riverside lane under arching cherry blossom trees — standing",
+    "a wide salt pan at low tide — perched on a ledge or edge",
+    "a themed concept café of pastel booths — standing",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a circus tent ring under a striped canopy — lying on her front",
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "an amusement-park parade street lined with spectators — seated sideways on a stool or bench",
+    "an old stone chapel lit by candles — standing and leaning her upper body forward toward the camera from the hips",
+    "a retro American diner — holds a fluted marble column",
+    "a pharmacy dispensing room with a long wooden counter — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "often": [
+    "catch"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "caring"
+   }
+  }
+ ]
+}
