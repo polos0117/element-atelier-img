@@ -1,0 +1,470 @@
+{
+ "card": "ca-marble-chalk",
+ "world": "steampunk",
+ "seed": 462442369,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:marvel_endgame/crop_set · situ:ride_wind · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9281
+  },
+  "cosplay": {
+   "rows": 806
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_retro_home",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_florist_apron_cape_layer",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "deep",
+   "shade": "midnight_navy",
+   "event": "el_ca_milk",
+   "time": "dawn",
+   "weather": "fog",
+   "turn": "",
+   "ostyle": {
+    "placement": "contrast_trim"
+   },
+   "light": "top",
+   "depth": "layered",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a retro-futurist home",
+    "layout": "by the porthole window",
+    "details": [
+     "a curved sofa",
+     "a tulip table"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_hammam_set",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gust_snatch",
+   "time": "dusk",
+   "ostyle": {
+    "wear": "wrap_side"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "floating petals",
+     "a wooden partition"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "gyaru_peace",
+   "left": "out",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_crop_set__crop_wrap_skirt",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Lady Sif",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_crop_set__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    }
+   },
+   "situ": "ride_wind",
+   "time": "neon",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "flat",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "clumsy.camera.1",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "브이 하다 팔꿈치로 컵 툭",
+    "en": "her right hand makes a V sign, two fingers clearly up, while her other elbow knocks over the cup beside her",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_darkroom",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "squat_eye",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "top",
+   "right": "cheek",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "screen_left",
+   "item": "ww_chore_jacket",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "hair": "one_side",
+   "ostyle": {
+    "material": "linen",
+    "wear": "collar_open"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a photographic darkroom under red safelight",
+    "layout": "near the light-tight door",
+    "details": [
+     "a wet bench",
+     "brown chemical bottles",
+     "shelves of paper boxes"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": {
+    "id": "clumsy.stranger.1",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "돌다가 손에서 미끄러짐",
+    "en": "something small is slipping out of her left hand as she turns, her eyes going wide",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "plane_window",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "table_lean_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "ad_desert",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "turn": "left",
+   "ostyle": {
+    "wear": "cuffed",
+    "acc": "baseball_cap"
+   },
+   "weather": "spring",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "left_third",
+   "moment": "flour_cheek",
+   "wcol": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "mod_mini",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "mono",
+   "shade": "charcoal",
+   "event": "blackout_candle",
+   "time": "lamplight",
+   "hair": "side_tail",
+   "turn": "",
+   "ostyle": {
+    "acc": "silk_scarf",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a marble chess queen",
+    "a private glass-roofed breakfast conservatory, a wicker chair and a retractable slatted footrest surrounded by morning plants — she has extended the chair footrest to settle in with breakfast, but its slats have caught the loose satin",
+    "a sunlit home kitchen beside an open window, with a steaming bamboo tray and a simple pale stone countertop — her handmade shell-shaped dumplings have stuck together in a single absurd chain; as she lifts one with her right-hand",
+    "the crest walkway of a hydroelectric dam — standing at a waist-high railing or sill",
+    "a ryokan guest room — holds a marble chess queen",
+    "a Roman marble bath hall — standing",
+    "an esports arena — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her front",
+    "an outdoor bath — standing with her back gently arched and her weight shifted onto one hip",
+    "the plaza at the foot of a roller coaster — standing",
+    "a photographic darkroom under red safelight — crouching down low",
+    "a window seat in an airplane cabin above the clouds — holds a white stick of blackboard chalk",
+    "a Roman marble bath hall — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "pastry",
+    "snag"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a marble chess queen",
+    "a private glass-roofed breakfast conservatory, a wicker chair and a retractable slatted footrest surrounded by morning plants — she has extended the chair footrest to settle in with breakfast, but its slats have caught the loose satin",
+    "a sunlit home kitchen beside an open window, with a steaming bamboo tray and a simple pale stone countertop — her handmade shell-shaped dumplings have stuck together in a single absurd chain; as she lifts one with her right-hand",
+    "the crest walkway of a hydroelectric dam — standing at a waist-high railing or sill",
+    "a ryokan guest room — holds a marble chess queen",
+    "a Roman marble bath hall — standing",
+    "an esports arena — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a retro-futurist home of rounded chrome appliances and soft panels — lying on her front",
+    "an outdoor bath — standing with her back gently arched and her weight shifted onto one hip",
+    "the plaza at the foot of a roller coaster — standing",
+    "a photographic darkroom under red safelight — crouching down low",
+    "a window seat in an airplane cabin above the clouds — holds a white stick of blackboard chalk",
+    "a Roman marble bath hall — chest-deep in the water"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "snag"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "clumsy"
+   }
+  }
+ ]
+}
