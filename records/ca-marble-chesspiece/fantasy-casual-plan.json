@@ -1,0 +1,466 @@
+{
+ "card": "ca-marble-chesspiece",
+ "world": "fantasy",
+ "seed": 28123,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:genshin_impact/cutout_dress · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9263
+  },
+  "cosplay": {
+   "rows": 798
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "golf_cart",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "ankles_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_dive_zip_high",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_rash_zip",
+   "time": "forenoon",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "anklet"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.mishap",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_knit_shorts",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "event": "el_ca_cast",
+   "time": "golden",
+   "hair": "hat",
+   "turn": "",
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "distant towers",
+     "a weather vane"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_lookback",
+   "use": "violin_rest",
+   "posture": "walk",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_pause",
+   "gaze": "camera",
+   "item": "gc_cutout_dress__cutout_mini",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "genshin_impact",
+    "character": "Mikoshi Chiyo",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    }
+   },
+   "situ": "wind",
+   "kind": "hold",
+   "time": "night",
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a row of footlights"
+    ]
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_lab",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "sip_close",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "face_close",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "hanbok_formal",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "fluorescent",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "hair_clip",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "low_warm",
+   "depth": "flat",
+   "moment": "pencil_ear",
+   "placeParts": {
+    "core": "a chemistry laboratory",
+    "layout": "along a long worktable",
+    "details": [
+     "a lab stool",
+     "racks of test tubes",
+     "a tall window"
+    ]
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_far",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "top",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_linen_set",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "chain_off",
+   "time": "neon",
+   "hair": "pinned_up",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist",
+    "layer": "sheer_shirt"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dr_wrap_cape",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pastel",
+   "shade": "butter",
+   "event": "lantern_release",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "pattern": "plain"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "mischievous.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 들킨 얼굴",
+    "en": "for once she is the one caught out: her shoulders hunched, her eyes wide and guilty",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a fluted marble column",
+    "a sheltered indoor sea-water pool with a broad dry ledge and a warm tiled dressing alcove, pale stone and turquoise reflections — after swimming she sits on the dry ledge and removes one detachable neoprene overskirt from around her waist",
+    "a first-snow fair in a cobbled station courtyard, a circular blank target of stacked chalk-white rings, warm stall lamps and drifting snow — at the first-snow fair she has just thrown a soft white chalk-dusted festival ball at a ring",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a fluted marble column",
+    "a wide salt pan at low tide — perched on a ledge or edge",
+    "a martial-arts dojang — mid-kick in a taekwondo roundhouse",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — standing",
+    "the bench seat of a white golf cart parked at the edge of a sunny green — seated on a chair",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a stage under a painted night sky of crystal stars — holds a violin and its bow loosely at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a marble chess queen",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "a desert oasis at golden hour — holds a wide-brimmed straw sun hat against her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a fluted marble column",
+    "a sheltered indoor sea-water pool with a broad dry ledge and a warm tiled dressing alcove, pale stone and turquoise reflections — after swimming she sits on the dry ledge and removes one detachable neoprene overskirt from around her waist",
+    "a first-snow fair in a cobbled station courtyard, a circular blank target of stacked chalk-white rings, warm stall lamps and drifting snow — at the first-snow fair she has just thrown a soft white chalk-dusted festival ball at a ring",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a fluted marble column",
+    "a wide salt pan at low tide — perched on a ledge or edge",
+    "a martial-arts dojang — mid-kick in a taekwondo roundhouse",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — standing",
+    "the bench seat of a white golf cart parked at the edge of a sunny green — seated on a chair",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a stage under a painted night sky of crystal stars — holds a violin and its bow loosely at her side",
+    "a chemistry laboratory with a long worktable of glass flasks — holds a marble chess queen",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "a desert oasis at golden hour — holds a wide-brimmed straw sun hat against her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   }
+  }
+ ]
+}

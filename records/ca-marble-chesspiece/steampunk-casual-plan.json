@@ -1,0 +1,470 @@
+{
+ "card": "ca-marble-chesspiece",
+ "world": "steampunk",
+ "seed": 28124,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:marvel_endgame/sheer_robe · situ:sweat · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9263
+  },
+  "cosplay": {
+   "rows": 798
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_spa",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_leopard_bikini",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "float_drift",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist",
+    "placement": "contrast_trim"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a futuristic spa",
+    "details": [
+     "a heated lounger",
+     "folded towels"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_slouch_sweater_dress",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "event": "el_obj_chesspiece_mate",
+   "time": "overcast",
+   "ostyle": {
+    "wear": "belted",
+    "layer": "sheer_shirt",
+    "acc": "anklet"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a field table",
+     "a brazier"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_sheer_robe__night_robe",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Ghost Rider (Johnny Blaze)",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__night_robe",
+     "design": "cosplay.sheer_robe.night_robe",
+     "ko": "시폰 숏 로브 + 레이스 세트",
+     "en": "an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "night_robe"
+     }
+    }
+   },
+   "time": "lamplight",
+   "staging": "free",
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "party",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cat_paws_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "cat_paws",
+   "left": "cat_paws",
+   "legs": "",
+   "gaze": "camera",
+   "item": "pt_corset_leather",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "sweat",
+   "time": "lamplight",
+   "ostyle": {
+    "fit": "bodycon",
+    "layer": "cropped_jacket"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "moment": "lipstick_fresh",
+   "wcol": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "ryokan_room",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "squat_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "horizon",
+   "item": "dr_spiral",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "noon",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "summer",
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "긴 목 · 내린 어깨",
+    "en": "her neck is long and her shoulders lowered gracefully, every line of her posture poised",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_dam",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_square_neck",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "white_red",
+   "event": "work_praise",
+   "time": "morning",
+   "hair": "side_tail",
+   "turn": "",
+   "ostyle": {
+    "material": "w_taffeta",
+    "layer": "cardigan",
+    "acc": "hair_clip",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "the crest walkway of a hydroelectric dam",
+    "layout": "at the parapet lookout",
+    "details": [
+     "a steel railing",
+     "the green valley"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   },
+   "reaction": {
+    "id": "elegant.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "흐트러짐 없는 자세",
+    "en": "she keeps her poise through it, her chin at a graceful angle and her shoulders smooth and low",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a fluted marble column",
+    "a sheltered indoor sea-water pool with a broad dry ledge and a warm tiled dressing alcove, pale stone and turquoise reflections — after swimming she sits on the dry ledge and removes one detachable neoprene overskirt from around her waist",
+    "a first-snow fair in a cobbled station courtyard, a circular blank target of stacked chalk-white rings, warm stall lamps and drifting snow — at the first-snow fair she has just thrown a soft white chalk-dusted festival ball at a ring",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a fluted marble column",
+    "a wide salt pan at low tide — perched on a ledge or edge",
+    "a martial-arts dojang — mid-kick in a taekwondo roundhouse",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — standing",
+    "a futuristic spa of white curves and soft light — lying on her front",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an esports arena — standing",
+    "a Roman marble bath hall — standing",
+    "a ryokan guest room — holds a marble chess queen",
+    "the crest walkway of a hydroelectric dam — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a fluted marble column",
+    "a sheltered indoor sea-water pool with a broad dry ledge and a warm tiled dressing alcove, pale stone and turquoise reflections — after swimming she sits on the dry ledge and removes one detachable neoprene overskirt from around her waist",
+    "a first-snow fair in a cobbled station courtyard, a circular blank target of stacked chalk-white rings, warm stall lamps and drifting snow — at the first-snow fair she has just thrown a soft white chalk-dusted festival ball at a ring",
+    "a mirrored labyrinth of endless reflections and soft coloured light — carries a fluted marble column",
+    "a wide salt pan at low tide — perched on a ledge or edge",
+    "a martial-arts dojang — mid-kick in a taekwondo roundhouse",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing",
+    "an outdoor bath — standing",
+    "a futuristic spa of white curves and soft light — lying on her front",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "an esports arena — standing",
+    "a Roman marble bath hall — standing",
+    "a ryokan guest room — holds a marble chess queen",
+    "the crest walkway of a hydroelectric dam — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "elegant"
+   }
+  }
+ ]
+}
