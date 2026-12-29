@@ -374,12 +374,12 @@
   {
    "key": "h",
    "execution": "element-h-watercolor-1e6918",
-   "status": "working",
+   "status": "released",
    "claimed_at": "2026-12-29T13:34:45.498Z",
    "date_kst": "2026-12-29",
    "date_utc": "2026-12-29",
    "style": "watercolor_backlight",
-   "stage": "awaiting_world_selection",
+   "stage": "cancelled",
    "missing": [
     "h_fantasy_watercolor_backlight_f.webp",
     "h_steampunk_watercolor_backlight_f.webp",
@@ -409,7 +409,12 @@
     ],
     "regeneration": false,
     "note": "All original PNGs, WebPs, prompts, UI records and QA preserved in Library checkpoint. Await one selection per fantasy, steampunk, mecha before uploading selected images and generating casuals. Existing files preserved; data/img.json unchanged."
-   }
+   },
+   "approval": "잠금해제하고 작업취소해줘.",
+   "released_by": "element-h-watercolor-1e6918",
+   "released_at": "2026-12-29T13:59:29.063Z",
+   "cancelled_at": "2026-12-29T13:59:29.063Z",
+   "cancellation_reason": "사용자 요청으로 작업 취소. 생성 이미지와 후보 기록 보존, 이미지 및 도감 등록 진행 중단."
   }
  ]
 }
