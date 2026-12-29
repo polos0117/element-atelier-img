@@ -1,0 +1,464 @@
+{
+ "card": "fe-magnet",
+ "world": "steampunk",
+ "seed": 515852255,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:dc_justice_league/knit · situ:ride_wind · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/ffb8ffa0d7bd/element-atelier-img",
+ "shadeRead": "/workspace/scratch/ffb8ffa0d7bd/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../ffb8ffa0d7bd/element-atelier-img/records",
+   "cuts": 4762
+  },
+  "cosplay": {
+   "rows": 528
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sarong_wrap",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "wear_cover_knot",
+   "time": "lamplight",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "anklet"
+   },
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_henley_long_johns",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_fam_magnet_clips",
+   "time": "dawn",
+   "weather": "spring",
+   "turn": "",
+   "ostyle": {
+    "layer": "sheer_shirt"
+   },
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "layout": "inside a command tent",
+    "details": [
+     "a hanging lantern"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "gc_knit__dongtan_knit_mini",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "dc_justice_league",
+    "character": "Darkseid",
+    "cut": "knit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_knit__dongtan_knit_mini",
+     "design": "dongtan.dongtan_knit_mini",
+     "ko": "몸에 붙는 니트 미니 원피스",
+     "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "dongtan",
+      "item": "dongtan_knit_mini"
+     }
+    }
+   },
+   "situ": "ride_wind",
+   "time": "morning",
+   "staging": "free",
+   "turn": "left",
+   "weather": "fog",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "night_jazz",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hanbok_daily",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "cake_lean",
+   "time": "lamplight",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "stand_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "stand_relaxed",
+   "gaze": "",
+   "item": "harness_tailoring",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "choc_pink",
+   "time": "dusk",
+   "turn": "left",
+   "ostyle": {
+    "material": "w_taffeta",
+    "pattern": "plain"
+   },
+   "weather": "snow",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "low_small",
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_furnace",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dt_wrap_crop",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_teal",
+   "event": "cm_desk_nod",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "pattern": "floral"
+   },
+   "light": "side",
+   "depth": "flat",
+   "placeParts": {
+    "core": "a steelworks floor beside a glowing blast furnace",
+    "layout": "by the pouring ladle",
+    "details": [
+     "a safety railing",
+     "a crane hook"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "cheerful.face.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "환한 웃음 · 눈이 반달",
+    "en": "her face lights up with a bright open smile, her eyes creased into happy crescents and her head tipped to one side",
+    "expr": "soft_smile"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a Roman marble bath hall — sitting on the ground",
+    "a military camp tent or ready room in her element's kingdom — spinning on the spot mid-turn",
+    "the plaza at the foot of a roller coaster — standing at a waist-high railing or sill",
+    "a dim jazz bar with a grand piano — seated sideways on a stool or bench",
+    "an underwater palace hall behind great glass arches — holds a small horseshoe magnet in both hands in front of her",
+    "a steelworks floor beside a glowing blast furnace — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "celebration",
+   "often": [
+    "pastry",
+    "ferry",
+    "breakfast"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a Roman marble bath hall — sitting on the ground",
+    "a military camp tent or ready room in her element's kingdom — spinning on the spot mid-turn",
+    "the plaza at the foot of a roller coaster — standing at a waist-high railing or sill",
+    "a dim jazz bar with a grand piano — seated sideways on a stool or bench",
+    "an underwater palace hall behind great glass arches — holds a small horseshoe magnet in both hands in front of her",
+    "a steelworks floor beside a glowing blast furnace — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "ferry",
+    "breakfast"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "collector"
+   }
+  }
+ ]
+}
