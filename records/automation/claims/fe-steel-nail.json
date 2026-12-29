@@ -26,15 +26,42 @@
   {
    "key": "fe-steel-nail",
    "execution": "element-fe-nail-0d9f8f5d",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-29T06:27:00Z",
    "date_kst": "2026-12-29",
    "date_utc": "2026-12-29",
-   "phase": "awaiting_world_selection",
+   "phase": "complete",
    "world_candidates": 18,
    "checkpoint_library_id": "libfile_fde3_f-ed7f956d88a081919c703861d73a6136_98b1a6e2ce088191ba8bb0642c227ef6",
    "sheet_library_id": "libfile_fde3_f-89252a08ba6081919e5aa9c342535eb6_98b1a6e2ce088191ba8bb0642c227ef6",
-   "note": "판타지 스팀펑크 메카 순서 번호 선택 대기. Git push HTTPS 인증 오류. 최종 등록은 선택 후. 기존 결과 재생성 금지."
+   "note": "세계컷 3장·일상/직업컷 27장 main 반영, 썸네일 및 자동 도감 등록 확인. 생성 원본 보존. QA 차이는 기록에 그대로 유지.",
+   "done_at": "2026-12-29T12:08:22.288Z",
+   "done_by": "element-fe-nail-0d9f8f5d",
+   "selection": {
+    "fantasy": 1,
+    "steampunk": 1,
+    "mecha": 3
+   },
+   "delivered_images": 30,
+   "images_commit": "f18a08a703951a3845bf19a3defee46e17dd4013",
+   "records_commit": "5389c8890e03a10f97ce27b60db4d049f2f0777c",
+   "registration_commit": "de0f120",
+   "thumbnails": 30,
+   "casual_index_rows": 27,
+   "deliverables": [
+    {
+     "name": "fe-steel-nail-complete-sheet.jpg",
+     "library_file_id": "libfile_fde3_f-e4f2f62f184c8191a48faf03d2f411af_98b1a6e2ce088191ba8bb0642c227ef6"
+    },
+    {
+     "name": "fe-steel-nail-complete-preview.jpg",
+     "library_file_id": "libfile_fde3_f-134c0082ecdc8191981f6aa71761c020_98b1a6e2ce088191ba8bb0642c227ef6"
+    },
+    {
+     "name": "fe-steel-nail-complete-images-records.zip",
+     "library_file_id": "libfile_fde3_f-1664dead3af88191a53f1eddb84d6c9c_98b1a6e2ce088191ba8bb0642c227ef6"
+    }
+   ]
   }
  ]
 }
