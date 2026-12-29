@@ -62,7 +62,7 @@
   {
    "key": "fe-steel",
    "execution": "steel-20261229-ffb8ffa0",
-   "status": "working",
+   "status": "blocked",
    "claimed_at": "2026-12-28T23:20:00Z",
    "date_kst": "2026-12-29",
    "date_utc": "2026-12-28",
@@ -95,7 +95,19 @@
     "fe-steel_mecha_anime_25d_paint_f_casual7.webp",
     "fe-steel_mecha_anime_25d_paint_f_casual8.webp"
    ],
-   "note": "Git HTTPS 인증 미제공으로 연결된 GitHub 도구를 통해 동일 잠금 파일만 커밋."
+   "note": "Git HTTPS 인증 미제공으로 연결된 GitHub 도구를 통해 동일 잠금 파일만 커밋.",
+   "selection": {
+    "fantasy": 3,
+    "steampunk": 3,
+    "mecha": 3
+   },
+   "selection_design": {
+    "fantasy": "ours2",
+    "steampunk": "ours2",
+    "mecha": "ours2"
+   },
+   "reason": "선택 3/3/3 확정. 이전 임시 작업 폴더와 원본 소실, Library 저장은 용량 초과로 실패. 저장 파일 검색에서도 해당 fe-steel 시트·체크포인트 없음. 원본 또는 원본해상도 시트 재첨부 필요. 임의 재생성하지 않음.",
+   "blocked_at": "2026-12-29T02:06:01.100Z"
   }
  ]
 }
