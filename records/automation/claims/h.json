@@ -424,7 +424,7 @@
    "date_kst": "2026-12-29",
    "date_utc": "2026-12-29",
    "style": "watercolor_backlight",
-   "stage": "awaiting_world_selection",
+   "stage": "casual_generation",
    "missing": [
     "h_fantasy_watercolor_backlight_f.webp",
     "h_steampunk_watercolor_backlight_f.webp",
@@ -456,7 +456,13 @@
     ],
     "regeneration": false,
     "note": "All 18 original PNGs, WebPs, actual prompts, UI records, QA and pack preserved in Library checkpoint. Await one selection per fantasy/steampunk/mecha before final upload and casual generation. Visual deviations recorded without regeneration; existing images preserved; data/img.json unchanged."
-   }
+   },
+   "selected_candidates": {
+    "fantasy": 6,
+    "steampunk": 1,
+    "mecha": 5
+   },
+   "selection_message": "6 1 5"
   }
  ]
 }
