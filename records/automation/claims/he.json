@@ -321,7 +321,32 @@
     "he_mecha_watercolor_backlight_f_casual7.webp",
     "he_mecha_watercolor_backlight_f_casual8.webp"
    ],
-   "style": "watercolor_backlight"
+   "style": "watercolor_backlight",
+   "stage": "awaiting_selection",
+   "candidate_count": 18,
+   "rules_commit": "8428a3af6a8994a44c6d7a477cdb529d4d715f08",
+   "style_version": "v2",
+   "selection_sheet": {
+    "library_file_id": "libfile_fde3_f-938e3e88eaac81919431ebc6c665a373_98b1a6e2ce088191ba8bb0642c227ef6",
+    "filename": "he-watercolor-backlight-world-sheet.png",
+    "size": [
+     6320,
+     5144
+    ],
+    "layout": "rows fantasy/steampunk/mecha; columns 1,2 ours1; 3,4 ours2; 5 gpt1; 6 gpt2; each image 1024x1536 unscaled",
+    "embedded_manifest": "element_atelier_candidate_manifest: exact prompts, record templates, source/pixel hashes, QA and crop boxes"
+   },
+   "checkpoint": {
+    "library_file_id": "libfile_fde3_f-bc17a5e439e081918c5cfc250f156b8d_98b1a6e2ce088191ba8bb0642c227ef6",
+    "filename": "he-watercolor-backlight-world-checkpoint.zip"
+   },
+   "generation": {
+    "candidate_images": 18,
+    "preserved_rejected_attempts": 3,
+    "regeneration_reason": "Visible eclipse rim violates watercolor_backlight v2; originals retained",
+    "exposure_regeneration": false
+   },
+   "note": "Awaiting user's fantasy, steampunk, mecha selections. No representative world images registered yet. Shared Git data reused; sparse worktree. QA deviations preserved in embedded manifest and ZIP."
   }
  ]
 }
