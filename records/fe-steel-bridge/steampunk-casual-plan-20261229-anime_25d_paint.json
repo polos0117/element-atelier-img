@@ -1,0 +1,473 @@
+{
+ "card": "fe-steel-bridge",
+ "world": "steampunk",
+ "seed": 544944248,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:claymore/sporty · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9424
+  },
+  "cosplay": {
+   "rows": 817
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "sculpture_park",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_doorway",
+   "use": "",
+   "posture": "doorway_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "wall_overhead",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_flare_tankini",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dawn",
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "weather": "fog",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "bubbles_float",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "조용히 렌즈를 봄",
+    "en": "she regards the lens with a quiet, level look, her shoulders still and her head unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_henley_long_johns",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_obj_bridge_locks",
+   "time": "noon",
+   "weather": "spring",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "layer": "cardigan"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "an iron railing",
+     "drying laundry"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "behind_head_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sporty__sprint_kit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "claymore",
+    "character": "Clare",
+    "cut": "sporty",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sporty__sprint_kit",
+     "design": "active.sprint_kit",
+     "ko": "육상 차림",
+     "en": "a sprint crop top and briefs",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sprint_kit"
+     }
+    }
+   },
+   "event": "fireworks_first",
+   "time": "night",
+   "turn": "",
+   "light": "side",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a silver ladder"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_darkroom",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "of_winter_coat_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_mustard",
+   "turn": "right",
+   "ostyle": {
+    "fit": "midi",
+    "acc": "brooch",
+    "pattern": "plain"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "paint_streak",
+   "placeParts": {
+    "core": "a photographic darkroom under red safelight",
+    "layout": "at the wet bench",
+    "details": [
+     "trays of solution",
+     "prints clipped to a line overhead",
+     "a deep sink"
+    ]
+   },
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "gymnastics_hall",
+   "ofam": "active",
+   "item": "gym_leotard",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gym_beam_full",
+   "use": "",
+   "posture": "gym_beam",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "event": "sp_gym_wobble",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "material": "terry",
+    "layer": "waist_tied",
+    "acc": "hair_scarf"
+   },
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_moonpond",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "recline_both",
+   "use": "sunhat_chest",
+   "kind": "both",
+   "posture": "recline",
+   "support": "back_lounger",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "go_tiered_lace_ballgown",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_teal",
+   "situ": "wet",
+   "time": "night",
+   "hair": "pinned_up",
+   "turn": "front",
+   "ostyle": {
+    "layer": "shawl"
+   },
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "calm.face.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 한 번 · 눈썹 평평",
+    "en": "she lets out one slow breath through her nose, her brows smooth and her head held level",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "an open-air sculpture park — standing in a doorway",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a photographic darkroom under red safelight — holds a riveted iron truss bridge",
+    "a gymnastics hall — balanced on the balance beam in an arabesque",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — holds a wide-brimmed straw sun hat against her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "an open-air sculpture park — standing in a doorway",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a photographic darkroom under red safelight — holds a riveted iron truss bridge",
+    "a gymnastics hall — balanced on the balance beam in an arabesque",
+    "a moonlit lotus pond with stepping stones and glowing fireflies — holds a wide-brimmed straw sun hat against her chest"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "caring"
+   }
+  }
+ ]
+}
