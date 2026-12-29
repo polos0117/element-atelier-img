@@ -1,0 +1,466 @@
+{
+ "card": "fe-blood",
+ "world": "fantasy",
+ "seed": 521803073,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:legend_of_galactic_heroes/knit · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/ffb8ffa0d7bd/element-atelier-img",
+ "shadeRead": "/workspace/scratch/ffb8ffa0d7bd/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../ffb8ffa0d7bd/element-atelier-img/records",
+   "cuts": 4762
+  },
+  "cosplay": {
+   "rows": 528
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "clasp_low",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "swim_coverup",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gull_snack",
+   "turn": "",
+   "ostyle": {
+    "material": "glossy_swim"
+   },
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "charming.ev",
+    "sit": "ev.encounter",
+    "lead": "second",
+    "gap": false,
+    "ko": "멋쩍은 보조개 웃음",
+    "en": "she tilts her head right over with a sheepish dimpled smile, as if that could fix it",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_henley_long_johns",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "kind": "hold",
+   "event": "el_fe_warmer",
+   "time": "noon",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized",
+    "layer": "boyfriend_shirt",
+    "acc": "anklet"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "layout": "inside a command tent",
+    "details": [
+     "folding stools"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_parade",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "behind_head_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "behind_head",
+   "left": "out",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "gc_knit__dongtan_knit_mini",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "legend_of_galactic_heroes",
+    "character": "Yang Wen-li",
+    "cut": "knit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_knit__dongtan_knit_mini",
+     "design": "dongtan.dongtan_knit_mini",
+     "ko": "몸에 붙는 니트 미니 원피스",
+     "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "dongtan",
+      "item": "dongtan_knit_mini"
+     }
+    }
+   },
+   "time": "overcast",
+   "staging": "free",
+   "turn": "left",
+   "weather": "rain",
+   "light": "side",
+   "depth": "flat",
+   "temper": {
+    "base": "fiery",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_mint",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_work",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "marker_suit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "sorbet",
+   "shade": "mango",
+   "event": "fam_ac_towel_rest",
+   "time": "fluorescent",
+   "turn": "",
+   "ostyle": {
+    "material": "terry",
+    "fit": "cropped",
+    "layer": "waist_tied"
+   },
+   "light": "low_warm",
+   "depth": "layered",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a mint vault",
+    "layout": "along the sorting counter",
+    "details": [
+     "stacked gold bars",
+     "a steel stool",
+     "a round door"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "sit",
+   "temper": {
+    "base": "fiery",
+    "second": "charming"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "kaftan_daily",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wet",
+   "time": "day_indoor",
+   "hair": "half_up",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "staging": "free",
+   "light": "side",
+   "depth": "deep",
+   "spot": "low_small",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "fiery",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "fiery.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "돌아서서 손가락으로 따짐",
+    "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "night_jazz",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "table_lean_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "cs_fae_ball_tailored",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_plum",
+   "time": "lamplight",
+   "turn": "right",
+   "ostyle": {
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "balloon_string",
+   "temper": {
+    "base": "fiery",
+    "second": "charming"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a military camp tent or ready room in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "an amusement-park parade street lined with spectators — standing",
+    "a mint vault of stacked gold bars — lays out a small screwdriver in a neat row on a cloth",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a dim jazz bar with a grand piano — holds a small vial of dark red liquid in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry",
+    "ferry",
+    "breakfast"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "charming"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a military camp tent or ready room in her element's kingdom — holds a brass compass flat in her palm at chest height",
+    "an amusement-park parade street lined with spectators — standing",
+    "a mint vault of stacked gold bars — lays out a small screwdriver in a neat row on a cloth",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a dim jazz bar with a grand piano — holds a small vial of dark red liquid in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "pastry",
+    "ferry",
+    "breakfast"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "charming"
+   }
+  }
+ ]
+}
