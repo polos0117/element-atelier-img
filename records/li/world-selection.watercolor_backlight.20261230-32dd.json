@@ -4,7 +4,7 @@
  "style": "watercolor_backlight",
  "style_version": "v2",
  "execution": "li-watercolor-32dd",
- "phase": "selected",
+ "phase": "complete",
  "source_main": "8428a3af6a8994a44c6d7a477cdb529d4d715f08",
  "rules_read": [
   "AGENTS.md",
@@ -295,5 +295,53 @@
    "steampunk": "passed: 8 scene cuts + own90",
    "mecha": "passed: 8 scene cuts + own90"
   }
+ },
+ "validation": {
+  "selected_worlds": {
+   "fantasy": 6,
+   "steampunk": 5,
+   "mecha": 5
+  },
+  "images_commit": "00d8af9f991829cf1785dca2c9e4d2e129c3c44f",
+  "records_commit": "8f749648830e78e8d319b8d88fe105270efab562",
+  "thumbnail_commit": "a7dc9e5",
+  "image_hashes": "30/30 matched",
+  "record_hashes": "35/35 matched",
+  "thumbnails": 30,
+  "thumbnail_workflow": {
+   "id": 52570473890,
+   "conclusion": "success"
+  },
+  "registration_workflow": {
+   "id": 52570660439,
+   "status": "completed",
+   "conclusion": "success"
+  },
+  "phase": "complete",
+  "code_commit": "43be01cc9b946c0d9b19eb608bef844fe277b998",
+  "registered": {
+   "fantasy": {
+    "world": true,
+    "casual": 9
+   },
+   "steampunk": {
+    "world": true,
+    "casual": 9
+   },
+   "mecha": {
+    "world": true,
+    "casual": 9
+   }
+  },
+  "casual_index_rows": 27,
+  "own90": 3,
+  "plan_validation": "all three scene bundles passed",
+  "qa_findings": 9,
+  "anatomy_issues_detected": 0
+ },
+ "result_library_files": {
+  "li-watercolor-backlight-complete-sheet.jpg": "libfile_fde3_f-40a652a0570081919d87cf042a6cc4e7_98b1a6e2ce088191ba8bb0642c227ef6",
+  "li-watercolor-backlight-complete-preview.jpg": "libfile_fde3_f-665f66e5c96c8191a222c16bdb407603_98b1a6e2ce088191ba8bb0642c227ef6",
+  "li-watercolor-backlight-complete-images-records.zip": "libfile_fde3_f-1eda0eac52e08191bdcd8401c63a0717_98b1a6e2ce088191ba8bb0642c227ef6"
  }
 }

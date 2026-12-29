@@ -193,7 +193,7 @@
   {
    "key": "li",
    "execution": "li-watercolor-32dd",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-29T16:34:24.600Z",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-29",
@@ -227,7 +227,7 @@
     "li_mecha_watercolor_backlight_f_casual8.webp"
    ],
    "style": "watercolor_backlight",
-   "phase": "upload_pending",
+   "phase": "complete",
    "candidate_count": 18,
    "selection_record": "records/li/world-selection.watercolor_backlight.20261230-32dd.json",
    "library_files": {
@@ -241,7 +241,58 @@
     "steampunk": 5,
     "mecha": 5
    },
-   "generated_images": 30
+   "generated_images": 30,
+   "done_at": "2026-12-29T17:09:56.253Z",
+   "done_by": "li-watercolor-32dd",
+   "validation": {
+    "selected_worlds": {
+     "fantasy": 6,
+     "steampunk": 5,
+     "mecha": 5
+    },
+    "images_commit": "00d8af9f991829cf1785dca2c9e4d2e129c3c44f",
+    "records_commit": "8f749648830e78e8d319b8d88fe105270efab562",
+    "thumbnail_commit": "a7dc9e5",
+    "image_hashes": "30/30 matched",
+    "record_hashes": "35/35 matched",
+    "thumbnails": 30,
+    "thumbnail_workflow": {
+     "id": 52570473890,
+     "conclusion": "success"
+    },
+    "registration_workflow": {
+     "id": 52570660439,
+     "status": "completed",
+     "conclusion": "success"
+    },
+    "phase": "complete",
+    "code_commit": "43be01cc9b946c0d9b19eb608bef844fe277b998",
+    "registered": {
+     "fantasy": {
+      "world": true,
+      "casual": 9
+     },
+     "steampunk": {
+      "world": true,
+      "casual": 9
+     },
+     "mecha": {
+      "world": true,
+      "casual": 9
+     }
+    },
+    "casual_index_rows": 27,
+    "own90": 3,
+    "plan_validation": "all three scene bundles passed",
+    "qa_findings": 9,
+    "anatomy_issues_detected": 0
+   },
+   "done_note": "30 images, 30 thumbnails and 27 casual-index rows verified; selected worlds 6 5 5. Original moon attempt preserved. No exposure-censorship regeneration.",
+   "result_library_files": {
+    "li-watercolor-backlight-complete-sheet.jpg": "libfile_fde3_f-40a652a0570081919d87cf042a6cc4e7_98b1a6e2ce088191ba8bb0642c227ef6",
+    "li-watercolor-backlight-complete-preview.jpg": "libfile_fde3_f-665f66e5c96c8191a222c16bdb407603_98b1a6e2ce088191ba8bb0642c227ef6",
+    "li-watercolor-backlight-complete-images-records.zip": "libfile_fde3_f-1eda0eac52e08191bdcd8401c63a0717_98b1a6e2ce088191ba8bb0642c227ef6"
+   }
   }
  ]
 }
