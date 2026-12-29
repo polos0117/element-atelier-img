@@ -244,7 +244,7 @@
   {
    "key": "c",
    "execution": "element-c-watercolor-0faf",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-29T17:42:02.494Z",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-29",
@@ -278,7 +278,7 @@
     "c_mecha_watercolor_backlight_f_casual8.webp"
    ],
    "style": "watercolor_backlight",
-   "phase": "selected_casual_generation",
+   "phase": "registered",
    "scope": "18 world candidates; awaiting user selection",
    "generated_world_candidates": 18,
    "selection_record": "records/c/world-selection.watercolor_backlight.element-c-watercolor-0faf.json",
@@ -303,7 +303,49 @@
     "fantasy": 5,
     "steampunk": 3,
     "mecha": 2
-   }
+   },
+   "verified_images": 30,
+   "casual_images": 27,
+   "world_candidates": 18,
+   "verification": {
+    "images_commit": "aadc56b0c035e73a42290b9aaa16b29242909b37",
+    "records_commit": "5690f6a086036fbd8a6860c55e8b38f7b8ecb3f9",
+    "catalog_commit": "42f678301f3bb89719d884437d1861bd360545af",
+    "thumb_workflow_run": 52619428701,
+    "registration_workflow_run": 52619415817,
+    "thumbs": 30,
+    "counts": {
+     "fantasy": 10,
+     "steampunk": 10,
+     "mecha": 10
+    },
+    "casual_index_rows": 27,
+    "own90_all_worlds": true,
+    "record_blobs_verified": 33,
+    "image_blobs_verified": 30
+   },
+   "final_artifacts": [
+    {
+     "file_name": "c-watercolor-backlight-complete-sheet.jpg",
+     "library_file_id": "libfile_fde3_f-486de64a1b70819185261db03ac0327f_98b1a6e2ce088191ba8bb0642c227ef6",
+     "file_size_bytes": 6583117
+    },
+    {
+     "file_name": "c-watercolor-backlight-complete-preview.jpg",
+     "library_file_id": "libfile_fde3_f-1d81174cdeb88191b0b8cb0634756392_98b1a6e2ce088191ba8bb0642c227ef6",
+     "file_size_bytes": 1107910
+    },
+    {
+     "file_name": "c-watercolor-backlight-complete-images-records.zip",
+     "library_file_id": "libfile_fde3_f-845e7b2cb5d48191b5b549567dfa4ad9_98b1a6e2ce088191ba8bb0642c227ef6",
+     "file_size_bytes": 104173227
+    }
+   ],
+   "qa_attention": [
+    "steampunk casual7: bell-cord arm connection unclear; retained as generated"
+   ],
+   "done_at": "2026-12-29T21:51:15.952Z",
+   "done_by": "element-c-watercolor-0faf"
   }
  ]
 }
