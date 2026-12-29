@@ -153,7 +153,7 @@
   {
    "key": "b",
    "execution": "element-b-watercolor-db6a",
-   "status": "working",
+   "status": "blocked",
    "claimed_at": "2026-12-29T17:14:08.222Z",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-29",
@@ -187,7 +187,7 @@
     "b_mecha_watercolor_backlight_f_casual8.webp"
    ],
    "style": "watercolor_backlight",
-   "phase": "awaiting_selection",
+   "phase": "tool_error_checkpoint",
    "scope": "18 world candidates; awaiting user selection",
    "generated_world_candidates": 18,
    "selection_record": "records/b/world-selection.watercolor_backlight.element-b-watercolor-db6a.json",
@@ -206,6 +206,37 @@
      "file_name": "b-watercolor-backlight-world-checkpoint.zip",
      "library_file_id": "libfile_fde3_f-1a05b2811c8c819196b8e91248ba753d_98b1a6e2ce088191ba8bb0642c227ef6",
      "file_size_bytes": 59536661
+    }
+   ],
+   "selected_worlds": {
+    "fantasy": 6,
+    "steampunk": 6,
+    "mecha": 6
+   },
+   "reason": "image_gen exec cell 57 lost after gRPC service unavailable and runtime replacement; four original PNG files recovered; five submitted slots have no confirmed output. No retry or regeneration performed.",
+   "completed_casual_slots": [
+    "fantasy-casual3",
+    "fantasy-casual7",
+    "fantasy-casual8",
+    "fantasy-casual90"
+   ],
+   "uncertain_slots": [
+    "fantasy-casual1",
+    "fantasy-casual2",
+    "fantasy-casual4",
+    "fantasy-casual5",
+    "fantasy-casual6"
+   ],
+   "resume_artifacts": [
+    {
+     "file_name": "b-watercolor-backlight-progress-sheet.jpg",
+     "library_file_id": "libfile_fde3_f-50d719b183d88191912485bc757e3db5_98b1a6e2ce088191ba8bb0642c227ef6",
+     "file_size_bytes": 1638056
+    },
+    {
+     "file_name": "b-watercolor-backlight-resume-checkpoint.zip",
+     "library_file_id": "libfile_fde3_f-d1094e4763308191b9d468960de27b96_98b1a6e2ce088191ba8bb0642c227ef6",
+     "file_size_bytes": 25728352
     }
    ]
   }
