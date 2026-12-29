@@ -3,7 +3,7 @@
  "style": "watercolor_backlight",
  "execution": "element-b-watercolor-db6a",
  "source_commit": "43be01cc9b946c0d9b19eb608bef844fe277b998",
- "phase": "upload_pending",
+ "phase": "complete",
  "qa_note": "생성 결과는 재생성하지 않음. 선택 전 후보이며 최종 도감 파일명으로 등록하지 않음.",
  "sheet": {
   "size": [
@@ -569,5 +569,40 @@
    "steampunk": "passed: 8 scene cuts plus own90",
    "mecha": "passed: 8 scene cuts plus own90"
   }
- }
+ },
+ "validation": {
+  "registered": 30,
+  "thumbnails": 30,
+  "missing": [],
+  "registration_commit": "39d72f63bb18ee8e1fbb2417ad7510b7a7cedcf3",
+  "image_head": "08a7cbfb832f7a601ba5c2cc64e43b49614931fd",
+  "thumbnail_workflow": "success",
+  "thumbnail_run_id": 52619175135,
+  "registration_workflow": "success",
+  "registration_run_id": 52619415817,
+  "own90": "3/3 registered",
+  "selected_worlds": {
+   "fantasy": 6,
+   "steampunk": 6,
+   "mecha": 6
+  },
+  "remote_images": "30/30 hashes matched"
+ },
+ "complete_artifacts": [
+  {
+   "file_name": "b-watercolor-backlight-complete-sheet.jpg",
+   "library_file_id": "libfile_fde3_f-e14c9cc29afc81919b50803f01267389_98b1a6e2ce088191ba8bb0642c227ef6",
+   "file_size_bytes": 6415135
+  },
+  {
+   "file_name": "b-watercolor-backlight-complete-preview.jpg",
+   "library_file_id": "libfile_fde3_f-c3647ed83cb08191a8193d3cb68c73d5_98b1a6e2ce088191ba8bb0642c227ef6",
+   "file_size_bytes": 2033346
+  },
+  {
+   "file_name": "b-watercolor-backlight-complete-images-records.zip",
+   "library_file_id": "libfile_fde3_f-1a529cb12d1081919672386466928140_98b1a6e2ce088191ba8bb0642c227ef6",
+   "file_size_bytes": 101826126
+  }
+ ]
 }
