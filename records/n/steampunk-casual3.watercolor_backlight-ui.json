@@ -1,0 +1,241 @@
+{
+ "atelier": "element",
+ "card": "n",
+ "tier": "root",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "watercolor_backlight",
+ "styleVersion": "v3",
+ "ref": "n_steampunk_watercolor_backlight_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "fantasy",
+  "place": "fx_starstage",
+  "ofam": "game_cosplay",
+  "item": "gc_sporty__sprint_kit",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "low",
+  "right": "",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "",
+  "turn": "",
+  "weather": "night_snow",
+  "time": "night",
+  "event": "spotlight_caught",
+  "light": "side",
+  "cosplay": {
+   "game": "league_of_legends",
+   "character": "Kayle",
+   "cut": "sporty",
+   "round": 1,
+   "source": "game",
+   "outfit": {
+    "key": "gc_sporty__sprint_kit",
+    "design": "active.sprint_kit",
+    "ko": "육상 차림",
+    "en": "a sprint crop top and briefs",
+    "features": [
+     "act_active",
+     "act_run",
+     "allure",
+     "cleavage",
+     "sportswear"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "active",
+     "item": "sprint_kit"
+    }
+   }
+  },
+  "expr": "amused",
+  "preset": "behind_head_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "calm",
+   "second": "drowsy"
+  },
+  "reaction": {
+   "id": "calm.any.1",
+   "sit": "ev.festive",
+   "lead": "base",
+   "gap": false,
+   "ko": "등 곧게 · 어깨 수평",
+   "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+   "expr": "serious"
+  },
+  "poseBy": "event",
+  "vary": 3,
+  "placeParts": {
+   "core": "a stage under a painted night sky",
+   "details": [
+    "a tin crescent moon"
+   ]
+  }
+ },
+ "file": "n_steampunk_watercolor_backlight_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same woman — the personification of Nitrogen (N) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Masterful 2D hand-painted anime illustration blending velvety gouache and translucent watercolor aesthetics; strictly 2D painted art, never photorealistic, 3D CGI, or flat cel-shading. Softly smudged pigment masses, melted transitions, and gossamer outlines reduced by half and dissolved into tonal boundaries. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face — with light, sheer make-up. Airy, layered hair painted in soft masses with luminous backlit wisps. Luminous chiaroscuro: bold light masses against deep, velvety shadows in the darkest tones of her own palette, clean and transparent, never grey, muddy or purple. Radiant directional light, blazing luminous rim light, subtle colored bounce light, and rich optical light scattering — soft subsurface translucency glowing through skin edges and fine backlit hair, an ethereal soft haze of light with delicately illuminated airborne dust motes, and crisp angular rainbow prism dispersion shards with near-white cores breaking across hair crowns, silk, metal and skin planes. Her skin alone stays clear, bright and fresh even in shadow, with a glossy sheen — bright, smooth highlights on her cheeks, shoulders, collarbones, arms and thigh, never wet or oily, never grey. Costume and background are painted in clear, fresh, saturated watercolor — jewel-bright where the light falls, pure transparent colour in the shade; ornament and metal are soft pigment and light, not hard outlines. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a stage under a painted night sky — a tin crescent moon\nEVENT — the picture is about this instant, caught mid-way: the spotlight has just swung around and landed on her — she is caught in the white beam, one hand rising to shade her eyes, the other pointing at herself.\nWeather / season: a snowy night — snow drifting through warm lamplight outside.\nTime of day: night — the scene lit by lamps, screens or windows, dark outside.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Kayle from League of Legends, reinterpreted as a sprint crop top and briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature: whatever the cut, keep Kayle's single most recognisable signature item or detail clearly visible and true to the original — the prop, sash, jacket, emblem or hair ornament that makes the character read at a glance.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, kept within this close framing. She does not look at or play to the camera unless the event makes her.\nREACTION: she keeps her back straight and her shoulders loose and level, her head held level and unhurried, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera slightly below, looking up at her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nCostume: her outfit itself shows that game character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it; only the costume's own pieces.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: soft backlight — the place's own main light stands behind or beside her, in its own natural colour, and rims her hair, shoulders and clothes in bright light, her hair keeping its own full colour; her front rests in soft, clear shadow lifted by bounce light, her face still clearly readable.\n\nOne figure in focus — the people around her belong to the same event and react to it (the audience in the dark turns to look), never posing beside her or facing the camera; natural hands with five fingers, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-29",
+ "refDesign": "gpt_free",
+ "record": "records/n/steampunk-casual3.watercolor_backlight-ui.json",
+ "storage": {
+  "card": "n",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "watercolor_backlight",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "variants": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "n": {
+    "era": "fantasy",
+    "place": "fx_starstage",
+    "ofam": "game_cosplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "behind_head_chest",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "low",
+    "right": "",
+    "left": "",
+    "legs": "",
+    "gaze": "",
+    "item": "gc_sporty__sprint_kit",
+    "expr": "amused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "vary": 3,
+    "cosplay": {
+     "game": "league_of_legends",
+     "character": "Kayle",
+     "cut": "sporty",
+     "round": 1,
+     "source": "game",
+     "outfit": {
+      "key": "gc_sporty__sprint_kit",
+      "design": "active.sprint_kit",
+      "ko": "육상 차림",
+      "en": "a sprint crop top and briefs",
+      "features": [
+       "act_active",
+       "act_run",
+       "allure",
+       "cleavage",
+       "sportswear"
+      ],
+      "kind": "linked",
+      "ref": {
+       "family": "active",
+       "item": "sprint_kit"
+      }
+     }
+    },
+    "event": "spotlight_caught",
+    "time": "night",
+    "weather": "night_snow",
+    "turn": "",
+    "light": "side",
+    "placeParts": {
+     "core": "a stage under a painted night sky",
+     "details": [
+      "a tin crescent moon"
+     ]
+    },
+    "poseBy": "event",
+    "temper": {
+     "base": "calm",
+     "second": "drowsy"
+    },
+    "reaction": {
+     "id": "calm.any.1",
+     "sit": "ev.festive",
+     "lead": "base",
+     "gap": false,
+     "ko": "등 곧게 · 어깨 수평",
+     "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+     "expr": "serious"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT session)",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "0a382acf09607f7ef75291d669a6e23fc57f5f436dd563693b27b07a40488771",
+  "ref_sha256": "fb90de1b18840fbf6bd41f55cb1e28af9a97bd420340de96ce150cc538600c84",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same woman — the personification of Nitrogen (N) — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Masterful 2D hand-painted anime illustration blending velvety gouache and translucent watercolor aesthetics; strictly 2D painted art, never photorealistic, 3D CGI, or flat cel-shading. Softly smudged pigment masses, melted transitions, and gossamer outlines reduced by half and dissolved into tonal boundaries. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face — with light, sheer make-up. Airy, layered hair painted in soft masses with luminous backlit wisps. Luminous chiaroscuro: bold light masses against deep, velvety shadows in the darkest tones of her own palette, clean and transparent, never grey, muddy or purple. Radiant directional light, blazing luminous rim light, subtle colored bounce light, and rich optical light scattering — soft subsurface translucency glowing through skin edges and fine backlit hair, an ethereal soft haze of light with delicately illuminated airborne dust motes, and crisp angular rainbow prism dispersion shards with near-white cores breaking across hair crowns, silk, metal and skin planes. Her skin alone stays clear, bright and fresh even in shadow, with a glossy sheen — bright, smooth highlights on her cheeks, shoulders, collarbones, arms and thigh, never wet or oily, never grey. Costume and background are painted in clear, fresh, saturated watercolor — jewel-bright where the light falls, pure transparent colour in the shade; ornament and metal are soft pigment and light, not hard outlines. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: a stage under a painted night sky — a tin crescent moon\nEVENT — the picture is about this instant, caught mid-way: the spotlight has just swung around and landed on her — she is caught in the white beam, one hand rising to shade her eyes, the other pointing at herself.\nWeather / season: a snowy night — snow drifting through warm lamplight outside.\nTime of day: night — the scene lit by lamps, screens or windows, dark outside.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Kayle from League of Legends, reinterpreted as a sprint crop top and briefs; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature: whatever the cut, keep Kayle's single most recognisable signature item or detail clearly visible and true to the original — the prop, sash, jacket, emblem or hair ornament that makes the character read at a glance.\nACTION: she is caught in the middle of the event, not posing for anyone — her face, hands and shoulders do what the event needs, and the cause of the event is right there in the frame with her; one clear, readable action, kept within this close framing. She does not look at or play to the camera unless the event makes her.\nREACTION: she keeps her back straight and her shoulders loose and level, her head held level and unhurried, while she still does exactly what the event needs — her temperament colours that action, never stops or replaces it. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; camera slightly below, looking up at her.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\n\nCROP: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nCostume: her outfit itself shows that game character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it; only the costume's own pieces.\n\nFigure: keep her exact build from the attached image, neither slimmer nor fuller.\n\nLight: soft backlight — the place's own main light stands behind or beside her, in its own natural colour, and rims her hair, shoulders and clothes in bright light, her hair keeping its own full colour; her front rests in soft, clear shadow lifted by bounce light, her face still clearly readable.\n\nOne figure in focus — the people around her belong to the same event and react to it (the audience in the dark turns to look), never posing beside her or facing the camera; natural hands with five fingers, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "note": "Original retained, no regeneration for exposure review.",
+  "cosplay": {
+   "game": "league_of_legends",
+   "character": "Kayle",
+   "cut": "sporty",
+   "round": 1,
+   "source": "game",
+   "outfit": {
+    "key": "gc_sporty__sprint_kit",
+    "design": "active.sprint_kit",
+    "ko": "육상 차림",
+    "en": "a sprint crop top and briefs",
+    "features": [
+     "act_active",
+     "act_run",
+     "allure",
+     "cleavage",
+     "sportswear"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "active",
+     "item": "sprint_kit"
+    }
+   }
+  }
+ },
+ "execution": "element-n-watercolor-3e47",
+ "imported": "2026-12-30",
+ "acceptance": "Authorized final generation and publishing following user selection 3 6 4.",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "0a382acf09607f7ef75291d669a6e23fc57f5f436dd563693b27b07a40488771",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Shields eyes from spotlight with one hand; other gloved hand near shoulder.",
+   "Costume reads as gold-edged armor rather than the assigned sporty training cut."
+  ],
+  "cause": "Costume reads as gold-edged armor rather than the assigned sporty training cut."
+ }
+}

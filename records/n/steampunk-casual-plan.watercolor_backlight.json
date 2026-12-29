@@ -1,0 +1,469 @@
+{
+ "card": "n",
+ "world": "steampunk",
+ "seed": 586313154,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:league_of_legends/sporty · situ:undone · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/0faf6d1c54d8/element-atelier-img",
+ "shadeRead": "/workspace/scratch/0faf6d1c54d8/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../0faf6d1c54d8/element-atelier-img/records",
+   "cuts": 9635
+  },
+  "cosplay": {
+   "rows": 845
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "train_sleeper",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_bralette_bloomers",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_n_fog",
+   "time": "night",
+   "ostyle": {
+    "layer": "sheer_robe"
+   },
+   "light": "low_warm",
+   "depth": "layered",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "calm.any.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "숨 고르고 어깨 내려앉음",
+    "en": "she draws one slow breath, her shoulders settling and her back straight, perfectly composed",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "ba_bath_poncho",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "overcast",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "water_trail",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "lanterns on posts",
+     "rising steam"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "calm.stranger.1+drowsy.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음 · 하품 가림",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her; her right hand covers a yawn",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "behind_head_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sporty__sprint_kit",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "league_of_legends",
+    "character": "Kayle",
+    "cut": "sporty",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_sporty__sprint_kit",
+     "design": "active.sprint_kit",
+     "ko": "육상 차림",
+     "en": "a sprint crop top and briefs",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sprint_kit"
+     }
+    }
+   },
+   "event": "spotlight_caught",
+   "time": "night",
+   "weather": "night_snow",
+   "turn": "",
+   "light": "side",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a tin crescent moon"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "calm.any.1",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 어깨 수평",
+    "en": "she keeps her back straight and her shoulders loose and level, her head held level and unhurried",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_lanternriver",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rt_flapper",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "race_late.bouquet",
+   "time": "night",
+   "turn": "",
+   "ostyle": {
+    "layer": "denim_jacket",
+    "acc": "corsage"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "calm",
+    "second": "drowsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "wake_lake",
+   "ofam": "outdoor",
+   "treeV": 2,
+   "prop": "",
+   "preset": "paddle_kneel_env",
+   "use": "",
+   "posture": "board_kneel",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "od_anorak_skirt",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neon",
+   "shade": "neon_coral",
+   "denier": "d40",
+   "event": "big_bite",
+   "time": "forenoon",
+   "hair": "messy_bun",
+   "turn": "",
+   "ostyle": {
+    "material": "corduroy",
+    "acc": "bucket_hat",
+    "pattern": "plain",
+    "placement": "bottom_only"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "drowsy"
+   },
+   "reaction": {
+    "id": "calm.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿 · 군더더기 없음",
+    "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "kneel_work",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "",
+   "item": "ww_canvas_apron",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_plum",
+   "situ": "undone",
+   "time": "fluorescent",
+   "turn": "right",
+   "ostyle": {
+    "acc": "brooch",
+    "pattern": "plain"
+   },
+   "light": "two_tone",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "flour_cheek",
+   "temper": {
+    "base": "calm",
+    "second": "drowsy"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small sealed glass vial of clear oil at chest height",
+    "a sheltered seaside picnic kitchen beside a quiet tidal swimming cove, a simple mixing bowl on a folded picnic cloth and the water visible behind — While making a seaside snack, she has beaten the egg white too vigorously and a large mound",
+    "a tall clear indoor wind tunnel in a recreational flight hall, padded floor below and a blurred safety grid outside the glass — Discovering that the rising air holds her almost weightless, she impatiently tucks into a seated floating",
+    "a zipline across a forested gorge — seated in the flight harness high above the ground",
+    "a Roman marble bath hall — standing",
+    "a wide salt pan at low tide — holds a small sealed glass vial of clear oil in both hands in front of her",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a night-train sleeper compartment with a narrow berth — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a night river covered with floating paper lanterns — standing",
+    "a calm lake behind a tow boat — kneeling on her paddleboard on calm water",
+    "a perfumer's desk with tiers of small glass bottles — holds a small steel dewar flask of liquid nitrogen spilling white mist over its rim in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "prank",
+   "often": [
+    "race",
+    "pastry",
+    "catch"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "drowsy"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small sealed glass vial of clear oil at chest height",
+    "a sheltered seaside picnic kitchen beside a quiet tidal swimming cove, a simple mixing bowl on a folded picnic cloth and the water visible behind — While making a seaside snack, she has beaten the egg white too vigorously and a large mound",
+    "a tall clear indoor wind tunnel in a recreational flight hall, padded floor below and a blurred safety grid outside the glass — Discovering that the rising air holds her almost weightless, she impatiently tucks into a seated floating",
+    "a zipline across a forested gorge — seated in the flight harness high above the ground",
+    "a Roman marble bath hall — standing",
+    "a wide salt pan at low tide — holds a small sealed glass vial of clear oil in both hands in front of her",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — standing and leaning her upper body forward toward the camera from the hips",
+    "a night-train sleeper compartment with a narrow berth — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a night river covered with floating paper lanterns — standing",
+    "a calm lake behind a tow boat — kneeling on her paddleboard on calm water",
+    "a perfumer's desk with tiers of small glass bottles — holds a small steel dewar flask of liquid nitrogen spilling white mist over its rim in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "race",
+    "pastry",
+    "catch"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "drowsy"
+   }
+  }
+ ]
+}
