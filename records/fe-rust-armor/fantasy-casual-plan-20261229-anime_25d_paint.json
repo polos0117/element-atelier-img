@@ -1,0 +1,468 @@
+{
+ "card": "fe-rust-armor",
+ "world": "fantasy",
+ "seed": 20261229,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:one_punch_man/sheer_robe · situ:strap · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9464
+  },
+  "cosplay": {
+   "rows": 822
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "waterpark_slide",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "strap",
+   "left": "out",
+   "legs": "",
+   "gaze": "up",
+   "item": "sw_dive_longsleeve",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "ostyle": {
+    "material": "glossy_swim"
+   },
+   "staging": "free",
+   "light": "dappled",
+   "moment": "lashes_drops",
+   "wcol": true,
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_henley_long_johns",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "denim",
+   "shade": "black_denim",
+   "event": "el_fe_warmer",
+   "time": "noon",
+   "turn": "",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "acc": "big_bow",
+    "pattern": "paisley"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "on a planted terrace",
+    "details": [
+     "a weather vane"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_waist",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_sheer_robe__lg_kimono_robe",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "one_punch_man",
+    "character": "Fubuki",
+    "cut": "sheer_robe",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    }
+   },
+   "event": "wear_robe_sleeve_cup",
+   "time": "night",
+   "weather": "night_snow",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "at the very center",
+    "details": [
+     "velvet curtains"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_darkroom",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "sw_skate_set",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_ivory",
+   "situ": "strap",
+   "ostyle": {
+    "wear": "sleeves_up",
+    "fit": "relaxed_wide",
+    "acc": "cap_backward",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "paint_streak",
+   "placeParts": {
+    "core": "a photographic darkroom under red safelight",
+    "layout": "at the wet bench",
+    "details": [
+     "a stool",
+     "a sorting table"
+    ]
+   },
+   "wdet": true,
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "earnest.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "목록 들고 한 줄씩",
+    "en": "she checks a written list held in her right hand, her shoulders squared and her head bent to it line by line",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "plane_window",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "table_lean_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "rs_halter_romper",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dawn",
+   "turn": "left",
+   "weather": "spring",
+   "light": "dappled",
+   "depth": "layered",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "gothic",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_top",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gt_poet_shirt",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gust_chase.sun_hat",
+   "turn": "",
+   "ostyle": {
+    "material": "lace_trim"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "the splash pool at the foot of tall twisting water slides — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a photographic darkroom under red safelight — kneeling on the ground",
+    "a window seat in an airplane cabin above the clouds — holds an old rusted iron armor",
+    "a desert oasis at golden hour — sitting on the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "catch",
+    "ferry"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "the splash pool at the foot of tall twisting water slides — standing",
+    "a rooftop or terrace above the town of her element's kingdom — caught at the top of a joyful jump",
+    "a stage under a painted night sky of crystal stars — dropping into a curtain-call curtsy",
+    "a photographic darkroom under red safelight — kneeling on the ground",
+    "a window seat in an airplane cabin above the clouds — holds an old rusted iron armor",
+    "a desert oasis at golden hour — sitting on the ground"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "ferry"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   }
+  }
+ ]
+}

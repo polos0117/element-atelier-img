@@ -1,0 +1,480 @@
+{
+ "card": "fe-rust-armor",
+ "world": "steampunk",
+ "seed": 20261230,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:fate_grand_order/sporty · situ:waist_tied · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9464
+  },
+  "cosplay": {
+   "rows": 822
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_underwater",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_raise_3q",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_resort_shirtdress",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "kind": "raise",
+   "event": "el_obj_armor_turn",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "acc": "shell_necklace"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "door_frame",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "earnest.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "허리 숙여 깍듯이",
+    "en": "she has bowed deeply from the waist, her back perfectly straight",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "squat",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cotton_nightdress",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "chain_off",
+   "time": "dawn",
+   "turn": "",
+   "ostyle": {
+    "layer": "cardigan",
+    "acc": "anklet"
+   },
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a weapon rack",
+     "stacked supply crates"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "crouch",
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "theme_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "chair_cross_prop",
+   "use": "phone_chest",
+   "posture": "sit_chair",
+   "support": "back_seat",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "lap",
+   "legs": "cross_legs",
+   "gaze": "screen_left",
+   "item": "gc_sporty__running_set",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "Morgan",
+    "cut": "sporty",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_sporty__running_set",
+     "design": "cosplay.sporty.running_set",
+     "ko": "스포츠 브라 + 러닝 쇼츠",
+     "en": "a sports bra and tiny split running shorts with an open cropped track jacket",
+     "features": [
+      "act_run",
+      "allure",
+      "cleavage",
+      "collar",
+      "sportswear",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "active",
+      "item": "running_set"
+     }
+    }
+   },
+   "situ": "waist_tied",
+   "time": "noon",
+   "staging": "free",
+   "turn": "left",
+   "weather": "rain",
+   "light": "top",
+   "depth": "layered",
+   "spot": "right_third",
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_shipyard",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "esports_jersey",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "jewel",
+   "shade": "ruby",
+   "event": "site_dust_stripe",
+   "time": "dusk",
+   "hair": "twin_tails",
+   "turn": "",
+   "ostyle": {
+    "acc": "earrings",
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "placeParts": {
+    "core": "a shipyard slipway beside a half-built steel hull",
+    "layout": "at the water's edge",
+    "details": [
+     "towering cranes",
+     "coiled cables",
+     "a concrete ledge"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "lavender_field",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "walk_away",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_varsity",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "kind": "hold",
+   "event": "cap_toss",
+   "time": "neon",
+   "hair": "half_up",
+   "ostyle": {
+    "acc": "belt",
+    "pattern": "plain"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": {
+    "id": "defiant.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "어깨 펴고 턱 내밀어 맞섬",
+    "en": "she has squared her shoulders to it, chin jutted out and her chest pushed forward, holding her ground",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "worm",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "screen_right",
+   "item": "ev_corset_gown",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "lamplight",
+   "hair": "pinned_up",
+   "ostyle": {
+    "fit": "bodycon",
+    "layer": "shawl",
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "heels_kicked",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "layout": "beside the low rim",
+    "details": [
+     "a star-painted pedestal"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "an underwater palace hall behind great glass arches — hangs a small hand lantern on a hook above her",
+    "a military camp tent or ready room in her element's kingdom — caught at the top of a joyful jump",
+    "a themed concept café of pastel booths — lays a fingertip on a smartphone resting on her chest",
+    "a shipyard slipway beside a half-built steel hull — standing",
+    "a rolling lavender field edged with tall sunflowers — carries a camera by its grip at her side",
+    "a circus tent ring under a striped canopy — carries an old rusted iron armor"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "ferry"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "an underwater palace hall behind great glass arches — hangs a small hand lantern on a hook above her",
+    "a military camp tent or ready room in her element's kingdom — caught at the top of a joyful jump",
+    "a themed concept café of pastel booths — lays a fingertip on a smartphone resting on her chest",
+    "a shipyard slipway beside a half-built steel hull — standing",
+    "a rolling lavender field edged with tall sunflowers — carries a camera by its grip at her side",
+    "a circus tent ring under a striped canopy — carries an old rusted iron armor"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "prank",
+   "often": [
+    "catch",
+    "ferry"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "defiant"
+   }
+  }
+ ]
+}
