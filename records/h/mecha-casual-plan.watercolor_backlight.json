@@ -1,0 +1,469 @@
+{
+ "card": "h",
+ "world": "mecha",
+ "seed": 969808617,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:attack_on_titan/bodysuit · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/d0b25dd66d15/element-atelier-img",
+ "shadeRead": "/workspace/scratch/d0b25dd66d15/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "../d0b25dd66d15/element-atelier-img/records",
+   "cuts": 9440
+  },
+  "cosplay": {
+   "rows": 827
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "fitting_room",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_couture_peplum",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "doorbell_rush",
+   "time": "fluorescent",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "neck_ribbon"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "cheerful.gap.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 조용히 생각에",
+    "en": "for once she is quiet and thoughtful, her shoulders dropped and her eyes lowered",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cotton_nightdress",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "secret_letter",
+   "time": "dawn",
+   "hair": "one_side",
+   "turn": "",
+   "ostyle": {
+    "acc": "pearls"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "layout": "by the parapet",
+    "details": [
+     "an iron railing"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cat_paws_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "cat_paws",
+   "left": "cat_paws",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_bodysuit__bodysuit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "attack_on_titan",
+    "character": "Lara Tybur",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bodysuit__bodysuit",
+     "design": "lingerie.bodysuit",
+     "ko": "보디수트",
+     "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "bodysuit"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "night",
+   "staging": "free",
+   "weather": "rain",
+   "light": "side",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a tin crescent moon"
+    ]
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈 속을 들여다보듯",
+    "en": "she peers into the lens with her head cocked and her eyes wide, as if trying to see inside it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_pharmacy",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_pinafore",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "kind": "both",
+   "event": "el_h_dew",
+   "time": "forenoon",
+   "turn": "",
+   "ostyle": {
+    "material": "boucle",
+    "wear": "collar_open"
+   },
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "golf_cart",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_corset_hoodie",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "jewel",
+   "shade": "topaz",
+   "event": "map_fork",
+   "time": "noon",
+   "turn": "",
+   "ostyle": {
+    "material": "ribbed",
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "cheerful.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 젖혀 깔깔 · 어깨 들썩",
+    "en": "she has thrown her head back laughing, her shoulders shaking and her whole upper body rocking with it",
+    "expr": "laughing_open"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "at_prop",
+   "item": "sc_harajuku",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_ivory",
+   "time": "day_indoor",
+   "hair": "hairband",
+   "ostyle": {
+    "material": "velvet",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "foam_shoulder",
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   },
+   "reaction": {
+    "id": "curious.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "멈칫 · 고개 내밀고 손가락질",
+    "en": "she has frozen to stare at something new, her head pushed forward and her left hand pointing straight at it",
+    "expr": "surprised"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a boutique fitting room — standing with her back gently arched and her weight shifted onto one hip",
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a pharmacy dispensing room with a long wooden counter — slots a glass test tube of coloured liquid into a rack on the worktable",
+    "the bench seat of a white golf cart parked at the edge of a sunny green — caught at the top of a joyful jump",
+    "a Roman marble bath hall — holds a small glass vial of pale-blue flame that drifts upward at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "prank",
+   "often": [
+    "catch",
+    "ferry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a boutique fitting room — standing with her back gently arched and her weight shifted onto one hip",
+    "a rooftop or terrace above the town of her element's kingdom — standing at a waist-high railing or sill",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a pharmacy dispensing room with a long wooden counter — slots a glass test tube of coloured liquid into a rack on the worktable",
+    "the bench seat of a white golf cart parked at the edge of a sunny green — caught at the top of a joyful jump",
+    "a Roman marble bath hall — holds a small glass vial of pale-blue flame that drifts upward at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "ferry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "curious"
+   }
+  }
+ ]
+}
