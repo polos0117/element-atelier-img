@@ -3,7 +3,7 @@
  "style": "watercolor_backlight",
  "execution": "element-b-watercolor-db6a",
  "source_commit": "43be01cc9b946c0d9b19eb608bef844fe277b998",
- "phase": "selected_tool_blocked",
+ "phase": "upload_pending",
  "qa_note": "생성 결과는 재생성하지 않음. 선택 전 후보이며 최종 도감 파일명으로 등록하지 않음.",
  "sheet": {
   "size": [
@@ -549,5 +549,25 @@
    "library_file_id": "libfile_fde3_f-d1094e4763308191b9d468960de27b96_98b1a6e2ce088191ba8bb0642c227ef6",
    "file_size_bytes": 25728352
   }
- ]
+ ],
+ "completion_summary": {
+  "card": "b",
+  "style": "watercolor_backlight",
+  "selected_worlds": {
+   "fantasy": 6,
+   "steampunk": 6,
+   "mecha": 6
+  },
+  "final_images": 30,
+  "casual_images": 27,
+  "resumed_successful_calls": 23,
+  "approved_outcome_unknown_retries": 5,
+  "exposure_censorship_regenerations": 0,
+  "anatomy_issues_detected": 0,
+  "plan_checks": {
+   "fantasy": "passed: 8 scene cuts plus own90",
+   "steampunk": "passed: 8 scene cuts plus own90",
+   "mecha": "passed: 8 scene cuts plus own90"
+  }
+ }
 }
