@@ -1,0 +1,463 @@
+{
+ "card": "fe-steel",
+ "world": "fantasy",
+ "seed": 510286522,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:marvel_endgame/winter · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 4696
+  },
+  "cosplay": {
+   "rows": 525
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "travel_ranch",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_flare_tankini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_fe_warmer",
+   "time": "overcast",
+   "turn": "",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 턱 듦",
+    "en": "she has squared her shoulders to it with her chin up and her chest out, owning the moment",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_side_eye",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "top",
+   "right": "floor_front",
+   "left": "head_rest",
+   "legs": "legs_bent_side",
+   "gaze": "screen_right",
+   "item": "hw_henley_long_johns",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "time": "morning",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "pearls"
+   },
+   "staging": "free",
+   "weather": "spring",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "bedhead",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "a low parapet",
+     "a sun lounger"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_winter__wk_shearling",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "marvel_endgame",
+    "character": "Psylocke (Kwannon)",
+    "cut": "winter",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_winter__wk_shearling",
+     "design": "cosplay.winter.wk_shearling",
+     "ko": "오픈 무스탕 + 오프숄더 니트 미니",
+     "en": "an open cropped shearling jacket over an off-shoulder ribbed knit mini dress and thigh-high boots",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "cleavage",
+      "collar"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "winter_knit",
+      "item": "wk_shearling"
+     }
+    }
+   },
+   "event": "snowball_ambush",
+   "time": "night",
+   "weather": "night_snow",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "velvet curtains"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.ev.prank",
+    "sit": "ev.prank",
+    "lead": "base",
+    "gap": false,
+    "ko": "대놓고 · 턱 들고 어깨 폄",
+    "en": "she owns it completely, her chin up and her shoulders back, as if daring anyone to object",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cat_paws_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "elf_costume",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "cozy",
+   "shade": "gingerbread",
+   "event": "jacket_drape",
+   "weather": "autumn",
+   "turn": "",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.face.2",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 휙 · 자신만만한 웃음",
+    "en": "she has tossed her head with a wide, cocky grin, her eyebrows raised in a challenge",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_shipyard",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "up",
+   "item": "yoga_set",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wet",
+   "time": "dawn",
+   "ostyle": {
+    "material": "matte_tech",
+    "fit": "cropped",
+    "layer": "waist_tied",
+    "acc": "cap_backward"
+   },
+   "staging": "free",
+   "turn": "front",
+   "weather": "fog",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "moment": "frost_breath",
+   "placeParts": {
+    "core": "a shipyard slipway beside a half-built steel hull",
+    "layout": "at the water's edge",
+    "details": [
+     "a gangway stair",
+     "a concrete ledge"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": {
+    "id": "bold.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 젖히고 턱 높이",
+    "en": "she throws her shoulders back and lifts her chin high, her chest out and her whole upper body open",
+    "expr": "confident"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "night_bar",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "table_lean_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "ev_bell_bolero_longline",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "ivory_teal",
+   "time": "lamplight",
+   "hair": "tied",
+   "turn": "left",
+   "ostyle": {
+    "acc": "wide_hat",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a marble chess queen",
+    "a private glass-roofed breakfast conservatory, a wicker chair and a retractable slatted footrest surrounded by morning plants — she has extended the chair footrest to settle in with breakfast, but its slats have caught the loose satin",
+    "a sunlit home kitchen beside an open window, with a steaming bamboo tray and a simple pale stone countertop — her handmade shell-shaped dumplings have stuck together in a single absurd chain; as she lifts one with her right-hand",
+    "the crest walkway of a hydroelectric dam — standing at a waist-high railing or sill",
+    "a ryokan guest room — holds a marble chess queen",
+    "a Roman marble bath hall — standing",
+    "an esports arena — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a sunny ranch — sitting on the ground",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her left side",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a sunlit white marble temple — standing",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "a neon-lit bar counter with backlit bottles — holds a polished steel rivet in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a marble chess queen",
+    "a private glass-roofed breakfast conservatory, a wicker chair and a retractable slatted footrest surrounded by morning plants — she has extended the chair footrest to settle in with breakfast, but its slats have caught the loose satin",
+    "a sunlit home kitchen beside an open window, with a steaming bamboo tray and a simple pale stone countertop — her handmade shell-shaped dumplings have stuck together in a single absurd chain; as she lifts one with her right-hand",
+    "the crest walkway of a hydroelectric dam — standing at a waist-high railing or sill",
+    "a ryokan guest room — holds a marble chess queen",
+    "a Roman marble bath hall — standing",
+    "an esports arena — standing",
+    "a military camp tent or ready room in her element's kingdom — standing",
+    "a sunny ranch — sitting on the ground",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her left side",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a sunlit white marble temple — standing",
+    "a shipyard slipway beside a half-built steel hull — standing at a waist-high railing or sill",
+    "a neon-lit bar counter with backlit bottles — holds a polished steel rivet in both hands in front of her"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "seasonal",
+   "temper": {
+    "base": "bold",
+    "second": "tenacious"
+   }
+  }
+ ]
+}
