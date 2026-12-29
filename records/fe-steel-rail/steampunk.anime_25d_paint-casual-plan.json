@@ -1,0 +1,471 @@
+{
+ "card": "fe-steel-rail",
+ "world": "steampunk",
+ "seed": 546331241,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:demon_slayer/slit_gown · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/0d9f8f5d2e74/element-atelier-img",
+ "shadeRead": "/workspace/scratch/0d9f8f5d2e74/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../0d9f8f5d2e74/element-atelier-img/records",
+   "cuts": 9451
+  },
+  "cosplay": {
+   "rows": 820
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "street_bus_stop",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "hip",
+   "left": "down",
+   "legs": "",
+   "gaze": "camera",
+   "item": "rp_police_gown",
+   "expr": "heavy_lidded",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "morning",
+   "hair": "hat",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "pattern": "plain"
+   },
+   "weather": "rain",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "moment": "rain_shoulders",
+   "wdet": true,
+   "temper": {
+    "base": "earnest",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "leg_kick_back_full",
+   "use": "",
+   "posture": "leg_kick_back",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_teddy_romper",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gust_chase.towel",
+   "time": "golden",
+   "turn": "",
+   "ostyle": {
+    "fit": "oversized"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "a stack of towels"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "earnest",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "earnest.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 펴고 고개 듦 · 등 곧게",
+    "en": "she draws her shoulders back and lifts her head, her back perfectly straight and her chin level",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "lie_front",
+   "support": "front_floor",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_slit_gown__tango_dress",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "demon_slayer",
+    "character": "Muzan Kibutsuji",
+    "cut": "slit_gown",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_slit_gown__tango_dress",
+     "design": "costume.tango_dress",
+     "ko": "탱고 드레스",
+     "en": "a backless high-slit tango dress",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "tango_dress"
+     }
+    }
+   },
+   "event": "el_fe_warmer",
+   "time": "night",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a silver ladder"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "earnest.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 반듯 · 정면으로",
+    "en": "she squares her shoulders and straightens her back, facing everything head-on",
+    "expr": "serious"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "sculpture_park",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "horizon",
+   "item": "of_winter_coat_dress",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dusk",
+   "staging": "free",
+   "turn": "front",
+   "weather": "snow",
+   "light": "back",
+   "depth": "flat",
+   "moment": "frost_breath",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "earnest",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "earnest.gap.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 고개 젖히고 늘어짐",
+    "en": "for once she lets go completely: her head tipped back and her shoulders loose with a lazy grin",
+    "expr": "relieved"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_furnace",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_high",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_corset_hoodie",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "pot_boilover",
+   "time": "fluorescent",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "material": "w_heathered_tweed",
+    "acc": "hair_ribbon"
+   },
+   "light": "top",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a steelworks floor beside a glowing blast furnace",
+    "layout": "by the pouring ladle",
+    "details": [
+     "a safety railing",
+     "a concrete ledge"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "calm"
+   },
+   "reaction": {
+    "id": "earnest.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 버티고 끝까지 따라봄",
+    "en": "she has planted herself squarely with her back straight and her shoulders set, following it all the way down with her whole head",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_rear",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "dangle_far",
+   "gaze": "horizon",
+   "item": "bowling_shirt_dress",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pastel",
+   "shade": "pistachio",
+   "situ": "strap",
+   "time": "lamplight",
+   "hair": "tied",
+   "ostyle": {
+    "wear": "collar_open",
+    "acc": "gloves",
+    "pattern": "dot"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "on a frosted balcony",
+    "details": [
+     "carved crystal pillars",
+     "glassy steps",
+     "glowing lanterns"
+    ]
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "calm"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a bus shelter on a quiet street — standing with her back gently arched and her weight shifted onto one hip",
+    "an outdoor bath — standing on one leg",
+    "a stage under a painted night sky of crystal stars — lying on her front",
+    "an open-air sculpture park — holds a steel railway rail",
+    "a steelworks floor beside a glowing blast furnace — standing at a waist-high railing or sill",
+    "an ice palace hall of carved crystal pillars — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "catch"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "calm"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a bus shelter on a quiet street — standing with her back gently arched and her weight shifted onto one hip",
+    "an outdoor bath — standing on one leg",
+    "a stage under a painted night sky of crystal stars — lying on her front",
+    "an open-air sculpture park — holds a steel railway rail",
+    "a steelworks floor beside a glowing blast furnace — standing at a waist-high railing or sill",
+    "an ice palace hall of carved crystal pillars — perched on a ledge or edge"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "lantern",
+    "catch"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "calm"
+   }
+  }
+ ]
+}
