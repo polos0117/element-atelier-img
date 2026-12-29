@@ -145,7 +145,7 @@
   {
    "key": "n",
    "execution": "element-n-watercolor-3e47",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-29T22:26:57.441Z",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-29",
@@ -179,7 +179,7 @@
     "n_mecha_watercolor_backlight_f_casual8.webp"
    ],
    "style": "watercolor_backlight",
-   "phase": "generating_casual",
+   "phase": "complete",
    "selection": {
     "style": "watercolor_backlight",
     "worlds": [
@@ -203,7 +203,36 @@
     "fantasy": 3,
     "steampunk": 6,
     "mecha": 4
-   }
+   },
+   "done_at": "2026-12-29T23:59:33.784Z",
+   "done_by": "element-n-watercolor-3e47",
+   "generated": {
+    "world": 3,
+    "casual": 24,
+    "own90": 3,
+    "total": 30
+   },
+   "verified": {
+    "worlds": 3,
+    "casual": 24,
+    "own90": 3,
+    "total": 30,
+    "thumbnails": 30,
+    "casual_index_rows": 27,
+    "thumbnail_run": 52640644433,
+    "registration_run": 52640820136,
+    "registration_commit": "b74504074a6bd99eddb450cf637a1b045f47b732"
+   },
+   "commits": {
+    "records": "c4ce7cf39340fce3f799f95181cd09dc8482c7de",
+    "images": "061f3a989292671877c3c9a571037d4fd588bbcc"
+   },
+   "delivery": {
+    "sheet_library_file_id": "libfile_fde3_f-95158b8bef7481919827c2c1f12840c6_98b1a6e2ce088191ba8bb0642c227ef6",
+    "preview_library_file_id": "libfile_fde3_f-9c83a21e604081918f04863cd3323af9_98b1a6e2ce088191ba8bb0642c227ef6",
+    "archive_library_file_id": "libfile_fde3_f-523d91fd7034819199e56ea9f19e8b10_98b1a6e2ce088191ba8bb0642c227ef6"
+   },
+   "qa_note": "steampunk casual1 has an extra arm and hand; qa.passed=false with anatomy arm/hand. Original preserved and published under existing review rules. Other deviations recorded. No exposure-based regeneration."
   }
  ]
 }
