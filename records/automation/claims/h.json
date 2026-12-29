@@ -424,13 +424,39 @@
    "date_kst": "2026-12-29",
    "date_utc": "2026-12-29",
    "style": "watercolor_backlight",
-   "stage": "world_candidates",
+   "stage": "awaiting_world_selection",
    "missing": [
     "h_fantasy_watercolor_backlight_f.webp",
     "h_steampunk_watercolor_backlight_f.webp",
     "h_mecha_watercolor_backlight_f.webp"
    ],
-   "note": "Latest main 32eadfc watercolor_backlight v2. Isolated sparse worktrees sharing Git objects; GitHub connector for authenticated non-forced main commit."
+   "note": "Latest main 32eadfc watercolor_backlight v2. Isolated sparse worktrees sharing Git objects; GitHub connector for authenticated non-forced main commit.",
+   "candidate_review": {
+    "count": 18,
+    "per_world": 6,
+    "style": "watercolor_backlight",
+    "styleVersion": "v2",
+    "source_main": "32eadfc",
+    "sheet_library_file_id": "libfile_fde3_f-76f792d4f0bc819182a18c213867421d_98b1a6e2ce088191ba8bb0642c227ef6",
+    "preview_library_file_id": "libfile_fde3_f-eefb830071dc819184a1e40708531779_98b1a6e2ce088191ba8bb0642c227ef6",
+    "archive_library_file_id": "libfile_fde3_f-7c490c7125a08191bf5a214a05eda2d0_98b1a6e2ce088191ba8bb0642c227ef6",
+    "sheet_size": [
+     6312,
+     5194
+    ],
+    "pixel_verification": "18/18 original RGB pixels identical at 1024x1536",
+    "gpt_fill_checks": "6/6 passed",
+    "order": [
+     "ours1",
+     "ours1",
+     "ours2",
+     "ours2",
+     "gpt1",
+     "gpt2"
+    ],
+    "regeneration": false,
+    "note": "All 18 original PNGs, WebPs, actual prompts, UI records, QA and pack preserved in Library checkpoint. Await one selection per fantasy/steampunk/mecha before final upload and casual generation. Visual deviations recorded without regeneration; existing images preserved; data/img.json unchanged."
+   }
   }
  ]
 }
