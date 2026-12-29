@@ -1,0 +1,469 @@
+{
+ "card": "fe-steel-nail",
+ "world": "steampunk",
+ "seed": 2026122902,
+ "tree": 2,
+ "style": "anime_25d_paint",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:tower_of_god/backless · situ:strap · ofree · gfree:swimwear+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9419
+  },
+  "cosplay": {
+   "rows": 817
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "spa_footbath",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "strap_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "strap",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "lg_sheer_tulle_cape",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "staging": "free",
+   "turn": "left",
+   "light": "dappled",
+   "moment": "water_trail",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cotton_nightdress",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "giant_bubble",
+   "time": "dawn",
+   "turn": "",
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "layout": "beside the cook fire",
+    "details": [
+     "a weapon rack"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "frugal.ev",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "작게 끄덕 · 담담",
+    "en": "she takes it in her stride with a small contented nod, her shoulders settled",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "gyaru_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_backless__sundress_backless",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "tower_of_god",
+    "character": "Garam Zahard",
+    "cut": "backless",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_backless__sundress_backless",
+     "design": "resort.sundress_backless",
+     "ko": "등 파인 선드레스",
+     "en": "a backless halter sundress with a short flared hem and espadrilles",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "resort",
+      "item": "sundress_backless"
+     }
+    }
+   },
+   "event": "el_obj_nail_frame",
+   "time": "day_indoor",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an editorial photo studio",
+    "layout": "out on the white sweep",
+    "details": [
+     "a posing stool"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "edge_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "window",
+   "item": "ed_cape_suit",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "strap",
+   "time": "dusk",
+   "ostyle": {
+    "material": "w_taffeta",
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "rain",
+   "light": "low_warm",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an old stone chapel",
+    "layout": "at the altar steps",
+    "details": [
+     "a stained-glass window"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "earnest.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "반듯이 작게 인사",
+    "en": "she keeps her back straight and gives a small polite bow to someone just out of frame",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "tram_stop",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "beaded_mini",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "neon",
+   "shade": "neon_coral",
+   "event": "wear_sequin_one",
+   "time": "neon",
+   "ostyle": {
+    "acc": "opera_gloves",
+    "placement": "contrast_trim"
+   },
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "earnest.ev.wonder",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "곧게 멈춰 고개 숙여 살핌",
+    "en": "she has stopped with her back straight and her head bent attentively toward it, her shoulders square",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_darkroom",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "shelf_high_look",
+   "use": "",
+   "posture": "reach_up",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "floor",
+   "right": "reach_high",
+   "left": "natural",
+   "legs": "",
+   "gaze": "down",
+   "item": "sc_harajuku",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pop",
+   "shade": "white_lilac",
+   "hair": "side_tail",
+   "ostyle": {
+    "material": "lace_trim",
+    "acc": "lace_gloves",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "light": "top",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "paint_streak",
+   "placeParts": {
+    "core": "a photographic darkroom under red safelight",
+    "layout": "at the wet bench",
+    "details": [
+     "prints clipped to a line overhead",
+     "brown chemical bottles"
+    ]
+   },
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   },
+   "reaction": {
+    "id": "earnest.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "목록 들고 한 줄씩",
+    "en": "she checks a written list held in her left hand, her shoulders squared and her head bent to it line by line",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a hot-spring town footbath under a wooden roof — standing",
+    "a military camp tent or ready room in her element's kingdom — caught at the top of a joyful jump",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "an old stone chapel lit by candles — holds a steel nail",
+    "a tram stop on a leafy boulevard — standing",
+    "a photographic darkroom under red safelight — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "rush",
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "swimwear",
+   "gsitu": "free",
+   "recent": [
+    "the main square of her element's kingdom — holds a polished steel rivet in both hands in front of her",
+    "a private breakfast alcove with a small tiered cake stand on a round table and tall morning windows, the rest of the room soft and out of focus — she is sneaking the last little pastry from the cake stand, but a cluster of steel teaspoons",
+    "a glass funicular carriage travelling above a sunlit hillside orchard, a cushioned window bench, receding cables and the green valley below — she confidently braces one heel against the carriage floor and squeezes a freshly peeled orange",
+    "a desert oasis at golden hour — standing",
+    "a leafy zoo walkway with a low stone wall and a wooden railing — holds a polished steel rivet at chest height",
+    "a mint vault of stacked gold bars — standing",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — dropping into a curtain-call curtsy",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "a hot-spring town footbath under a wooden roof — standing",
+    "a military camp tent or ready room in her element's kingdom — caught at the top of a joyful jump",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "an old stone chapel lit by candles — holds a steel nail",
+    "a tram stop on a leafy boulevard — standing",
+    "a photographic darkroom under red safelight — standing close to a high shelf or line"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern"
+   ],
+   "temper": {
+    "base": "earnest",
+    "second": "frugal"
+   }
+  }
+ ]
+}
