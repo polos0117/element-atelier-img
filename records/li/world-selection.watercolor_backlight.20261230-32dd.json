@@ -4,7 +4,7 @@
  "style": "watercolor_backlight",
  "style_version": "v2",
  "execution": "li-watercolor-32dd",
- "phase": "awaiting_world_selection",
+ "phase": "selected",
  "source_main": "8428a3af6a8994a44c6d7a477cdb529d4d715f08",
  "rules_read": [
   "AGENTS.md",
@@ -263,5 +263,37 @@
   "findings": 3,
   "anatomy_issues_detected": 0
  },
- "note": "Awaiting world selections; candidates are preserved in the saved checkpoint. Final world images and catalog registration follow the user's selection."
+ "note": "Awaiting world selections; candidates are preserved in the saved checkpoint. Final world images and catalog registration follow the user's selection.",
+ "selected_worlds": {
+  "fantasy": 6,
+  "steampunk": 5,
+  "mecha": 5
+ },
+ "selection": "6 5 5",
+ "selected_at_kst": "2026-12-30",
+ "completion_summary": {
+  "selected_worlds": {
+   "fantasy": 6,
+   "steampunk": 5,
+   "mecha": 5
+  },
+  "final_images": 30,
+  "casual_images": 27,
+  "casual_generation_calls": 28,
+  "required_redraws": [
+   {
+    "slot": "steampunk-casual3",
+    "reason": "visible moon disc, watercolor_backlight v2",
+    "first_original_preserved": true
+   }
+  ],
+  "exposure_censorship_regenerations": 0,
+  "anatomy_issues_detected": 0,
+  "qa_findings": 9,
+  "plan_checks": {
+   "fantasy": "passed: 8 scene cuts + own90",
+   "steampunk": "passed: 8 scene cuts + own90",
+   "mecha": "passed: 8 scene cuts + own90"
+  }
+ }
 }

@@ -1,0 +1,457 @@
+{
+ "card": "li",
+ "world": "fantasy",
+ "seed": 20261230,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:demon_slayer/knit · situ:waist_tied · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "../usage-shared",
+ "shadeRead": "../usage-shared",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "usage-shared/records",
+   "cuts": 9473
+  },
+  "cosplay": {
+   "rows": 836
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_oasis",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "spin_twirl_full",
+   "use": "",
+   "posture": "spin_twirl",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_fan_pleat",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "kite_tug",
+   "hair": "tucked",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "layer": "boyfriend_shirt"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.festive",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_gingham_pj",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_li_toycar",
+   "time": "overcast",
+   "turn": "",
+   "ostyle": {
+    "material": "lace_trim",
+    "fit": "oversized",
+    "layer": "apron",
+    "placement": "accent_repeat"
+   },
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "a sun lounger",
+     "floor cushions"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "amuse_coaster",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "sideways_lookback",
+   "use": "",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_knit__knit_dress_longboots",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "demon_slayer",
+    "character": "Tanjiro Kamado",
+    "cut": "knit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_knit__knit_dress_longboots",
+     "design": "cosplay.knit.knit_dress_longboots",
+     "ko": "등 파인 니트 미니 + 롱부츠",
+     "en": "a backless halter knit mini dress with knee-high suede boots",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "everyday",
+      "item": "knit_dress_longboots"
+     }
+    }
+   },
+   "time": "dusk",
+   "weather": "snow",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "temper": {
+    "base": "fiery",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "fiery.camera.4",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "얼른 찍으라는 듯 찡그림",
+    "en": "she scowls at the lens with her brows slammed down, impatient for the shot to be over",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "listening_room",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "",
+   "preset": "flower_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ad_mountain",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_plum",
+   "denier": "d60",
+   "event": "book_doze",
+   "time": "fluorescent",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_ribbon",
+    "pattern": "plain",
+    "placement": "piping"
+   },
+   "light": "top",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.face.1",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "걱정스러운 눈썹 · 고개 기울임",
+    "en": "her brows are lifted with concern, her head tilted gently as if checking that all is well",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_pharmacy",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "screen_left",
+   "item": "yukata_daily",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dawn",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "fog",
+   "light": "low_warm",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "fiery",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "fiery.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "돌아서서 손가락으로 따짐",
+    "en": "she has rounded on someone just out of frame, her left hand jabbing a finger at them, her shoulders pushed forward",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "bridal",
+   "treeV": 2,
+   "prop": "",
+   "preset": "wall_hair",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "hair_tuck",
+   "left": "out",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "br_jumpsuit",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "waist_tied",
+   "time": "night",
+   "ostyle": {
+    "acc": "opera_gloves"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "night_snow",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "frost_breath",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "fiery",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a rooftop or terrace above the town of her element's kingdom — sitting on the ground",
+    "a summer solstice water-play festival beside a public outdoor pool, floating flower wreaths and striped fabric bunting above the deck; the sky has no visible sun or moon — She ducks laughing beneath a ceremonial arc of cool water thrown",
+    "a quiet coastal tidal causeway at low tide, smooth stepping stones crossing shallow clear pools, a folded picnic cloth on a dry rock and a hazy far shore — She pauses mid-step to listen to the sea through an empty spiral shell held near",
+    "a brewery hall of copper kettles — perched on a ledge or edge",
+    "a paper marbling studio — holds a small glass vial of pale-blue flame that drifts upward up beside her face",
+    "a circus tent ring under a striped canopy — sitting on the ground",
+    "a themed concept café of pastel booths — plays with a game controller in both hands",
+    "a forest path in her element's kingdom — standing",
+    "a desert oasis at golden hour — spinning on the spot mid-turn",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "the plaza at the foot of a roller coaster — seated sideways on a stool or bench",
+    "a hushed music listening room — standing",
+    "a pharmacy dispensing room with a long wooden counter — holds a small sealed glass vial of clear oil at chest height",
+    "the deck of a tall wooden sailing ship at sea — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "ferry"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a rooftop or terrace above the town of her element's kingdom — sitting on the ground",
+    "a summer solstice water-play festival beside a public outdoor pool, floating flower wreaths and striped fabric bunting above the deck; the sky has no visible sun or moon — She ducks laughing beneath a ceremonial arc of cool water thrown",
+    "a quiet coastal tidal causeway at low tide, smooth stepping stones crossing shallow clear pools, a folded picnic cloth on a dry rock and a hazy far shore — She pauses mid-step to listen to the sea through an empty spiral shell held near",
+    "a brewery hall of copper kettles — perched on a ledge or edge",
+    "a paper marbling studio — holds a small glass vial of pale-blue flame that drifts upward up beside her face",
+    "a circus tent ring under a striped canopy — sitting on the ground",
+    "a themed concept café of pastel booths — plays with a game controller in both hands",
+    "a forest path in her element's kingdom — standing",
+    "a desert oasis at golden hour — spinning on the spot mid-turn",
+    "a rooftop or terrace above the town of her element's kingdom — lying on her front",
+    "the plaza at the foot of a roller coaster — seated sideways on a stool or bench",
+    "a hushed music listening room — standing",
+    "a pharmacy dispensing room with a long wooden counter — holds a small sealed glass vial of clear oil at chest height",
+    "the deck of a tall wooden sailing ship at sea — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "catch",
+    "ferry"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "caring"
+   }
+  }
+ ]
+}
