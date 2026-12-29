@@ -419,12 +419,12 @@
   {
    "key": "h",
    "execution": "element-h-watercolor-969808",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-29T14:15:39.775Z",
    "date_kst": "2026-12-29",
    "date_utc": "2026-12-29",
    "style": "watercolor_backlight",
-   "stage": "casual_generation",
+   "stage": "registered",
    "missing": [
     "h_fantasy_watercolor_backlight_f.webp",
     "h_steampunk_watercolor_backlight_f.webp",
@@ -462,7 +462,48 @@
     "steampunk": 1,
     "mecha": 5
    },
-   "selection_message": "6 1 5"
+   "selection_message": "6 1 5",
+   "result_sheet_library_file_id": "libfile_fde3_f-67469e5c48bc81919fde8f748fb8ee34_98b1a6e2ce088191ba8bb0642c227ef6",
+   "result_preview_library_file_id": "libfile_fde3_f-d0edb8c60ffc8191892335de3f2a2476_98b1a6e2ce088191ba8bb0642c227ef6",
+   "result_archive_library_file_id": "libfile_fde3_f-ac6acb07492c819181ecb81af670a338_98b1a6e2ce088191ba8bb0642c227ef6",
+   "new_images": 30,
+   "casual_per_world": 9,
+   "done_at": "2026-12-29T15:29:59.013Z",
+   "done_by": "element-h-watercolor-969808",
+   "validation": {
+    "registered_worlds": 3,
+    "registered_casual_per_world": {
+     "fantasy": 9,
+     "steampunk": 9,
+     "mecha": 9
+    },
+    "registered_total": 30,
+    "previous_styles": "all preserved unchanged",
+    "registration_commit": "8428a3af6a8994a44c6d7a477cdb529d4d715f08",
+    "thumbnail_workflow": {
+     "id": 52551653482,
+     "conclusion": "success"
+    },
+    "registration_workflow": {
+     "id": 52551844014,
+     "conclusion": "success"
+    },
+    "remote_image_hashes": "30/30 matched",
+    "remote_record_hashes": "33/33 matched",
+    "thumbnail_count": 30,
+    "plan_checks": "3/3 passed",
+    "references": "27/27 selected-world references",
+    "image_commit": "0fac0cde58b49d65bd794dfc5ec433a68f166e77",
+    "records_commit": "a13692b6d2aa0cd085b05bad9d51dc8782533a89",
+    "exposure_regenerations": 0,
+    "light_rule_regenerations": 1
+   },
+   "qa": {
+    "records": 30,
+    "anatomy": "30/30 no clear principal-figure limb disconnections observed; cropped/obscured parts documented",
+    "deviations_recorded": true,
+    "note": "Visual differences retained in individual QA. Initial steampunk casual1 moon-containing source preserved in archive; replacement required by watercolor_backlight v2, no exposure-driven regeneration."
+   }
   }
  ]
 }
