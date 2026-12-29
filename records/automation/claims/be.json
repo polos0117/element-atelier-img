@@ -317,12 +317,12 @@
   {
    "key": "be",
    "execution": "element-be-watercolor-326ae5",
-   "status": "working",
+   "status": "complete",
    "style": "watercolor_backlight",
    "claimed_at": "2026-12-29T16:48:35.542Z",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-29",
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "local_worktree": "/workspace/scratch/326ae5eea61c/element-atelier",
    "pack": "/workspace/scratch/326ae5eea61c/be-pack",
    "candidate_count": 18,
@@ -330,7 +330,7 @@
    "preview_library_file_id": "libfile_fde3_f-7df36c79932081918a2047b8fca0e3e7_98b1a6e2ce088191ba8bb0642c227ef6",
    "checkpoint_library_file_id": "libfile_fde3_f-202465014b8c819196f68ae91578f06c_98b1a6e2ce088191ba8bb0642c227ef6",
    "selection_record": "records/be/world-selection.watercolor_backlight.20261230-326ae5.json",
-   "note": "Selection 1/1/5; all 27 casual/own images completed. Existing 14 casual/own originals retained; no successful image regenerated.",
+   "note": "Selection 1/1/5: 30 images registered, 30 thumbnails verified; 14 recovered originals retained, no successful generation repeated.",
    "selection": {
     "fantasy": 1,
     "steampunk": 1,
@@ -342,7 +342,31 @@
     "casual": 24,
     "own": 3,
     "registration_total": 30
-   }
+   },
+   "image_commit": "0935a5e8b516a3b0b3898d91f5cd08f505cc82d2",
+   "records_commit": "cd39d0faac19e60a2d6100fe83e5432bd82278e2",
+   "thumbnail_run": 52581452184,
+   "registration_run": 52581646070,
+   "result_sheet_library_file_id": "libfile_fde3_f-bb9b2e1ca5f88191b9463e7198c5c187_98b1a6e2ce088191ba8bb0642c227ef6",
+   "final_archive_library_file_id": "libfile_fde3_f-1a3542dbf5b0819190294e8d9f06e753_98b1a6e2ce088191ba8bb0642c227ef6",
+   "registered": {
+    "worlds": 3,
+    "casual": 24,
+    "own": 3,
+    "total": 30,
+    "thumbnails": 30
+   },
+   "verification": {
+    "expected": 30,
+    "registered": 30,
+    "missing_registration": [],
+    "wrong_shard": [],
+    "thumbnails": 30,
+    "missing_thumbnails": []
+   },
+   "registration_commit": "2901414d85423699c4162151da398124a0d1ec49",
+   "done_at": "2026-12-29T18:10:28.713Z",
+   "done_by": "element-be-watercolor-326ae5"
   }
  ]
 }
