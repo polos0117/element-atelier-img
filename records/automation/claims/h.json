@@ -379,13 +379,37 @@
    "date_kst": "2026-12-29",
    "date_utc": "2026-12-29",
    "style": "watercolor_backlight",
-   "stage": "world_candidates",
+   "stage": "awaiting_world_selection",
    "missing": [
     "h_fantasy_watercolor_backlight_f.webp",
     "h_steampunk_watercolor_backlight_f.webp",
     "h_mecha_watercolor_backlight_f.webp"
    ],
-   "note": "World selection first; Git HTTPS push authentication unavailable, connected GitHub used to commit claim."
+   "note": "World selection first; Git HTTPS push authentication unavailable, connected GitHub used to commit claim.",
+   "candidate_review": {
+    "count": 18,
+    "per_world": 6,
+    "style": "watercolor_backlight",
+    "sheet_library_file_id": "libfile_fde3_f-35e439de9d008191b844e7071fa8030d_98b1a6e2ce088191ba8bb0642c227ef6",
+    "preview_library_file_id": "libfile_fde3_f-f517928489f08191be4f8a5f9898f972_98b1a6e2ce088191ba8bb0642c227ef6",
+    "archive_library_file_id": "libfile_fde3_f-cee5c04a4e488191ae8c0f25e2ddc7ca_98b1a6e2ce088191ba8bb0642c227ef6",
+    "sheet_size": [
+     6312,
+     5194
+    ],
+    "pixel_verification": "18/18 original RGB pixels identical at 1024x1536",
+    "gpt_fill_checks": "6/6 passed",
+    "order": [
+     "ours1",
+     "ours1",
+     "ours2",
+     "ours2",
+     "gpt1",
+     "gpt2"
+    ],
+    "regeneration": false,
+    "note": "All original PNGs, WebPs, prompts, UI records and QA preserved in Library checkpoint. Await one selection per fantasy, steampunk, mecha before uploading selected images and generating casuals. Existing files preserved; data/img.json unchanged."
+   }
   }
  ]
 }
