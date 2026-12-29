@@ -322,7 +322,7 @@
     "he_mecha_watercolor_backlight_f_casual8.webp"
    ],
    "style": "watercolor_backlight",
-   "stage": "awaiting_selection",
+   "stage": "awaiting_registration",
    "candidate_count": 18,
    "rules_commit": "8428a3af6a8994a44c6d7a477cdb529d4d715f08",
    "style_version": "v2",
@@ -346,7 +346,24 @@
     "regeneration_reason": "Visible eclipse rim violates watercolor_backlight v2; originals retained",
     "exposure_regeneration": false
    },
-   "note": "Awaiting user's fantasy, steampunk, mecha selections. No representative world images registered yet. Shared Git data reused; sparse worktree. QA deviations preserved in embedded manifest and ZIP."
+   "note": "30 images completed. Specific pose/outfit/gaze deviations retained in QA. One daily sun-disc retry and one invalid prompt-path career attempt preserved and excluded. Awaiting automatic thumbnails and registration.",
+   "world_selection": {
+    "fantasy": 5,
+    "steampunk": 1,
+    "mecha": 3
+   },
+   "selection_reply": "5 1 3",
+   "generated_worlds": 3,
+   "generated_casual": 27,
+   "world_image_commit": "15e53c5c4fac7520a1f15ba83f1a660fc3d1187a",
+   "casual_image_commit": "31e426cd378ab37bbd896c1b11c1c22fe18bc8d6",
+   "validation": {
+    "casual_plan_checks": "3/3 passed",
+    "dimensions": "30/30 correct aspect ratios; larger square originals resized to 1024x1024",
+    "reference_images": "correct selected image attached to each daily edit",
+    "anatomy_issues_observed": 0,
+    "exposure_regeneration": false
+   }
   }
  ]
 }
