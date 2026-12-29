@@ -62,7 +62,7 @@
   {
    "key": "fe-steel",
    "execution": "steel-20261229-ffb8ffa0",
-   "status": "blocked",
+   "status": "released",
    "claimed_at": "2026-12-28T23:20:00Z",
    "date_kst": "2026-12-29",
    "date_utc": "2026-12-28",
@@ -107,7 +107,63 @@
     "mecha": "ours2"
    },
    "reason": "선택 3/3/3 확정. 이전 임시 작업 폴더와 원본 소실, Library 저장은 용량 초과로 실패. 저장 파일 검색에서도 해당 fe-steel 시트·체크포인트 없음. 원본 또는 원본해상도 시트 재첨부 필요. 임의 재생성하지 않음.",
-   "blocked_at": "2026-12-29T02:06:01.100Z"
+   "blocked_at": "2026-12-29T02:06:01.100Z",
+   "approval": "사용자가 선택한 세계컷 원본 세 장을 재첨부하여 복구 후 작업 재개 요청",
+   "released_by": "steel-20261229-ffb8ffa0",
+   "released_at": "2026-12-29T02:11:23.597Z"
+  },
+  {
+   "key": "fe-steel",
+   "execution": "steel-20261229-ffb8ffa0",
+   "status": "working",
+   "claimed_at": "2026-12-29T02:11:23.597Z",
+   "date_kst": "2026-12-29",
+   "date_utc": "2026-12-29",
+   "missing": [
+    "fe-steel_fantasy_anime_25d_paint_f.webp",
+    "fe-steel_fantasy_anime_25d_paint_f_casual1.webp",
+    "fe-steel_fantasy_anime_25d_paint_f_casual2.webp",
+    "fe-steel_fantasy_anime_25d_paint_f_casual3.webp",
+    "fe-steel_fantasy_anime_25d_paint_f_casual4.webp",
+    "fe-steel_fantasy_anime_25d_paint_f_casual5.webp",
+    "fe-steel_fantasy_anime_25d_paint_f_casual6.webp",
+    "fe-steel_fantasy_anime_25d_paint_f_casual7.webp",
+    "fe-steel_fantasy_anime_25d_paint_f_casual8.webp",
+    "fe-steel_steampunk_anime_25d_paint_f.webp",
+    "fe-steel_steampunk_anime_25d_paint_f_casual1.webp",
+    "fe-steel_steampunk_anime_25d_paint_f_casual2.webp",
+    "fe-steel_steampunk_anime_25d_paint_f_casual3.webp",
+    "fe-steel_steampunk_anime_25d_paint_f_casual4.webp",
+    "fe-steel_steampunk_anime_25d_paint_f_casual5.webp",
+    "fe-steel_steampunk_anime_25d_paint_f_casual6.webp",
+    "fe-steel_steampunk_anime_25d_paint_f_casual7.webp",
+    "fe-steel_steampunk_anime_25d_paint_f_casual8.webp",
+    "fe-steel_mecha_anime_25d_paint_f.webp",
+    "fe-steel_mecha_anime_25d_paint_f_casual1.webp",
+    "fe-steel_mecha_anime_25d_paint_f_casual2.webp",
+    "fe-steel_mecha_anime_25d_paint_f_casual3.webp",
+    "fe-steel_mecha_anime_25d_paint_f_casual4.webp",
+    "fe-steel_mecha_anime_25d_paint_f_casual5.webp",
+    "fe-steel_mecha_anime_25d_paint_f_casual6.webp",
+    "fe-steel_mecha_anime_25d_paint_f_casual7.webp",
+    "fe-steel_mecha_anime_25d_paint_f_casual8.webp"
+   ],
+   "selection": {
+    "fantasy": 3,
+    "steampunk": 3,
+    "mecha": 3
+   },
+   "selection_design": {
+    "fantasy": "ours2",
+    "steampunk": "ours2",
+    "mecha": "ours2"
+   },
+   "source_library_ids": [
+    "libfile_fde3_f-44acedfd84388191868238fdca9a49d6_98b1a6e2ce088191ba8bb0642c227ef6",
+    "libfile_fde3_f-6ec9a635b4108191b6df174a9d31e448_98b1a6e2ce088191ba8bb0642c227ef6",
+    "libfile_fde3_f-1ddcec652ec0819196d28b37a6ead936_98b1a6e2ce088191ba8bb0642c227ef6"
+   ],
+   "note": "첨부한 3/3/3 세계컷을 기준으로 재개; 재생성 없음"
   }
  ]
 }
