@@ -167,7 +167,7 @@
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-30",
    "style": "watercolor_backlight",
-   "phase": "world-candidates",
+   "phase": "awaiting-world-selection",
    "missing": [
     "o_fantasy_watercolor_backlight_f.webp",
     "o_fantasy_watercolor_backlight_f_casual1.webp",
@@ -196,7 +196,37 @@
     "o_mecha_watercolor_backlight_f_casual6.webp",
     "o_mecha_watercolor_backlight_f_casual7.webp",
     "o_mecha_watercolor_backlight_f_casual8.webp"
-   ]
+   ],
+   "candidate_count": 18,
+   "regenerations": 0,
+   "source_main": "b74504074a6bd99eddb450cf637a1b045f47b732",
+   "selection": {
+    "worlds": [
+     "fantasy",
+     "steampunk",
+     "mecha"
+    ],
+    "numbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "sheet_library_file_id": "libfile_fde3_f-0e13aabd6dec8191ac36e807fbcf3bf7_98b1a6e2ce088191ba8bb0642c227ef6",
+    "preview_library_file_id": "libfile_fde3_f-1a58d17e0b2881918824c2e3ec537b9e_98b1a6e2ce088191ba8bb0642c227ef6",
+    "checkpoint_library_file_id": "libfile_fde3_f-84aa1d5950008191b430c822c73d9a48_98b1a6e2ce088191ba8bb0642c227ef6"
+   },
+   "qa_notes": [
+    "steampunk 5: three arms; marked on sheet, original retained",
+    "mecha 3 and 6: thigh plating missing",
+    "some steampunk gauges contain small number markings"
+   ],
+   "publication": {
+    "world_assets_registered": false,
+    "note": "Await user world-number selections before world registration and casual generation. Terminal Git push authentication unavailable; claim saved through authenticated GitHub connector."
+   }
   }
  ]
 }
