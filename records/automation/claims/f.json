@@ -161,7 +161,7 @@
   {
    "key": "f",
    "execution": "fluorine-watercolor-20261230",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-30T11:17:51.077Z",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-30",
@@ -195,7 +195,7 @@
     "f_mecha_watercolor_backlight_f_casual8.webp"
    ],
    "style": "watercolor_backlight",
-   "phase": "casual-generated-awaiting-registration",
+   "phase": "final_30_registered",
    "selection": {
     "style": "watercolor_backlight",
     "count": 18,
@@ -223,11 +223,60 @@
      "steampunk": 5,
      "mecha": 5
     },
-    "user_message": "5 5 5"
+    "user_message": "5 5 5",
+    "complete_sheet_library_file_id": "libfile_fde3_f-a1b6d0cf31948191843b6ad1981fd15c_98b1a6e2ce088191ba8bb0642c227ef6",
+    "complete_preview_library_file_id": "libfile_fde3_f-511c4f7c266c81918748e58a698b6f65_98b1a6e2ce088191ba8bb0642c227ef6",
+    "complete_bundle_library_file_id": "libfile_fde3_f-8079dd66ddfc81918c46a27ea72282cf_98b1a6e2ce088191ba8bb0642c227ef6"
    },
    "generated_assets": 30,
    "casual_generated": 27,
-   "regenerations": 0
+   "regenerations": 0,
+   "done_at": "2026-12-30T12:37:45.753Z",
+   "done_by": "fluorine-watercolor-20261230",
+   "final_images": 30,
+   "verified_added_images": 30,
+   "completion": {
+    "registration_commit": "c6057eaaccd4d8d6b4648b1228a84048fd930a93",
+    "registered_images": 30,
+    "worlds": {
+     "fantasy": {
+      "world": true,
+      "casual": 9,
+      "own90": true
+     },
+     "steampunk": {
+      "world": true,
+      "casual": 9,
+      "own90": true
+     },
+     "mecha": {
+      "world": true,
+      "casual": 9,
+      "own90": true
+     }
+    },
+    "thumbnail_count": 30,
+    "thumbnail_workflow": {
+     "id": 52749376895,
+     "conclusion": "success"
+    },
+    "registration_workflow": {
+     "id": 52749340951,
+     "conclusion": "success"
+    },
+    "image_commit": "ea84774ff37200ffa6e7142147c78d288a0b2edc",
+    "records_commit": "d470500565e1fba9cfe33a6eab40ec6507e20546",
+    "regenerated_returned_images": false,
+    "image_storage_warning": {
+     "reported_site_mb": 1151,
+     "threshold_mb": 900,
+     "workflow_run": 52749376895
+    },
+    "casual_index_commit": "8743b3e24365d24ba35958e3697a835d42d6b700",
+    "casual_index_rows": 27,
+    "preserved_other_index_rows": 9749,
+    "casual_index_validation": "Official generator and casual-index tests passed; conflicting workflow publication resolved with a non-forced ref update."
+   }
   }
  ]
 }
