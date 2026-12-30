@@ -1,0 +1,458 @@
+{
+ "card": "mg",
+ "world": "steampunk",
+ "seed": 1230223,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:fate_grand_order/formal · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "shadeRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../9e2345936322/element-atelier-img/records",
+   "cuts": 5146
+  },
+  "cosplay": {
+   "rows": 571
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "camper_van",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_walk",
+   "use": "",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "lg_min_scoop",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gift_given.lantern",
+   "time": "neon",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_rear",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_slouch_sweater_dress",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "event": "el_mg_tree",
+   "time": "golden",
+   "hair": "tucked",
+   "ostyle": {
+    "acc": "anklet"
+   },
+   "light": "dappled",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "layout": "in a ready room",
+    "details": [
+     "a brazier"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "shy.gap.2",
+    "sit": "ev.festive",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 턱 들고 활짝 자랑",
+    "en": "for once she is bursting with it: her chin up, her shoulders back and a huge proud grin on her face",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vside_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "v_side",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_formal__halter_evening",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "Scheherazade",
+    "cut": "formal",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_formal__halter_evening",
+     "design": "cosplay.formal.halter_evening",
+     "ko": "플런지 홀터 가운",
+     "en": "a floor-length halter gown with a plunging neckline and a deeply open back",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "evening",
+      "item": "halter_evening"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "day_indoor",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an editorial photo studio",
+    "details": [
+     "a posing stool",
+     "a rolling clothes rack"
+    ]
+   },
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_pharmacy",
+   "ofam": "dongtan",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "dongtan_tube_leggings",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "mono",
+   "shade": "black_ivory",
+   "denier": "d40",
+   "time": "fluorescent",
+   "ostyle": {
+    "material": "washed_denim",
+    "pattern": "plain"
+   },
+   "light": "two_tone",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "low_small"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_chapel",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vsign_close",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "face_close",
+   "body": "front",
+   "head": "tilt",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "silk_robe_slip",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "hide_peek",
+   "time": "dusk",
+   "turn": "",
+   "ostyle": {
+    "acc": "statement_necklace"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "placeParts": {
+    "core": "an old stone chapel",
+    "details": [
+     "stone pillars",
+     "a small organ"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "street_office",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "table_lean_use",
+   "use": "",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "wk_giant_scarf_knit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "camel_argyle",
+   "event": "fam_wk_static_hair",
+   "turn": "",
+   "ostyle": {
+    "material": "corduroy",
+    "wear": "layer_peek",
+    "acc": "hair_ribbon",
+    "pattern": "plain",
+    "placement": "tonal_layers"
+   },
+   "light": "back",
+   "depth": "layered",
+   "view": "foreground",
+   "spot": "left_third",
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "the open side door of a camper van parked by a lake at night — walking",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "a pharmacy dispensing room with a long wooden counter — carries a short coil of silvery magnesium ribbon tied low at her side",
+    "an old stone chapel lit by candles — standing",
+    "a modern glass-walled office at dusk — tunes a small ukulele"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "the open side door of a camper van parked by a lake at night — walking",
+    "a military camp tent or ready room in her element's kingdom — sitting on the ground",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — seated on a chair",
+    "a pharmacy dispensing room with a long wooden counter — carries a short coil of silvery magnesium ribbon tied low at her side",
+    "an old stone chapel lit by candles — standing",
+    "a modern glass-walled office at dusk — tunes a small ukulele"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   }
+  }
+ ]
+}

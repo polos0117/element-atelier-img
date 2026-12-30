@@ -1,0 +1,473 @@
+{
+ "card": "mg",
+ "world": "mecha",
+ "seed": 1230224,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:bleach/bodysuit · situ:wind · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "shadeRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "../9e2345936322/element-atelier-img/records",
+   "cuts": 5146
+  },
+  "cosplay": {
+   "rows": 571
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_temple",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "curtsy_full",
+   "use": "",
+   "posture": "curtsy",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "front_lace_corset",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "snowball_ambush",
+   "time": "overcast",
+   "hair": "hat",
+   "turn": "",
+   "ostyle": {
+    "material": "embroidery",
+    "acc": "bangles"
+   },
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "cheerful.ev.prank",
+    "sit": "ev.prank",
+    "lead": "second",
+    "gap": false,
+    "ko": "웃음 참느라 어깨 들썩",
+    "en": "she is barely holding in her giggles, her shoulders shaking and her eyes creased",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_roof",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "robe_morning",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_mg_footbath",
+   "time": "night",
+   "hair": "tucked",
+   "ostyle": {
+    "material": "crinkle_silk",
+    "fit": "oversized",
+    "acc": "anklet"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a rooftop in her element's kingdom",
+    "details": [
+     "a low parapet",
+     "a weather vane"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "shy.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 작게 말고 고개 푹",
+    "en": "she has made herself as small as she can, shoulders curled forward and her head ducked low",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "boardgame_cafe",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "window",
+   "item": "gc_bodysuit__bodysuit",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "bleach",
+    "character": "Sosuke Aizen",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bodysuit__bodysuit",
+     "design": "lingerie.bodysuit",
+     "ko": "보디수트",
+     "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "bodysuit"
+     }
+    }
+   },
+   "time": "morning",
+   "staging": "free",
+   "weather": "spring",
+   "light": "dappled",
+   "depth": "flat",
+   "spot": "right_third",
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_saltpan",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "cheek_hip_waist",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "cheek",
+   "left": "hip",
+   "legs": "",
+   "gaze": "up",
+   "item": "decora",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "wind",
+   "time": "noon",
+   "hair": "down",
+   "ostyle": {
+    "fit": "cropped",
+    "acc": "waist_chain",
+    "pattern": "tie_dye"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "snow",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "frost_breath",
+   "placeParts": {
+    "core": "a wide salt pan at low tide",
+    "layout": "between evaporation pools",
+    "details": [
+     "wooden rakes",
+     "wading birds"
+    ]
+   },
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "street_cafe",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "light_check",
+   "use": "sig_raise",
+   "kind": "raise",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "floor",
+   "right": "prop",
+   "left": "out",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "ww_canvas_apron",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "hair": "hairband",
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "autumn",
+   "light": "low_warm",
+   "depth": "flat",
+   "moment": "cream_nose",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "shy.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "움츠려 몸 반쯤 돌림",
+    "en": "she has shrunk back from the people around her, shoulders drawn up, her chin tucked low and her body turned half away",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ev_tuxedo_jumpsuit",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "aurora",
+   "shade": "aurora_teal",
+   "event": "rainbow_break",
+   "time": "dusk",
+   "hair": "one_side",
+   "turn": "",
+   "ostyle": {
+    "fit": "tailored",
+    "layer": "sheer_robe",
+    "acc": "belt",
+    "pattern": "lace"
+   },
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   },
+   "reaction": {
+    "id": "shy.face.1",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개 숙이고 눈 피함 · 볼 붉음",
+    "en": "her chin has dipped and her eyes slide shyly away, a blush spreading across her cheeks and her shoulders drawn up a little",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "a sunlit white marble temple — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a board-game café — kneeling on the ground",
+    "a wide salt pan at low tide — standing",
+    "a neighbourhood café with a counter and window seats — holds a short coil of silvery magnesium ribbon tied up beside her face",
+    "the deck of a tall wooden sailing ship at sea — walking down the stairs one step at a time"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "a sunlit white marble temple — dropping into a curtain-call curtsy",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a board-game café — kneeling on the ground",
+    "a wide salt pan at low tide — standing",
+    "a neighbourhood café with a counter and window seats — holds a short coil of silvery magnesium ribbon tied up beside her face",
+    "the deck of a tall wooden sailing ship at sea — walking down the stairs one step at a time"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "shy",
+    "second": "cheerful"
+   }
+  }
+ ]
+}
