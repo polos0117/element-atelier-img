@@ -162,41 +162,13 @@
   {
    "key": "o",
    "execution": "element-o-watercolor-20261230-9e2345",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-30T10:01:17.031Z",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-30",
    "style": "watercolor_backlight",
-   "phase": "casual-generated-awaiting-registration",
-   "missing": [
-    "o_fantasy_watercolor_backlight_f.webp",
-    "o_fantasy_watercolor_backlight_f_casual1.webp",
-    "o_fantasy_watercolor_backlight_f_casual2.webp",
-    "o_fantasy_watercolor_backlight_f_casual3.webp",
-    "o_fantasy_watercolor_backlight_f_casual4.webp",
-    "o_fantasy_watercolor_backlight_f_casual5.webp",
-    "o_fantasy_watercolor_backlight_f_casual6.webp",
-    "o_fantasy_watercolor_backlight_f_casual7.webp",
-    "o_fantasy_watercolor_backlight_f_casual8.webp",
-    "o_steampunk_watercolor_backlight_f.webp",
-    "o_steampunk_watercolor_backlight_f_casual1.webp",
-    "o_steampunk_watercolor_backlight_f_casual2.webp",
-    "o_steampunk_watercolor_backlight_f_casual3.webp",
-    "o_steampunk_watercolor_backlight_f_casual4.webp",
-    "o_steampunk_watercolor_backlight_f_casual5.webp",
-    "o_steampunk_watercolor_backlight_f_casual6.webp",
-    "o_steampunk_watercolor_backlight_f_casual7.webp",
-    "o_steampunk_watercolor_backlight_f_casual8.webp",
-    "o_mecha_watercolor_backlight_f.webp",
-    "o_mecha_watercolor_backlight_f_casual1.webp",
-    "o_mecha_watercolor_backlight_f_casual2.webp",
-    "o_mecha_watercolor_backlight_f_casual3.webp",
-    "o_mecha_watercolor_backlight_f_casual4.webp",
-    "o_mecha_watercolor_backlight_f_casual5.webp",
-    "o_mecha_watercolor_backlight_f_casual6.webp",
-    "o_mecha_watercolor_backlight_f_casual7.webp",
-    "o_mecha_watercolor_backlight_f_casual8.webp"
-   ],
+   "phase": "registered",
+   "missing": [],
    "candidate_count": 18,
    "regenerations": 0,
    "source_main": "b74504074a6bd99eddb450cf637a1b045f47b732",
@@ -230,11 +202,30 @@
     "some steampunk gauges contain small number markings"
    ],
    "publication": {
-    "world_assets_registered": false,
-    "note": "Await user world-number selections before world registration and casual generation. Terminal Git push authentication unavailable; claim saved through authenticated GitHub connector."
+    "world_assets_registered": true,
+    "casual_assets_registered": true,
+    "note": "All 30 images verified in automatic data/img.json registration. Main advanced without force using authenticated GitHub connection."
    },
    "generated_assets": 30,
-   "casual_generated": 27
+   "casual_generated": 27,
+   "done_at": "2026-12-30T11:10:38.287Z",
+   "done_by": "element-o-watercolor-20261230-9e2345",
+   "verified_registered": 30,
+   "image_commit": "2f8c6a1d4366b536c6e4310abb4f641a921b7435",
+   "record_commit": "e2ae1b11823f74498f0e6e5a12869f098fbee1e0",
+   "registration_commit": "536fe1891508bd2f1b713789ab626594804d7674",
+   "thumbnail_workflow": {
+    "id": 52736581912,
+    "conclusion": "success",
+    "verified_count": 30
+   },
+   "registration_workflow": {
+    "id": 52736766763,
+    "conclusion": "success",
+    "verified_count": 30
+   },
+   "result_sheet_library_file_id": "libfile_fde3_f-df4ac1b5096c8191aabf4602ec014633_98b1a6e2ce088191ba8bb0642c227ef6",
+   "result_archive_library_file_id": "libfile_fde3_f-51ce99bb02788191b2ad29d4b792ecf4_98b1a6e2ce088191ba8bb0642c227ef6"
   }
  ]
 }
