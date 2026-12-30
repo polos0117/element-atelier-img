@@ -169,7 +169,7 @@
    "status": "working",
    "style": "watercolor_backlight",
    "claimed_at": "2026-12-30T12:21:41.275Z",
-   "phase": "awaiting-world-selection",
+   "phase": "casual-generating",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-30",
    "candidates": 18,
@@ -187,7 +187,16 @@
    "candidate_archive": {
     "library_file_id": "libfile_fde3_f-20047ea2488081919fb09d118cca8dc4_98b1a6e2ce088191ba8bb0642c227ef6"
    },
-   "note": "18 world candidates preserved; awaiting fantasy / steampunk / mecha choices. No final images or dex data registered. No exposure-based regeneration."
+   "note": "18 world candidates preserved; awaiting fantasy / steampunk / mecha choices. No final images or dex data registered. No exposure-based regeneration.",
+   "selection": {
+    "fantasy": 1,
+    "steampunk": 2,
+    "mecha": 6
+   },
+   "latest_rules_commit": "8743b3e",
+   "planned_casual": 27,
+   "usage_cuts_read": 5146,
+   "pending_cuts_read": 270
   }
  ]
 }
