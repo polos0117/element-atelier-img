@@ -1,0 +1,466 @@
+{
+ "card": "f",
+ "world": "fantasy",
+ "seed": 202612305,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:fate_grand_order/cutout_dress · situ:sweat · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "shadeRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../9e2345936322/element-atelier-img/records",
+   "cuts": 5146
+  },
+  "cosplay": {
+   "rows": 571
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "travel_lake",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_couture_fringe",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_f_tug",
+   "time": "golden",
+   "ostyle": {
+    "layer": "boyfriend_shirt",
+    "acc": "straw_hat"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.challenge",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "bench_fix",
+   "use": "towel_turban",
+   "posture": "sit_sideways",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "prop",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "glamping_knit",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "night",
+   "turn": "right",
+   "ostyle": {
+    "wear": "off_shoulder"
+   },
+   "weather": "night_snow",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "snow_lashes",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "a smooth stone rim",
+     "a stack of towels"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__club_cutout",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "fate_grand_order",
+    "character": "Francis Drake",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   },
+   "event": "fog_swallow",
+   "time": "night",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "layout": "on the front steps",
+    "details": [
+     "velvet curtains"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "fiery.face.2",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "눈 이글 · 이 드러냄",
+    "en": "her eyes blaze and her teeth are bared, her shoulders bunched tight with impatience",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_quarry",
+   "ofam": "streetwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "reach_chest",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_puffer_crop",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "work_praise",
+   "time": "dusk",
+   "weather": "snow",
+   "turn": "",
+   "ostyle": {
+    "acc": "hair_ribbon"
+   },
+   "light": "back",
+   "depth": "flat",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "halloween",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "squat_prop",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "squat",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "prop",
+   "left": "lap",
+   "legs": "squat_heels",
+   "gaze": "up",
+   "item": "hw_ghost_bride",
+   "expr": "wistful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "time": "overcast",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "fog",
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "grass_skirt",
+   "placeParts": {
+    "core": "a misty enchanted garden",
+    "details": [
+     "a stone bench",
+     "fireflies"
+    ]
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "fiery.familiar.2",
+    "sit": "familiar",
+    "lead": "base",
+    "gap": false,
+    "ko": "손바닥 쾅 · 몸 숙임",
+    "en": "she has slammed her left hand flat on her own things, leaning over them with her shoulders hunched forward",
+    "expr": "mildly_annoyed"
+   }
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_rink",
+   "ofam": "workwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_lookback",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "rail",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ww_florist_apron",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "camel_argyle",
+   "denier": "d80",
+   "situ": "sweat",
+   "time": "day_indoor",
+   "hair": "hairband",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "light": "low_warm",
+   "depth": "deep",
+   "spot": "left_third",
+   "wdet": true,
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "a lakeside of flat rocks and still water — standing",
+    "an outdoor bath — wraps a towel around her damp hair",
+    "a stage under a painted night sky of crystal stars — lying on her front",
+    "a marble quarry of stepped white terraces — standing",
+    "a misty enchanted garden of moss — holds a small banded violet-and-green fluorite crystal glowing faintly in her palm at chest height",
+    "a roller rink under coloured lights — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "a lakeside of flat rocks and still water — standing",
+    "an outdoor bath — wraps a towel around her damp hair",
+    "a stage under a painted night sky of crystal stars — lying on her front",
+    "a marble quarry of stepped white terraces — standing",
+    "a misty enchanted garden of moss — holds a small banded violet-and-green fluorite crystal glowing faintly in her palm at chest height",
+    "a roller rink under coloured lights — standing at a waist-high railing or sill"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   }
+  }
+ ]
+}

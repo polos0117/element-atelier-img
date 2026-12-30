@@ -1,0 +1,466 @@
+{
+ "card": "f",
+ "world": "steampunk",
+ "seed": 202612306,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:nier_automata_cast/leotard · situ:waist_tied · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "shadeRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "../9e2345936322/element-atelier-img/records",
+   "cuts": 5146
+  },
+  "cosplay": {
+   "rows": 571
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_cloudpavilion",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sw_couture_feather",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_f_beading",
+   "turn": "",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "straw_hat"
+   },
+   "light": "side",
+   "depth": "flat",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_lookback",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "kneel_sit",
+   "gaze": "camera",
+   "item": "offshoulder_knit",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d60",
+   "time": "dawn",
+   "ostyle": {
+    "fit": "oversized",
+    "acc": "anklet"
+   },
+   "weather": "snow",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "grass_skirt",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a weapon rack",
+     "stacked supply crates"
+    ]
+   },
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "veye_chest",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_leotard__jazz_leotard",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "nier_automata_cast",
+    "character": "Devola",
+    "cut": "leotard",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_leotard__jazz_leotard",
+     "design": "costume.jazz_leotard",
+     "ko": "재즈 무대",
+     "en": "a sequined jazz dance leotard with a short flared skirt",
+     "features": [
+      "act_dance",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "jazz_leotard"
+     }
+    }
+   },
+   "event": "sneak_taste.popcorn_tub",
+   "time": "fluorescent",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_saltpan",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "yami_kawaii",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "site_salt_rake",
+   "time": "noon",
+   "weather": "autumn",
+   "turn": "",
+   "ostyle": {
+    "material": "leather",
+    "layer": "waist_tied",
+    "acc": "waist_chain",
+    "pattern": "plain"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a wide salt pan at low tide",
+    "layout": "on a raised dyke path",
+    "details": [
+     "a wheelbarrow",
+     "wading birds"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "fiery.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "온몸 실어 이 악묾",
+    "en": "she throws her whole weight into it, shoulders bunched and teeth bared",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "paraglider_sky",
+   "ofam": "retro",
+   "treeV": 2,
+   "prop": "",
+   "preset": "harness_side",
+   "use": "",
+   "posture": "sit_harness",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "eye",
+   "right": "lines_both",
+   "left": "lines_both",
+   "legs": "",
+   "gaze": "down",
+   "item": "rt_eighties",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_teal",
+   "situ": "waist_tied",
+   "time": "morning",
+   "ostyle": {
+    "material": "sequin",
+    "wear": "sleeves_up",
+    "fit": "tailored",
+    "acc": "wide_hat",
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "right",
+   "weather": "spring",
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "moment": "bubbles_float",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.familiar.2",
+    "sit": "familiar",
+    "lead": "second",
+    "gap": false,
+    "ko": "줄지은 보물 흐뭇하게",
+    "en": "she gazes proudly over her treasures laid out in rows, her head tilted",
+    "expr": "proud"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "cs_elf_costume_tailored",
+   "expr": "serious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "golden",
+   "staging": "free",
+   "turn": "right",
+   "weather": "summer",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "an open pavilion floating above a sea of clouds at sunrise — standing",
+    "a military camp tent or ready room in her element's kingdom — kneeling on the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — seated on a chair",
+    "a wide salt pan at low tide — caught at the top of a joyful jump",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "the deck of a tall wooden sailing ship at sea — holds a small banded violet-and-green fluorite crystal glowing faintly in her palm at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "an open pavilion floating above a sea of clouds at sunrise — standing",
+    "a military camp tent or ready room in her element's kingdom — kneeling on the ground",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — seated on a chair",
+    "a wide salt pan at low tide — caught at the top of a joyful jump",
+    "high above a green valley under a bright paraglider canopy — seated in the flight harness high above the ground",
+    "the deck of a tall wooden sailing ship at sea — holds a small banded violet-and-green fluorite crystal glowing faintly in her palm at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   }
+  }
+ ]
+}

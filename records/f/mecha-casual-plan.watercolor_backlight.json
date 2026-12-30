@@ -1,0 +1,464 @@
+{
+ "card": "f",
+ "world": "mecha",
+ "seed": 202612307,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:spice_and_wolf/bodysuit · situ:knot · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "shadeRead": "/workspace/scratch/9e2345936322/element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "../9e2345936322/element-atelier-img/records",
+   "cuts": 5146
+  },
+  "cosplay": {
+   "rows": 571
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "waterski_bay",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "soak_hair",
+   "use": "",
+   "posture": "soak",
+   "support": "water",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "heritage_pattern_swim",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "dusty",
+   "shade": "dusty_teal",
+   "event": "dive_find",
+   "time": "overcast",
+   "turn": "",
+   "ostyle": {
+    "material": "glossy_swim",
+    "acc": "straw_hat"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "right_third",
+   "poseBy": "event",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.ev",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "이 와중에 챙길 것부터",
+    "en": "her eyes have already found the one small thing worth keeping in all of it",
+    "expr": "curious"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_arch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "robe_over_swim",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "downpour_dash",
+   "time": "noon",
+   "hair": "tucked",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "lanterns on posts",
+     "a wooden partition"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_knee",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "chin_knee",
+   "left": "floor_brace",
+   "legs": "knee_up",
+   "gaze": "screen_left",
+   "item": "gc_bodysuit__bodysuit",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "spice_and_wolf",
+    "character": "Holo",
+    "cut": "bodysuit",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_bodysuit__bodysuit",
+     "design": "lingerie.bodysuit",
+     "ko": "보디수트",
+     "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "bodysuit"
+     }
+    }
+   },
+   "time": "day_indoor",
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an editorial photo studio",
+    "layout": "between two light stands",
+    "details": [
+     "a low daybed"
+    ]
+   },
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "fiery.stranger.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 웅크리고 턱 내밀어 들이댐",
+    "en": "she has rounded on the crowd with her shoulders bunched and her chin thrust out, ready to push through",
+    "expr": "determined"
+   }
+  },
+  {
+   "n": 4,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "gyaru",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_forest",
+   "time": "lamplight",
+   "ostyle": {
+    "material": "velvet",
+    "pattern": "tiny_stars"
+   },
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "low_small",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "on a grand frozen staircase",
+    "details": [
+     "carved crystal pillars",
+     "an icicle chandelier"
+    ]
+   },
+   "wdet": true
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_darkroom",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_use",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "cs_ballet_tutu_cape_layer",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "kind": "both",
+   "event": "el_f_pan",
+   "hair": "messy_bun",
+   "turn": "",
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a photographic darkroom under red safelight",
+    "layout": "by the enlarger",
+    "details": [
+     "a wet bench",
+     "a sorting table",
+     "brown chemical bottles"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "sports_gym",
+   "ofam": "active",
+   "item": "boxing_set",
+   "treeV": 2,
+   "prop": "",
+   "preset": "box_jab_3q",
+   "use": "",
+   "posture": "box_jab",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "move_arms",
+   "left": "move_arms",
+   "legs": "",
+   "gaze": "horizon",
+   "expr": "candid",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "situ": "knot",
+   "time": "fluorescent",
+   "turn": "left",
+   "ostyle": {
+    "material": "terry"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "wcol": true,
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   },
+   "reaction": {
+    "id": "collector.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "반짝이는 것 쪽으로 고개",
+    "en": "her eyes have caught on something small and shiny nearby, her head turning to follow it",
+    "expr": "candid"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "a sunny bay behind a speedboat — chest-deep in the water",
+    "an outdoor bath — standing with her back gently arched and her weight shifted onto one hip",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground",
+    "an ice palace hall of carved crystal pillars — carries a small banded violet-and-green fluorite crystal glowing faintly in her palm low at her side",
+    "a photographic darkroom under red safelight — carries a small storage box against her waist",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a craftsman's workshop of her element's kingdom — holds a clear glass bubble-sphere of fresh air up beside her face",
+    "a whimsical museum mystery party, a tall magnifying lens on a stand and an adult friend blurred behind a folding screen — Playing a detective, she secretly blows soap bubbles through a short straw so that her friend sees a trail of bubbles",
+    "a small passenger ferry dining alcove, its wide open window framing a calm working harbour and warm steam rising from a bowl of noodles — Before the ferry docks she cools a single long noodle with a careful breath, then pauses to let a",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "a sunny bay behind a speedboat — chest-deep in the water",
+    "an outdoor bath — standing with her back gently arched and her weight shifted onto one hip",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — sitting on the ground",
+    "an ice palace hall of carved crystal pillars — carries a small banded violet-and-green fluorite crystal glowing faintly in her palm low at her side",
+    "a photographic darkroom under red safelight — carries a small storage box against her waist",
+    "a training gym with a heavy bag — throwing a jab at the heavy bag"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "prank",
+   "often": [
+    "bubble",
+    "catch"
+   ],
+   "temper": {
+    "base": "fiery",
+    "second": "collector"
+   }
+  }
+ ]
+}
