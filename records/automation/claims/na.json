@@ -166,10 +166,10 @@
   {
    "key": "na",
    "execution": "sodium-watercolor-20261230",
-   "status": "working",
+   "status": "complete",
    "style": "watercolor_backlight",
    "claimed_at": "2026-12-30T12:21:41.275Z",
-   "phase": "casual-generating",
+   "phase": "registered",
    "date_kst": "2026-12-30",
    "date_utc": "2026-12-30",
    "candidates": 18,
@@ -187,7 +187,7 @@
    "candidate_archive": {
     "library_file_id": "libfile_fde3_f-20047ea2488081919fb09d118cca8dc4_98b1a6e2ce088191ba8bb0642c227ef6"
    },
-   "note": "18 world candidates preserved; awaiting fantasy / steampunk / mecha choices. No final images or dex data registered. No exposure-based regeneration.",
+   "note": "Selected fantasy 1 / steampunk 2 / mecha 6. All 30 assets registered. One output-blocked casual request succeeded on an identical retry; no returned images regenerated. Existing images and other work preserved.",
    "selection": {
     "fantasy": 1,
     "steampunk": 2,
@@ -196,7 +196,40 @@
    "latest_rules_commit": "8743b3e",
    "planned_casual": 27,
    "usage_cuts_read": 5146,
-   "pending_cuts_read": 270
+   "pending_cuts_read": 270,
+   "done_at": "2026-12-30T13:19:31.432Z",
+   "done_by": "sodium-watercolor-20261230",
+   "generated_assets": 30,
+   "casual_generated": 27,
+   "verified_added_images": 30,
+   "verified_thumbnails": 30,
+   "verified_casual_index_rows": 27,
+   "regenerations": 0,
+   "blocked_attempts": 1,
+   "image_commit": "7161cb057befd98e2d82d803fc15ba23994caa7c",
+   "records_commit": "366262dc35d8725f762ee7b3d40575f1f1f4c01a",
+   "registration_commit": "4e856f1a4c5449e5b991ad655789414f8fffa8d0",
+   "thumbnail_workflow": {
+    "id": 52756977713,
+    "conclusion": "success"
+   },
+   "registration_workflow": {
+    "id": 52757224214,
+    "conclusion": "success"
+   },
+   "image_pages_workflow": {
+    "id": 52757220377,
+    "conclusion": "success"
+   },
+   "completion_sheet": {
+    "library_file_id": "libfile_fde3_f-68e1e51f44f4819184b95191132d123d_98b1a6e2ce088191ba8bb0642c227ef6"
+   },
+   "completion_preview": {
+    "library_file_id": "libfile_fde3_f-2fc32ee1bc408191af71ceb72fe42860_98b1a6e2ce088191ba8bb0642c227ef6"
+   },
+   "completion_archive": {
+    "library_file_id": "libfile_fde3_f-3e44f0e97544819186e0d7daff81b2cd_98b1a6e2ce088191ba8bb0642c227ef6"
+   }
   }
  ]
 }
