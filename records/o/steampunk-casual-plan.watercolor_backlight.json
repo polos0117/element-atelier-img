@@ -1,0 +1,456 @@
+{
+ "card": "o",
+ "world": "steampunk",
+ "seed": 20261231,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "lingerie · nation · cosplay:one_piece/crop_set · situ:sheer_light · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 5083
+  },
+  "cosplay": {
+   "rows": 568
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "boudoir_set",
+   "ofam": "lingerie",
+   "treeV": 2,
+   "prop": "",
+   "preset": "floor_horizon",
+   "use": "",
+   "posture": "sit_floor",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "open_shirt_lingerie",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_o_plants",
+   "time": "noon",
+   "turn": "",
+   "light": "two_tone",
+   "depth": "layered",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.ev.2",
+    "sit": "ev.wonder",
+    "lead": "second",
+    "gap": false,
+    "ko": "사람 없으면 둘레 것부터 챙김",
+    "en": "she has turned first to whatever needs looking after nearby — a dropped thing, a startled animal, a wobbling cup — her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "run_lookback",
+   "use": "",
+   "posture": "run",
+   "support": "none",
+   "frame": "full_body",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_gingham_pj",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "harvest_basket",
+   "time": "morning",
+   "ostyle": {
+    "acc": "big_bow"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a garden in her element's kingdom",
+    "details": [
+     "a small arched bridge"
+    ]
+   },
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_studio",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "edge_cheek_high",
+   "use": "",
+   "posture": "sit_edge",
+   "support": "hip_edge",
+   "frame": "three_quarter",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "cheek",
+   "left": "edge_brace",
+   "legs": "knees_together",
+   "gaze": "screen_right",
+   "item": "gc_crop_set__halter_shorts",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "one_piece",
+    "character": "Nefertari Vivi",
+    "cut": "crop_set",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_crop_set__halter_shorts",
+     "design": "everyday.halter_shorts",
+     "ko": "홀터 탑 + 짧은 반바지",
+     "en": "a halter top and short shorts",
+     "features": [
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "halter_shorts"
+     }
+    }
+   },
+   "time": "day_indoor",
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an editorial photo studio",
+    "layout": "out on the white sweep",
+    "details": [
+     "a few low steps"
+    ]
+   },
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "caring.stranger.2",
+    "sit": "stranger",
+    "lead": "second",
+    "gap": false,
+    "ko": "둘레 사람 살피는 고개",
+    "en": "her head is turned to check on the people around her, her brows lifted with concern",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "subculture",
+   "treeV": 2,
+   "prop": "",
+   "preset": "veye_chest",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "sc_mod",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "cm_desk_nod",
+   "time": "dawn",
+   "hair": "hairband",
+   "turn": "",
+   "ostyle": {
+    "material": "lace_trim",
+    "fit": "oversized",
+    "acc": "newsboy_cap"
+   },
+   "light": "back",
+   "depth": "flat",
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "cheerful.face.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "입이 귀에 걸림 · 어깨 으쓱",
+    "en": "she is grinning from ear to ear, her eyebrows high and her shoulders scrunched up with glee",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "scooter_cafe",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "table_lean_use",
+   "use": "sig_both",
+   "kind": "both",
+   "posture": "sit_lean",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "prop",
+   "left": "prop",
+   "legs": "knees_together",
+   "gaze": "",
+   "item": "sundress_backless",
+   "expr": "soft_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "dusk",
+   "turn": "right",
+   "ostyle": {
+    "material": "sheer_layer",
+    "layer": "denim_jacket",
+    "acc": "bangles"
+   },
+   "weather": "rain",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "rain_shoulders",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "editorial",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_high",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "ed_ribbon_wrap_dress",
+   "expr": "amused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "camel_argyle",
+   "situ": "sheer_light",
+   "light": "back",
+   "turn": "front",
+   "ostyle": {
+    "material": "w_taffeta",
+    "pattern": "plain",
+    "placement": "contrast_trim"
+   },
+   "weather": "fog",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "moment": "frost_breath",
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   },
+   "reaction": {
+    "id": "cheerful.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "렌즈에 활짝 · 어깨 으쓱",
+    "en": "she beams straight into the lens with her head tipped to one side and her shoulders scrunched up high",
+    "expr": "amused"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small steel dewar flask of liquid nitrogen spilling white mist over its rim at chest height",
+    "an old-fashioned outdoor planetarium lawn, a low circular canvas pavilion and a soft stack of floor cushions at its open entrance — Before the evening show she settles onto a floor cushion and draws her knees comfortably to one side",
+    "a quiet botanical conservatory cafe after closing, a broad cushioned bench and an adult friend seated well behind her at another table — She tries to sneak a crisp from a nitrogen-filled snack bag beneath the table, but the inflated bag",
+    "a perfumer's desk with tiers of small glass bottles — holds a small steel dewar flask of liquid nitrogen spilling white mist over its rim in both hands in front of her",
+    "a calm lake behind a tow boat — kneeling on her paddleboard on calm water",
+    "a night river covered with floating paper lanterns — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a boudoir photo set — sitting on the ground",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "an inn or tavern of her element's kingdom at night — holds a small steel dewar flask of liquid nitrogen spilling white mist over its rim at chest height",
+    "an old-fashioned outdoor planetarium lawn, a low circular canvas pavilion and a soft stack of floor cushions at its open entrance — Before the evening show she settles onto a floor cushion and draws her knees comfortably to one side",
+    "a quiet botanical conservatory cafe after closing, a broad cushioned bench and an adult friend seated well behind her at another table — She tries to sneak a crisp from a nitrogen-filled snack bag beneath the table, but the inflated bag",
+    "a perfumer's desk with tiers of small glass bottles — holds a small steel dewar flask of liquid nitrogen spilling white mist over its rim in both hands in front of her",
+    "a calm lake behind a tow boat — kneeling on her paddleboard on calm water",
+    "a night river covered with floating paper lanterns — standing",
+    "a stage under a painted night sky of crystal stars — standing",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "a boudoir photo set — sitting on the ground",
+    "a garden with a pond in her element's kingdom — running mid-stride",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — perched on a ledge or edge",
+    "a perfumer's desk with tiers of small glass bottles — seated on a chair",
+    "a sunny roadside café terrace — holds a clear glass bubble-sphere of fresh air in both hands in front of her",
+    "the deck of a tall wooden sailing ship at sea — standing and leaning her upper body forward toward the camera from the hips"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "prank",
+   "often": [
+    "pastry"
+   ],
+   "temper": {
+    "base": "cheerful",
+    "second": "caring"
+   }
+  }
+ ]
+}
