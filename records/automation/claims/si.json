@@ -125,9 +125,9 @@
   {
    "key": "si",
    "execution": "element-si-watercolor-b57adbac",
-   "status": "working",
+   "status": "done",
    "style": "watercolor_backlight",
-   "phase": "publishing-selected-worlds-and-casual",
+   "phase": "registered-and-verified",
    "claimed_at": "2026-12-31T12:55:00Z",
    "date_kst": "2026-12-31",
    "date_utc": "2026-12-31",
@@ -140,14 +140,26 @@
    ],
    "selection_sheet_library_file_id": "libfile_fde3_f-a73f34444ea881918e5145e1fae393ed_98b1a6e2ce088191ba8bb0642c227ef6",
    "resume_bundle_library_file_id": "libfile_fde3_f-59b0c66ffd848191a1a1b4b538dc86a0_98b1a6e2ce088191ba8bb0642c227ef6",
-   "note": "18 candidates retained; full resolution 6296x5250 labelled sheet; no world images registered before selection. Explicit authorization covers ordinary main push upon completion, no force push/deletion.",
+   "note": "Complete: selected worlds 5/5/2, 24 casual and 3 own90 images. All 30 registry entries and thumbnails verified. Automation succeeded. Original images retained, QA deviations preserved. Fast-forward main updates only.",
    "selected": {
     "fantasy": 5,
     "steampunk": 5,
     "mecha": 2
    },
    "generated_images": 30,
-   "casual_images": 27
+   "casual_images": 27,
+   "done_at": "2026-12-31T13:57:03.013Z",
+   "completed_by": "element-si-watercolor-b57adbac",
+   "verified_added_images": 30,
+   "verified_thumbnails": 30,
+   "thumbnail_run_id": 52976041815,
+   "thumbnail_conclusion": "success",
+   "registration_run_id": 52976241140,
+   "registration_conclusion": "success",
+   "code_commit": "206a86d45e64d9530d0fef58d46e736df0fa6921",
+   "images_commit": "c1a0387206e79769e93d20a54782eee29c5ec424",
+   "records_commit": "46ae6b20c48bafd3edc5b21bac1946f3383cd841",
+   "complete_sheet_library_file_id": "libfile_fde3_f-33381fbed590819194abc084d151cd5d_98b1a6e2ce088191ba8bb0642c227ef6"
   }
  ]
 }
