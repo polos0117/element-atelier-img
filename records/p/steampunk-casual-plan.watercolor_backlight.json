@@ -1,0 +1,466 @@
+{
+ "card": "p",
+ "world": "steampunk",
+ "seed": 726098410,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:detective_conan/corset · situ:strap · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9851
+  },
+  "cosplay": {
+   "rows": 3
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_circus",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lie_front_side",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "side",
+   "head": "with_body",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_police_gown",
+   "expr": "determined",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "cue_dash",
+   "time": "lamplight",
+   "turn": "",
+   "ostyle": {
+    "layer": "stockings_garter",
+    "pattern": "plain",
+    "placement": "accent_repeat"
+   },
+   "light": "top",
+   "depth": "flat",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a circus tent ring",
+    "layout": "by the curtain",
+    "details": [
+     "a striped canopy"
+    ]
+   },
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_henley_long_johns",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d40",
+   "event": "jacket_drape",
+   "weather": "snow",
+   "hair": "half_up",
+   "turn": "",
+   "ostyle": {
+    "layer": "teddy_jacket",
+    "acc": "fingerless_gloves"
+   },
+   "light": "back",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "layout": "on a terraced pool deck",
+    "details": [
+     "rising steam"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "arcade_hall",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_hair",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "hair_tuck",
+   "left": "hip",
+   "legs": "",
+   "gaze": "camera",
+   "item": "gc_corset__lg_overbust_corset",
+   "expr": "wink",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "detective_conan",
+    "character": "Yumi Miyamoto",
+    "cut": "corset",
+    "round": 1,
+    "source": "anime",
+    "outfit": {
+     "key": "gc_corset__lg_overbust_corset",
+     "design": "cosplay.corset.lg_overbust_corset",
+     "ko": "오버버스트 코르셋 + 슬릿 미니",
+     "en": "a satin overbust corset and a fitted mini skirt with a high side slit",
+     "features": [
+      "allure",
+      "cleavage",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_overbust_corset"
+     }
+    }
+   },
+   "time": "fluorescent",
+   "staging": "free",
+   "turn": "front",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "mischievous.camera.3",
+    "sit": "camera",
+    "lead": "base",
+    "gap": false,
+    "ko": "윙크 · 혀 살짝",
+    "en": "she tips her head into the frame with one eye squeezed shut in a wink and the tip of her tongue poking out",
+    "expr": "wink"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "listening_room",
+   "ofam": "active",
+   "item": "figure_skate_practice",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_env",
+   "use": "",
+   "posture": "lie_side",
+   "support": "side_floor",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "sport": true,
+   "event": "el_p_stars",
+   "ostyle": {
+    "material": "matte_tech",
+    "acc": "hair_scarf"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "eventPose": "lie",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_pirate_ship",
+   "ofam": "evening",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_sky_low",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "over_shoulder",
+   "camera": "low",
+   "right": "rail",
+   "left": "hair_tuck",
+   "legs": "",
+   "gaze": "up",
+   "item": "ev_tuxedo_jumpsuit",
+   "expr": "knowing_smirk",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "twotone",
+   "shade": "mint_wine",
+   "time": "noon",
+   "hair": "side_tail",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "weather": "autumn",
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "leaf_hair",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "site",
+   "place": "site_perfumery",
+   "ofam": "costume",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_side_low",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "tilt",
+   "camera": "high",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "screen_left",
+   "item": "cs_angel_devil_bodysuit",
+   "expr": "half_smile",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "denier": "d80",
+   "situ": "strap",
+   "time": "overcast",
+   "hair": "hairband",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "rain",
+   "light": "side",
+   "depth": "deep",
+   "view": "glass",
+   "spot": "left_third",
+   "wcol": true,
+   "wdet": true,
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "mischievous.gap.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": true,
+    "ko": "기분 반전 — 들킨 얼굴",
+    "en": "for once she is the one caught out: her shoulders hunched, her eyes wide and guilty",
+    "expr": "flustered"
+   }
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a study or library in her element's kingdom — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip in both hands in front of her",
+    "a quiet adult historical theatre foyer beside a transparent demonstration diving bell and a low brass doorway leading to a stage — In a theatrical pearl-diver role-play costume, she ducks through the low bell doorway to take her place for",
+    "a sloping seaside boardwalk beside an adult sand-sculpture exhibition, a giant translucent display globe full of sand rolling slowly downhill ahead of her — The quartz-sand display globe has slipped from its cradle and started rolling down",
+    "a jeweller's bench with a loupe lamp — lays out a small screwdriver in a neat row on a cloth",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "a neighbourhood playground in the late afternoon — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip at chest height",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing on one leg",
+    "an outdoor bath — chest-deep in the water",
+    "a circus tent ring under a striped canopy — lying on her front",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a hushed music listening room — standing",
+    "the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill",
+    "a perfumer's desk with tiers of small glass bottles — holds a small stoppered glass vial of water holding a pale waxy stick that glows faint green at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a study or library in her element's kingdom — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip in both hands in front of her",
+    "a quiet adult historical theatre foyer beside a transparent demonstration diving bell and a low brass doorway leading to a stage — In a theatrical pearl-diver role-play costume, she ducks through the low bell doorway to take her place for",
+    "a sloping seaside boardwalk beside an adult sand-sculpture exhibition, a giant translucent display globe full of sand rolling slowly downhill ahead of her — The quartz-sand display globe has slipped from its cradle and started rolling down",
+    "a jeweller's bench with a loupe lamp — lays out a small screwdriver in a neat row on a cloth",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "a neighbourhood playground in the late afternoon — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip at chest height",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing on one leg",
+    "an outdoor bath — chest-deep in the water",
+    "a circus tent ring under a striped canopy — lying on her front",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "an arcade hall of upright cabinets whose screens show only coloured glow — standing",
+    "a hushed music listening room — standing",
+    "the deck of a tall wooden sailing ship at sea — standing at a waist-high railing or sill",
+    "a perfumer's desk with tiers of small glass bottles — holds a small stoppered glass vial of water holding a pale waxy stick that glows faint green at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "craft_fail",
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   }
+  }
+ ]
+}

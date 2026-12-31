@@ -1,0 +1,469 @@
+{
+ "card": "p",
+ "world": "mecha",
+ "seed": 726098411,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "roleplay · nation · cosplay:nier_automata/leotard · situ:wet · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9851
+  },
+  "cosplay": {
+   "rows": 3
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "roleplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stair_down_env",
+   "use": "",
+   "posture": "stair_down",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "turn_side",
+   "camera": "floor",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rp_baker_jacket_apron_gown",
+   "expr": "confident",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "costume_contest",
+   "time": "day_indoor",
+   "turn": "",
+   "ostyle": {
+    "layer": "stockings_garter"
+   },
+   "light": "side",
+   "depth": "deep",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "on a grand frozen staircase",
+    "details": [
+     "carved crystal pillars",
+     "glassy steps",
+     "a glittering throne"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "mischievous.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "메롱 · 어깨 삐딱",
+    "en": "she sticks out her tongue at the other side, her shoulders cocked and her head tipped saucily",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_bath",
+   "ofam": "bath",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "front",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "ba_onsen_haori",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "event": "fam_ba_turban_slip",
+   "time": "dusk",
+   "turn": "",
+   "ostyle": {
+    "wear": "off_shoulder",
+    "acc": "bangles"
+   },
+   "light": "back",
+   "placeParts": {
+    "core": "an outdoor bath in the style of her element's kingdom",
+    "details": [
+     "a stack of towels"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "mischievous.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 시치미",
+    "en": "she has hunched her shoulders up innocently and turned her upper body half away, as if it had nothing to do with her",
+    "expr": "half_smile"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "esports_arena",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "rail_rear_3q",
+   "use": "",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "low",
+   "right": "natural",
+   "left": "natural",
+   "legs": "stand_relaxed",
+   "gaze": "horizon",
+   "item": "gc_leotard__dance_leotard",
+   "expr": "proud",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "nier_automata",
+    "character": "2B",
+    "cut": "leotard",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_leotard__dance_leotard",
+     "design": "active.dance_leotard",
+     "ko": "레오타드 + 랩 스커트",
+     "en": "a leotard with a wrap skirt",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "dance_leotard"
+     }
+    }
+   },
+   "situ": "wet",
+   "time": "lamplight",
+   "light": "side",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "left_third",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "mischievous.any.2",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "몸 삐딱 · 어깨 으쓱 · 혀",
+    "en": "she leans her upper body sideways with one shoulder hitched up, her head tipped and the tip of her tongue poking out",
+    "expr": "playful"
+   }
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_hydrogen",
+   "ofam": "active",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "droparm_tank",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_nm_steps",
+   "hair": "pinned_up",
+   "ostyle": {
+    "material": "w_ripstop",
+    "fit": "cropped",
+    "layer": "waist_tied",
+    "acc": "baseball_cap"
+   },
+   "light": "dappled",
+   "depth": "deep",
+   "spot": "left_third",
+   "wcol": true,
+   "poseBy": "event",
+   "eventPose": "stand",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": {
+    "id": "mischievous.any.1",
+    "sit": "ev.wonder",
+    "lead": "base",
+    "gap": false,
+    "ko": "어깨 으쓱 · 몸 삐딱",
+    "en": "her shoulders are hunched up gleefully and her upper body leans sideways, her head cocked",
+    "expr": "knowing_smirk"
+   }
+  },
+  {
+   "n": 5,
+   "era": "fantasy",
+   "place": "fx_forest",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "half_kneel_use",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "half_kneel",
+   "support": "none",
+   "frame": "full_body",
+   "body": "front",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "prop",
+   "left": "floor_brace",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "huipil_modern",
+   "expr": "gentle",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "block",
+   "shade": "block_tangerine",
+   "time": "dawn",
+   "hair": "messy_bun",
+   "staging": "free",
+   "weather": "fog",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "grass_skirt",
+   "placeParts": {
+    "core": "a misty enchanted garden",
+    "layout": "beside an old stone arch",
+    "details": [
+     "soft moss"
+    ]
+   },
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 6,
+   "era": "now",
+   "place": "conductor_podium",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "tiptoe_wave",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "full_body",
+   "body": "side",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "rs_linen_set",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "aurora",
+   "shade": "holo_silver",
+   "event": "sneak_taste.cotton_candy",
+   "time": "fluorescent",
+   "hair": "braid",
+   "turn": "",
+   "ostyle": {
+    "fit": "high_waist",
+    "pattern": "paisley"
+   },
+   "light": "top",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a study or library in her element's kingdom — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip in both hands in front of her",
+    "a quiet adult historical theatre foyer beside a transparent demonstration diving bell and a low brass doorway leading to a stage — In a theatrical pearl-diver role-play costume, she ducks through the low bell doorway to take her place for",
+    "a sloping seaside boardwalk beside an adult sand-sculpture exhibition, a giant translucent display globe full of sand rolling slowly downhill ahead of her — The quartz-sand display globe has slipped from its cradle and started rolling down",
+    "a jeweller's bench with a loupe lamp — lays out a small screwdriver in a neat row on a cloth",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "a neighbourhood playground in the late afternoon — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip at chest height",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing on one leg",
+    "an outdoor bath — chest-deep in the water",
+    "an ice palace hall of carved crystal pillars — walking down the stairs one step at a time",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "an esports arena — standing at a waist-high railing or sill",
+    "a hydrogen filling station at dusk — standing",
+    "a misty enchanted garden of moss — holds a small stoppered glass vial of water holding a pale waxy stick that glows faint green at chest height",
+    "a concert hall stage seen from the conductor's podium — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "breakdown",
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a study or library in her element's kingdom — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip in both hands in front of her",
+    "a quiet adult historical theatre foyer beside a transparent demonstration diving bell and a low brass doorway leading to a stage — In a theatrical pearl-diver role-play costume, she ducks through the low bell doorway to take her place for",
+    "a sloping seaside boardwalk beside an adult sand-sculpture exhibition, a giant translucent display globe full of sand rolling slowly downhill ahead of her — The quartz-sand display globe has slipped from its cradle and started rolling down",
+    "a jeweller's bench with a loupe lamp — lays out a small screwdriver in a neat row on a cloth",
+    "a night river covered with floating paper lanterns — crouching down low",
+    "a neighbourhood playground in the late afternoon — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip at chest height",
+    "an editorial photo studio with a seamless backdrop and dramatic lights — standing on one leg",
+    "an outdoor bath — chest-deep in the water",
+    "an ice palace hall of carved crystal pillars — walking down the stairs one step at a time",
+    "an outdoor bath — standing and leaning her upper body forward toward the camera from the hips",
+    "an esports arena — standing at a waist-high railing or sill",
+    "a hydrogen filling station at dusk — standing",
+    "a misty enchanted garden of moss — holds a small stoppered glass vial of water holding a pale waxy stick that glows faint green at chest height",
+    "a concert hall stage seen from the conductor's podium — standing"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "catch",
+    "lantern"
+   ],
+   "temper": {
+    "base": "mischievous",
+    "second": "fiery"
+   }
+  }
+ ]
+}
