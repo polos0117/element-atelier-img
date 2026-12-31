@@ -1,0 +1,445 @@
+{
+ "card": "si",
+ "world": "fantasy",
+ "seed": 722609810,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:legend_of_zelda_cast/cutout_dress · situ:undone · ofree · gfree:lingerie+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "steampunk": 0,
+   "mecha": 0
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9824
+  },
+  "cosplay": {
+   "rows": 872
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "now",
+   "place": "conductor_podium",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "conduct_beat_three",
+   "use": "",
+   "posture": "conduct",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "side",
+   "head": "over_shoulder",
+   "camera": "high",
+   "right": "baton_beat",
+   "left": "baton_beat",
+   "legs": "",
+   "gaze": "screen_right",
+   "item": "sw_resort_widepants",
+   "expr": "focused",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "day_indoor",
+   "ostyle": {
+    "layer": "sheer_robe"
+   },
+   "staging": "free",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "moment": "balloon_string",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "calm.stranger.1",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "등 곧게 · 흔들림 없음",
+    "en": "she keeps her back straight and her shoulders level, her head unhurried while everything moves around her",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_camp",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "vside_sit",
+   "use": "",
+   "posture": "sit_chair",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "front_3q",
+   "head": "tilt",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_cotton_nightdress",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "event": "gpt_egg_stand",
+   "time": "golden",
+   "weather": "summer",
+   "hair": "twin_tails",
+   "turn": "",
+   "ostyle": {
+    "acc": "bangles"
+   },
+   "light": "back",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "placeParts": {
+    "core": "a military camp in her element's kingdom",
+    "details": [
+     "a field table",
+     "folding stools"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "calm.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿 · 군더더기 없음",
+    "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "fantasy",
+   "place": "fx_starstage",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "worm_stand_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "worm",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_cutout_dress__pt_cutout_mini",
+   "expr": "playful",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "legend_of_zelda_cast",
+    "character": "Purah (Tears of the Kingdom)",
+    "cut": "cutout_dress",
+    "round": 1,
+    "source": "game",
+    "outfit": {
+     "key": "gc_cutout_dress__pt_cutout_mini",
+     "design": "party.pt_cutout_mini",
+     "ko": "사이드 컷아웃 미니",
+     "en": "a fitted mini dress with small side cutouts and pointed heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_cutout_mini"
+     }
+    }
+   },
+   "event": "el_si_prism",
+   "weather": "night_snow",
+   "turn": "",
+   "light": "side",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a stage under a painted night sky",
+    "details": [
+     "a tin crescent moon"
+    ]
+   },
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 4,
+   "era": "site",
+   "place": "site_quarry",
+   "ofam": "winter_knit",
+   "treeV": 2,
+   "prop": "",
+   "preset": "kneel_side_low",
+   "use": "",
+   "posture": "kneel",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "low",
+   "right": "lap",
+   "left": "natural",
+   "legs": "",
+   "gaze": "camera",
+   "item": "wk_long_fur_coat",
+   "expr": "nostalgic",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "situ": "undone",
+   "time": "dusk",
+   "ostyle": {
+    "fit": "oversized"
+   },
+   "staging": "free",
+   "turn": "left",
+   "weather": "rain",
+   "light": "back",
+   "depth": "flat",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "pencil_ear",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "now",
+   "place": "gallery_white",
+   "ofam": "resort",
+   "treeV": 2,
+   "prop": "",
+   "preset": "lean_in_close",
+   "use": "",
+   "posture": "lean_in",
+   "support": "none",
+   "frame": "chest_up",
+   "body": "side",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "natural",
+   "left": "natural",
+   "legs": "",
+   "gaze": "screen_left",
+   "item": "rs_ruffle_maxi_dress",
+   "expr": "pensive",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "color": "pattern",
+   "shade": "camel_argyle",
+   "time": "fluorescent",
+   "ostyle": {
+    "material": "sheer_layer",
+    "pattern": "tie_dye"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "top",
+   "depth": "flat",
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "calm.stranger.2+earnest.accent",
+    "sit": "stranger",
+    "lead": "base",
+    "gap": false,
+    "ko": "고개만 돌려 소란을 봄 · 수첩을 가슴에 반듯이",
+    "en": "she has turned her head to watch the bustle with her chin level, her right hand resting still on her bag, nothing about her hurried; her left hand holds a small notebook flat against her chest",
+    "expr": "pensive"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_library",
+   "ofam": "adventure",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "walk_away",
+   "use": "sig_low",
+   "kind": "hold",
+   "posture": "walk",
+   "support": "none",
+   "frame": "environmental",
+   "body": "back",
+   "head": "with_body",
+   "camera": "high",
+   "right": "prop",
+   "left": "down",
+   "legs": "walk_stride",
+   "gaze": "horizon",
+   "item": "safari_dress",
+   "expr": "",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "color": "tonal",
+   "shade": "tonal_teal",
+   "time": "lamplight",
+   "ostyle": {
+    "wear": "sleeves_up"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "right_third"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a compartment of a steam train in her element's kingdom — holds a feather-light aluminium water bottle anodized in pastel blue up beside her face",
+    "the dry entrance landing of an old seaside bathing pavilion, a waist-high mechanical entry gate with a narrow token slot and the sea beyond — Her very thin aluminium admission token has bent in the gate slot and jammed the turnstile; she",
+    "a terraced community pear orchard in late afternoon, a low wooden orchard seat under a leafy tree and a canvas fruit basket on the ground — She takes a first bite of a fresh pear while relaxing on the orchard seat, quietly delighted that",
+    "a cushioned seat in a black gondola gliding along a narrow canal between old pastel houses — holds a feather-light aluminium water bottle anodized in pastel blue at chest height",
+    "the deck of a tall wooden sailing ship at sea — walking down the stairs one step at a time",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a university festival lane of booths under bunting and paper lanterns — standing close to a high shelf or line",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a concert hall stage seen from the conductor's podium — standing on the low podium facing the orchestra",
+    "a military camp tent or ready room in her element's kingdom — seated on a chair",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a marble quarry of stepped white terraces — kneeling on the ground",
+    "a bright art museum gallery of white walls hung with large abstract paintings — standing and leaning her upper body forward toward the camera from the hips",
+    "a vast fantasy library of towering shelves — carries a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "lantern",
+    "catch",
+    "bubble"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "lingerie",
+   "gsitu": "free",
+   "recent": [
+    "a compartment of a steam train in her element's kingdom — holds a feather-light aluminium water bottle anodized in pastel blue up beside her face",
+    "the dry entrance landing of an old seaside bathing pavilion, a waist-high mechanical entry gate with a narrow token slot and the sea beyond — Her very thin aluminium admission token has bent in the gate slot and jammed the turnstile; she",
+    "a terraced community pear orchard in late afternoon, a low wooden orchard seat under a leafy tree and a canvas fruit basket on the ground — She takes a first bite of a fresh pear while relaxing on the orchard seat, quietly delighted that",
+    "a cushioned seat in a black gondola gliding along a narrow canal between old pastel houses — holds a feather-light aluminium water bottle anodized in pastel blue at chest height",
+    "the deck of a tall wooden sailing ship at sea — walking down the stairs one step at a time",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a university festival lane of booths under bunting and paper lanterns — standing close to a high shelf or line",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a concert hall stage seen from the conductor's podium — standing on the low podium facing the orchestra",
+    "a military camp tent or ready room in her element's kingdom — seated on a chair",
+    "a stage under a painted night sky of crystal stars — standing",
+    "a marble quarry of stepped white terraces — kneeling on the ground",
+    "a bright art museum gallery of white walls hung with large abstract paintings — standing and leaning her upper body forward toward the camera from the hips",
+    "a vast fantasy library of towering shelves — carries a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip low at her side"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "catch",
+    "bubble"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   }
+  }
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "card": "si",
+ "world": "mecha",
+ "seed": 722609812,
+ "tree": 2,
+ "style": "watercolor_backlight",
+ "vary": 3,
+ "required": "swimwear · nation · cosplay:one_piece/faithful · situ:wet · ofree · gfree:roleplay+free",
+ "slots": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "fresh": false,
+ "cosplayRead": "element-atelier-img",
+ "shadeRead": "element-atelier-img",
+ "read": {
+  "otherWorlds": {
+   "fantasy": 8,
+   "steampunk": 8
+  },
+  "usage": {
+   "dir": "element-atelier-img/records",
+   "cuts": 9824
+  },
+  "cosplay": {
+   "rows": 872
+  },
+  "pending": {
+   "roots": [],
+   "cuts": 0
+  }
+ },
+ "cuts": [
+  {
+   "n": 1,
+   "era": "fantasy",
+   "place": "fx_marble_bath",
+   "ofam": "swimwear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_stretch",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "front",
+   "head": "turn_side",
+   "camera": "high",
+   "right": "stretch_overhead",
+   "left": "stretch_overhead",
+   "legs": "",
+   "gaze": "camera",
+   "item": "sw_flare_tankini",
+   "expr": "lip_bite",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "time": "lamplight",
+   "ostyle": {
+    "material": "textured_swim",
+    "acc": "hair_ribbon"
+   },
+   "staging": "free",
+   "turn": "left",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "moment": "foam_crown",
+   "wcol": true,
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "earnest.camera.4",
+    "sit": "camera",
+    "lead": "second",
+    "gap": false,
+    "ko": "꼼짝 않고 렌즈를",
+    "en": "she holds very still for the lens with her shoulders squared and her eyes serious and steady",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 2,
+   "era": "nation",
+   "place": "nation_garden",
+   "ofam": "homewear",
+   "treeV": 2,
+   "prop": "",
+   "preset": "jump_up_env",
+   "use": "",
+   "posture": "jump_up",
+   "support": "none",
+   "frame": "environmental",
+   "body": "front",
+   "head": "with_body",
+   "camera": "low",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "hw_hooded_fleece_robe",
+   "expr": "relieved",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "summit_reach",
+   "time": "morning",
+   "weather": "autumn",
+   "turn": "",
+   "ostyle": {
+    "acc": "anklet"
+   },
+   "light": "back",
+   "depth": "deep",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a garden in her element's kingdom",
+    "details": [
+     "a soft lawn",
+     "topiary shapes"
+    ]
+   },
+   "wcol": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "calm.ev.challenge",
+    "sit": "ev.challenge",
+    "lead": "base",
+    "gap": false,
+    "ko": "꼿꼿 · 군더더기 없음",
+    "en": "she holds herself level and steady, her back straight and her shoulders loose, not a wasted movement",
+    "expr": "focused"
+   }
+  },
+  {
+   "n": 3,
+   "era": "now",
+   "place": "cinema_lobby",
+   "ofam": "game_cosplay",
+   "treeV": 2,
+   "prop": "",
+   "preset": "crossed_wall",
+   "use": "",
+   "posture": "lean_wall",
+   "support": "back_wall",
+   "frame": "chest_up",
+   "body": "front_3q",
+   "head": "with_body",
+   "camera": "high",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "gc_faithful",
+   "expr": "curious",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "vary": 3,
+   "cosplay": {
+    "game": "one_piece",
+    "character": "Dracule Mihawk",
+    "cut": "faithful",
+    "round": 1,
+    "source": "anime"
+   },
+   "event": "magic_trick",
+   "time": "day_indoor",
+   "turn": "",
+   "light": "top",
+   "depth": "flat",
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "calm.ev.encounter",
+    "sit": "ev.encounter",
+    "lead": "base",
+    "gap": false,
+    "ko": "작게 끄덕 · 어깨 수평",
+    "en": "she inclines her head in one small unhurried nod, her shoulders level and her back straight",
+    "expr": "gentle"
+   }
+  },
+  {
+   "n": 4,
+   "era": "now",
+   "place": "blossom_lane",
+   "ofam": "drape",
+   "treeV": 2,
+   "prop": "",
+   "preset": "pin_lookback",
+   "use": "",
+   "posture": "stand_arch",
+   "support": "none",
+   "frame": "three_quarter",
+   "body": "rear_3q",
+   "head": "over_shoulder",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "dr_spiral",
+   "expr": "flustered",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "dusty",
+   "shade": "dusty_teal",
+   "event": "balloon_leap",
+   "time": "neon",
+   "ostyle": {
+    "material": "pleated_satin",
+    "acc": "bangles",
+    "pattern": "plain"
+   },
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "right_third",
+   "poseBy": "event",
+   "eventPose": "move",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 5,
+   "era": "site",
+   "place": "site_control",
+   "ofam": "office",
+   "treeV": 2,
+   "prop": "",
+   "preset": "stand_rear_3q_env",
+   "use": "",
+   "posture": "stand",
+   "support": "none",
+   "frame": "environmental",
+   "body": "rear_3q",
+   "head": "with_body",
+   "camera": "eye",
+   "right": "",
+   "left": "",
+   "legs": "",
+   "gaze": "",
+   "item": "of_trench_suit",
+   "expr": "surprised",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "3:2",
+   "unlocked": [],
+   "vary": 3,
+   "event": "el_si_mould",
+   "time": "fluorescent",
+   "ostyle": {
+    "material": "w_ripstop"
+   },
+   "light": "low_warm",
+   "depth": "flat",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "a power-plant control room",
+    "layout": "at the curved console",
+    "details": [
+     "rows of gauges",
+     "a headset on a hook"
+    ]
+   },
+   "wcol": true,
+   "wdet": true,
+   "poseBy": "event",
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": {
+    "id": "calm.ev.mishap",
+    "sit": "ev.mishap",
+    "lead": "base",
+    "gap": false,
+    "ko": "움찔도 안 함 · 고개만",
+    "en": "she has not flinched at all: her shoulders stay level and her back straight, only her head turned a little toward it",
+    "expr": "calm"
+   }
+  },
+  {
+   "n": 6,
+   "era": "fantasy",
+   "place": "fx_ice",
+   "ofam": "traditional",
+   "treeV": 2,
+   "prop": "0",
+   "preset": "counter_cup",
+   "use": "sig_hold",
+   "kind": "hold",
+   "posture": "lean_rail",
+   "support": "none",
+   "frame": "waist_up",
+   "body": "side",
+   "head": "tilt",
+   "camera": "low",
+   "right": "prop",
+   "left": "rail",
+   "legs": "",
+   "gaze": "at_prop",
+   "item": "hanfu_formal",
+   "expr": "calm",
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "1:1",
+   "unlocked": [],
+   "vary": 3,
+   "color": "jewel",
+   "shade": "peridot",
+   "situ": "wet",
+   "time": "lamplight",
+   "ostyle": {
+    "pattern": "plain"
+   },
+   "staging": "free",
+   "turn": "right",
+   "light": "side",
+   "depth": "deep",
+   "view": "foreground",
+   "spot": "left_third",
+   "placeParts": {
+    "core": "an ice palace hall",
+    "layout": "on a frosted balcony",
+    "details": [
+     "a frozen staircase",
+     "a clear balustrade",
+     "a glittering throne"
+    ]
+   },
+   "wdet": true,
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   },
+   "reaction": null,
+   "reactionWhy": "rate"
+  },
+  {
+   "n": 7,
+   "treeV": 2,
+   "sfree": true,
+   "ofree": true,
+   "recent": [
+    "a compartment of a steam train in her element's kingdom — holds a feather-light aluminium water bottle anodized in pastel blue up beside her face",
+    "the dry entrance landing of an old seaside bathing pavilion, a waist-high mechanical entry gate with a narrow token slot and the sea beyond — Her very thin aluminium admission token has bent in the gate slot and jammed the turnstile; she",
+    "a terraced community pear orchard in late afternoon, a low wooden orchard seat under a leafy tree and a canvas fruit basket on the ground — She takes a first bite of a fresh pear while relaxing on the orchard seat, quietly delighted that",
+    "a cushioned seat in a black gondola gliding along a narrow canal between old pastel houses — holds a feather-light aluminium water bottle anodized in pastel blue at chest height",
+    "the deck of a tall wooden sailing ship at sea — walking down the stairs one step at a time",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a university festival lane of booths under bunting and paper lanterns — standing close to a high shelf or line",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a Roman marble bath hall — standing with her back gently arched and her weight shifted onto one hip",
+    "a garden with a pond in her element's kingdom — caught at the top of a joyful jump",
+    "a cinema lobby with a popcorn counter — standing",
+    "a long riverside lane under arching cherry blossom trees — standing with her back gently arched and her weight shifted onto one hip",
+    "a power-plant control room with a curved console of dials — standing",
+    "an ice palace hall of carved crystal pillars — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "evkind": "festival",
+   "often": [
+    "lantern",
+    "catch",
+    "bubble"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   }
+  },
+  {
+   "n": 8,
+   "treeV": 2,
+   "sfree": true,
+   "gfree": "roleplay",
+   "gsitu": "free",
+   "recent": [
+    "a compartment of a steam train in her element's kingdom — holds a feather-light aluminium water bottle anodized in pastel blue up beside her face",
+    "the dry entrance landing of an old seaside bathing pavilion, a waist-high mechanical entry gate with a narrow token slot and the sea beyond — Her very thin aluminium admission token has bent in the gate slot and jammed the turnstile; she",
+    "a terraced community pear orchard in late afternoon, a low wooden orchard seat under a leafy tree and a canvas fruit basket on the ground — She takes a first bite of a fresh pear while relaxing on the orchard seat, quietly delighted that",
+    "a cushioned seat in a black gondola gliding along a narrow canal between old pastel houses — holds a feather-light aluminium water bottle anodized in pastel blue at chest height",
+    "the deck of a tall wooden sailing ship at sea — walking down the stairs one step at a time",
+    "a vast fantasy library of towering shelves — walking down the stairs one step at a time",
+    "a university festival lane of booths under bunting and paper lanterns — standing close to a high shelf or line",
+    "a rooftop or terrace above the town of her element's kingdom — standing",
+    "a Roman marble bath hall — standing with her back gently arched and her weight shifted onto one hip",
+    "a garden with a pond in her element's kingdom — caught at the top of a joyful jump",
+    "a cinema lobby with a popcorn counter — standing",
+    "a long riverside lane under arching cherry blossom trees — standing with her back gently arched and her weight shifted onto one hip",
+    "a power-plant control room with a curved console of dials — standing",
+    "an ice palace hall of carved crystal pillars — holds a palm-sized raw quartz crystal whose one end is cut and polished into a gleaming silicon chip at chest height"
+   ],
+   "axes": {
+    "overall_intensity": "strong",
+    "skin_exposure": "bold"
+   },
+   "aspect": "2:3",
+   "unlocked": [],
+   "often": [
+    "lantern",
+    "catch",
+    "bubble"
+   ],
+   "temper": {
+    "base": "calm",
+    "second": "earnest"
+   }
+  }
+ ]
+}
