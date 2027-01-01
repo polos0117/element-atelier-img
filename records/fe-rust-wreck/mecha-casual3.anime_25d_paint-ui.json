@@ -1,0 +1,143 @@
+{
+ "atelier": "element",
+ "card": "fe-rust-wreck",
+ "tier": "citizen",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "mecha",
+ "style": "anime_25d_paint",
+ "styleVersion": "v1",
+ "ref": "fe-rust-wreck_mecha_anime_25d_paint_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "fantasy",
+  "place": "fx_studio",
+  "ofam": "game_cosplay",
+  "item": "gc_backless__sundress_backless",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "with_body",
+  "camera": "high",
+  "right": "v_side",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "lamplight",
+  "light": "side",
+  "spot": "right_third",
+  "depth": "deep",
+  "cosplay": {
+   "game": "claymore",
+   "character": "Ophelia",
+   "cut": "backless",
+   "round": 1,
+   "source": "anime",
+   "outfit": {
+    "key": "gc_backless__sundress_backless",
+    "design": "resort.sundress_backless",
+    "ko": "등 파인 선드레스",
+    "en": "a backless halter sundress with a short flared hem and espadrilles",
+    "features": [
+     "allure",
+     "cleavage",
+     "strap",
+     "swimsuit"
+    ],
+    "kind": "linked",
+    "ref": {
+     "family": "resort",
+     "item": "sundress_backless"
+    }
+   }
+  },
+  "expr": "amused",
+  "preset": "vside_sit",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "aloof"
+  },
+  "reaction": {
+   "id": "aloof.camera.2",
+   "sit": "camera",
+   "lead": "second",
+   "gap": false,
+   "ko": "턱 괴고 옆으로 무심한 브이",
+   "en": "she props her chin on her left hand, her right hand holding a flat V sign out to the side without looking at it, two fingers clearly up",
+   "expr": "bored"
+  },
+  "vary": 3,
+  "staging": "free",
+  "placeParts": {
+   "core": "an editorial photo studio",
+   "details": [
+    "a seamless backdrop",
+    "a posing stool"
+   ]
+  }
+ },
+ "file": "fe-rust-wreck_mecha_anime_25d_paint_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same woman — a citizen of the Iron Nation, a personification of a rusting iron ship hull run aground — plates, portholes, a leaning funnel — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: an editorial photo studio — a seamless backdrop and a posing stool\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Ophelia from Claymore, reinterpreted as a backless halter sundress with a short flared hem and espadrilles; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature: whatever the cut, keep Ophelia's single most recognisable signature item or detail clearly visible and true to the original — the prop, sash, jacket, emblem or hair ornament that makes the character read at a glance.\nPOSTURE: seated on a chair.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she props her chin on her other hand, one hand holding a flat V sign out to the side without looking at it, two fingers clearly up. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nCostume: her outfit itself shows that anime or manga character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it; only the costume's own pieces.\n\nFigure: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2027-01-01",
+ "record": "records/fe-rust-wreck/mecha-casual3.anime_25d_paint-ui.json",
+ "read": {
+  "usage": 9937,
+  "otherWorlds": {
+   "steampunk": 8
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "2c611205383ef25d26ae88846cd8a8f3a74f4da8f9d716cb3b76c3a76e00b2d0",
+  "ref_sha256": "57ca2dfcf26fc186a8b6755d1783a6f651b1fc95cd358745d290e954f98a1f98",
+  "refDesign": "ours1",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "submitted_prompt": "Use the attached image as the reference: the same woman — a citizen of the Iron Nation, a personification of a rusting iron ship hull run aground — plates, portholes, a leaning funnel — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: High-detail Japanese anime-style 2.5D character illustration. An elegant adult anime face drawn to her own Face line — her own eye size and shape, nose, mouth and jaw, not one shared default face. Smooth skin shading and softly blended gradients. Highly detailed clothing and accessories with convincing fabric weave, stitching, folds, seams, buckles and material-specific reflections — stylized anime facial features with richly rendered dimensional clothing. Lighting follows her world and the scene's own time of day and light sources (sun, furnace glow, neon, starlight) with soft, broad highlights; a strong glossy shine on her skin — bright, smooth specular highlights on her shoulders, collarbones, chest, arms and thighs, never wet or oily; armor and trim read as polished enamel and burnished gold with sparkling highlights. Behind her, a richly painted background with layered painterly colour, subtle visible brushwork, atmospheric perspective and cinematic depth. Luminous, rich colours; crisp focal details on the face and costume, softer painted edges toward the distance. No flat single-tone cel shading, photographic appearance, semi-realistic face or plastic 3D-render finish. Keep this rendering exactly as in the attached image — the same finish, line, shading, skin and colour treatment.\n\nPlace: an editorial photo studio — a seamless backdrop and a posing stool\nTime of day: warm lamplight or candlelight indoors, the rest in shadow; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Ophelia from Claymore, reinterpreted as a backless halter sundress with a short flared hem and espadrilles; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature: whatever the cut, keep Ophelia's single most recognisable signature item or detail clearly visible and true to the original — the prop, sash, jacket, emblem or hair ornament that makes the character read at a glance.\nPOSTURE: seated on a chair.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head facing the camera straight on, both ears about equally visible; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nSTAGING: her hands, arms and legs, and whatever she leans on, sits against or rests on, are left to you — choose them so this moment reads naturally in this place; each hand does one thing only; she is inside her own moment, not holding a display pose for the viewer. Her posture, body direction, head turn, camera height and gaze stay exactly as the lines above set them.\nREACTION: she props her chin on her other hand, one hand holding a flat V sign out to the side without looking at it, two fingers clearly up. Her face shape and features stay exactly as in the attached image.\n\nCROP: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame. This crop wins over every other line: details apply only to the part that shows, and the outfit reads through its visible neckline, straps, fabric and colour. Never widen the framing to show a hidden support, hand or leg; a limb crossing the edge runs naturally on past it, never cut off or fading out inside the image.\n\nCostume: her outfit itself shows that anime or manga character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it; only the costume's own pieces.\n\nFigure: voluptuous, generously curved at bust, hips and thighs — keep this exact build from the attached image, neither slimmer nor fuller.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text or numbers other than her element's own symbol and atomic number, no logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "replanned": {
+   "reason": "user requested new generation to resolve cross-world place, pose and outfit duplicates",
+   "seed": 20270103,
+   "replaced_png_sha256": "61a000edb0880e97d898909005f1a3847c7894dd6261f797a82271d2ab2cd2cb"
+  },
+  "cosplay": {
+   "game": "claymore",
+   "character": "Ophelia",
+   "cut": "backless"
+  }
+ },
+ "execution": "element-wreck-20270101-2fb30e",
+ "imported": "2027-01-02",
+ "acceptance": "user explicitly requested new generation, authorized commit and normal main update",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "2c611205383ef25d26ae88846cd8a8f3a74f4da8f9d716cb3b76c3a76e00b2d0",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "화보 스튜디오에서 한 손으로 턱을 받치고 다른 손으로 브이를 하는 클레이모어 Ophelia 코스프레.",
+   "세계컷의 머리·얼굴을 유지하며 양손이 각 팔에 연결됨."
+  ],
+  "cause": ""
+ }
+}
